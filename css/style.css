@@ -3250,3 +3250,15 @@ body {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+
+/* Ask to register in the booking app: faster paperwork, results in the app later */
+.appointment-modal__note {
+  margin: 0;
+  padding: 16px 52px 14px 18px;
+  border-bottom: 1px solid var(--c-main-15);
+  background: #f0f9f7;
+  border-radius: 12px 12px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--c-main);
+}
