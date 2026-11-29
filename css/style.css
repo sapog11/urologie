@@ -3262,3 +3262,37 @@ body {
   line-height: 1.5;
   color: var(--c-main);
 }
+
+/* Online booking next to the phone button. When the "nearest slot" shortcut
+   right before it is shown, that already books online — hide this one then. */
+.info-cta__book {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin: 12px auto 0;
+  padding: 11px 28px;
+  border: 2px solid var(--c-main);
+  border-radius: 48px;
+  background: transparent;
+  color: var(--c-main);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.info-cta__book:hover {
+  background: var(--c-main);
+  color: #fff;
+}
+
+.info-cta__book-sub {
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.next-slot:not([hidden]) + .info-cta__book {
+  display: none;
+}
