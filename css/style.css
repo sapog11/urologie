@@ -3379,3 +3379,24 @@ body.menu-open {
   .prevention-banner__title { font-size: 22px; }
   .prevention-banner__lead { font-size: 15px; }
 }
+
+/* ── Old paper ───────────────────────────────────────────────────────────────
+   The page is one da Vinci sheet: a seamless parchment tile behind everything,
+   with the ink drawings from js/decor.js laid over it. The footer shows the
+   same paper so Prague (drawn at the very bottom) sits on it, not on grey. */
+body {
+  background-color: #efe4cc;
+  background-image: url("../assets/img/parchment.webp");
+  background-size: 512px 512px;
+}
+
+.site-footer {
+  background-color: transparent;
+}
+
+/* was white on the light footer — invisible before the paper too */
+.footer__legal {
+  color: var(--c-main);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
