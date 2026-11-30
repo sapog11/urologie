@@ -3400,3 +3400,111 @@ body {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+
+/* ── Листы на бумаге ─────────────────────────────────────────────────────────
+   Страница — лист пергамента (background на body), а содержательные блоки
+   лежат на нём как наклеенные листки: чуть светлее фона, тонкая чернильная
+   линейка по краю, мягкая тень. Тёмные блоки (hero, профилактика, «почему мы»)
+   остаются как есть — они и так читаются как вставки другого материала.
+   Откат: убрать этот блок целиком. */
+
+:root {
+  --paper-sheet: #faf5e8;          /* лист чуть светлее пергамента */
+  --paper-rule: rgba(120, 95, 55, 0.22);   /* чернильная линейка */
+  --paper-shadow: 0 1px 2px rgba(92, 70, 38, 0.07), 0 14px 30px -20px rgba(92, 70, 38, 0.55);
+}
+
+/* лист */
+.doctor-card,
+.services__list,
+.visit-flow__list,
+.visit-flow__prep,
+.phone-consult,
+.services__areas,
+.clinic-rules-section .container > div,
+.faq__list {
+  background-color: var(--paper-sheet);
+  border: 1px solid var(--paper-rule);
+  border-radius: 14px;
+  box-shadow: var(--paper-shadow);
+}
+
+/* у карточки врача уже был свой радиус и белый фон */
+.doctor-card {
+  border-radius: var(--r-xxl);
+  padding: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--paper-rule);
+}
+
+/* списки, ставшие листом, нуждаются во внутренних полях */
+.services__list,
+.visit-flow__list,
+.faq__list {
+  padding: 8px 26px;
+}
+
+.services__areas {
+  padding: 24px 26px;
+}
+
+.phone-consult,
+.visit-flow__prep {
+  padding: 22px 26px;
+}
+
+/* разделители строк внутри листа — как линовка, а не как рамки */
+.services__item {
+  border-bottom: 1px solid var(--paper-rule);
+}
+
+.services__item:last-child {
+  border-bottom: 0;
+}
+
+.faq__item + .faq__item {
+  border-top: 1px solid var(--paper-rule);
+}
+
+/* виньетка между секциями: тонкая чернильная линия с ромбом посередине */
+.doctor + .about::before,
+.about + .visit-flow::before,
+.visit-flow + .services::before,
+.services + .clinic-news::before,
+.clinic-news + .why::before,
+.why + .faq::before {
+  content: '';
+  display: block;
+  width: min(420px, 60%);
+  height: 14px;
+  margin: 0 auto 44px;
+  background:
+    linear-gradient(to right, transparent, var(--paper-rule) 18%, var(--paper-rule) 82%, transparent) center/100% 1px no-repeat,
+    radial-gradient(circle, #8a6a3c 0 3px, transparent 3.5px) center/14px 14px no-repeat;
+  opacity: 0.7;
+}
+
+@media (max-width: 767px) {
+  .doctor-card {
+    padding: 20px;
+  }
+
+  .services__list,
+  .visit-flow__list,
+  .faq__list,
+  .services__areas,
+  .phone-consult,
+  .visit-flow__prep {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .doctor + .about::before,
+  .about + .visit-flow::before,
+  .visit-flow + .services::before,
+  .services + .clinic-news::before,
+  .clinic-news + .why::before,
+  .why + .faq::before {
+    margin-bottom: 28px;
+  }
+}
