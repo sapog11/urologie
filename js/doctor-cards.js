@@ -21,12 +21,16 @@
 
   var QUERY = '(max-width: 670px)';
 
+  // `more` — для карточек врачей, `founder` — для карточки основателя:
+  // Евгений Зорич учился в меде, но врачом не является, и «больше о враче»
+  // над его карточкой было прямой ошибкой.
   var LABELS = {
-    ru: { more: 'Подробнее', less: 'Свернуть' },
-    cs: { more: 'Více o lékaři', less: 'Skrýt' },
-    en: { more: 'More about the doctor', less: 'Hide' },
-    uk: { more: 'Детальніше', less: 'Згорнути' },
-    pl: { more: 'Więcej o lekarzu', less: 'Zwiń' }
+    ru: { more: 'Подробнее', founder: 'Подробнее', less: 'Свернуть' },
+    cs: { more: 'Více o lékaři', founder: 'Více o zakladateli', less: 'Skrýt' },
+    en: { more: 'More about the doctor', founder: 'More about the founder', less: 'Hide' },
+    uk: { more: 'Детальніше', founder: 'Детальніше', less: 'Згорнути' },
+    pl: { more: 'Więcej o lekarzu', founder: 'Więcej o założycielu', less: 'Zwiń' },
+    de: { more: 'Mehr über den Arzt', founder: 'Mehr über den Gründer', less: 'Ausblenden' }
   };
 
   function labels() {
@@ -56,7 +60,11 @@
       button.setAttribute('aria-expanded', 'false');
       details.appendChild(button);
 
-      var item = { details: details, button: button, open: false };
+      // карточка основателя — без слова «врач»
+      var card = details.closest('.doctor-card');
+      var isFounder = !!(card && card.id === 'doctor-eugeny');
+
+      var item = { details: details, button: button, open: false, founder: isFounder };
 
       button.addEventListener('click', function () {
         setOpen(item, !item.open);
@@ -70,7 +78,7 @@
     function setOpen(item, open) {
       item.open = open;
       item.details.classList.toggle('is-open', open);
-      item.button.textContent = open ? text.less : text.more;
+      item.button.textContent = open ? text.less : (item.founder ? text.founder : text.more);
       item.button.setAttribute('aria-expanded', String(open));
     }
 
