@@ -34,11 +34,11 @@
   var style = document.createElement('style');
   style.textContent =
     '.mc-decor{position:absolute;left:0;top:0;width:100%;pointer-events:none;overflow:hidden;z-index:0}' +
-    '.mc-decor img{position:absolute;height:auto;opacity:.3;mix-blend-mode:multiply;' +
+    '.mc-decor img{position:absolute;height:auto;max-width:none;opacity:.3;mix-blend-mode:multiply;' +
     '-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 78%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 78%)}' +
     '.mc-decor img.mc-decor__city{opacity:.32;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 30%);mask-image:linear-gradient(to bottom,transparent,#000 30%)}' +
     '.container{position:relative;z-index:1}' +
-    '@media (max-width:767px){.mc-decor img{opacity:.28}.mc-decor img.mc-decor__city{opacity:.34}}';
+    '@media (max-width:767px){.mc-decor img{opacity:.28}.mc-decor img.mc-decor__city{opacity:.5}}';
   document.head.appendChild(style);
 
   var layer = document.createElement('div');
@@ -52,7 +52,10 @@
     img.alt = '';
     img.loading = 'lazy';
     img.decoding = 'async';
-    img.src = DIR + name + (mobile ? '-s' : '') + '.webp';
+    // Prague keeps the full-size plate even on phones: the small file is 380px
+    // wide and the skyline dissolves into noise at that size.
+    var small = mobile && name !== 'prague';
+    img.src = DIR + name + (small ? '-s' : '') + '.webp';
     if (cls) img.className = cls;
     img.style.width = width + 'px';
     img.style.top = Math.round(top) + 'px';
@@ -99,7 +102,7 @@
     // Prague along the bottom, under the contacts
     var footer = document.querySelector('footer');
     if (footer) {
-      var cw = mobile ? vw : Math.min(1100, vw * 0.8);
+      var cw = mobile ? Math.round(vw * 1.35) : Math.min(1100, vw * 0.8);
       var ch = cw * 471 / 900;
       var bottom = footer.getBoundingClientRect().bottom + window.scrollY;
       add('prague', bottom - ch, cw, 'center', 0, 'mc-decor__city');
