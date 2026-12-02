@@ -15,6 +15,18 @@
       "**/*.md",
       "**/*.py"
     ],
+    "headers": [
+      {
+        "comment": "Страницы и код — всегда сверять с сервером: иначе после деплоя телефон час показывает старый сайт (ETag делает проверку дешёвой: 304 без тела)",
+        "source": "**/*.@(html|js|css|json|xml)",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "comment": "Картинки и шрифты не меняются — их держим в кэше неделю",
+        "source": "**/*.@(webp|png|jpg|jpeg|svg|ico|woff|woff2)",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      }
+    ],
     "redirects": [
       {
         "source": "/cz",
