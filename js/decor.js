@@ -37,8 +37,10 @@
     '.mc-decor img{position:absolute;height:auto;max-width:none;opacity:.3;mix-blend-mode:multiply;' +
     '-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 78%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 78%)}' +
     '.mc-decor img.mc-decor__city{opacity:.32;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 30%);mask-image:linear-gradient(to bottom,transparent,#000 30%)}' +
+    // the same skyline opening the page: it fades downward instead of upward
+    '.mc-decor img.mc-decor__city--top{opacity:.3;-webkit-mask-image:linear-gradient(to bottom,#000 40%,transparent);mask-image:linear-gradient(to bottom,#000 40%,transparent)}' +
     '.container{position:relative;z-index:1}' +
-    '@media (max-width:767px){.mc-decor img{opacity:.28}.mc-decor img.mc-decor__city{opacity:.5}}';
+    '@media (max-width:767px){.mc-decor img{opacity:.28}.mc-decor img.mc-decor__city{opacity:.5}.mc-decor img.mc-decor__city--top{opacity:.38}}';
   document.head.appendChild(style);
 
   var layer = document.createElement('div');
@@ -78,6 +80,16 @@
       if (m && m.length >= 3 && (m.length < 4 || +m[3] > 0) && (+m[0] * 0.299 + +m[1] * 0.587 + +m[2] * 0.114) < 140) return false;
       return true;
     });
+
+    // The page opens on Prague and the urinary system: the skyline as a band
+    // across the top of the first light section, the anatomy plate beside it.
+    if (sections.length) {
+      var ftop = sections[0].getBoundingClientRect().top + window.scrollY;
+      var pw = mobile ? Math.round(vw * 1.3) : Math.min(1240, Math.round(vw * 0.88));
+      add('prague', ftop, pw, 'center', 0, 'mc-decor__city mc-decor__city--top');
+      var kw = mobile ? Math.round(vw * 0.62) : Math.round(Math.min(NAT.kidneys * 0.8, vw * 0.3));
+      add('kidneys', ftop + (mobile ? 150 : 90), kw, 'right', mobile ? 0.34 : 0.26);
+    }
 
     var spare = 0;
     sections.forEach(function (sec, i) {
