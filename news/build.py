@@ -151,6 +151,7 @@ PAGE = """<!doctype html>
     <p class="note">{note}</p>
   </main>
 {more}
+  <script src="/js/winter.js" defer></script>
 </body>
 </html>
 """

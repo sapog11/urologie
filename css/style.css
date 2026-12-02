@@ -3228,6 +3228,7 @@ body.menu-open {
 /* Online-booking button inside the "how to book" FAQ answer */
 .faq__book-btn {
   margin: 12px 0 14px;
+}
 /* ===== Блок про эректильную дисфункцию ===== */
 .ed-section {
   padding: 56px 0;
@@ -3502,6 +3503,8 @@ body {
   .sti__grid { grid-template-columns: 1fr; }
   .sti__lead { font-size: 16px; text-align: left; }
   .sti__btn { flex: 1 1 100%; }
+}
+
 /* ── Листы на бумаге ─────────────────────────────────────────────────────────
    Страница — лист пергамента (background на body), а содержательные блоки
    лежат на нём как наклеенные листки: чуть светлее фона, тонкая чернильная
