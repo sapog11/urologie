@@ -20,7 +20,7 @@
   // natural widths of the desktop files, so each drawing is scaled from its own size
   var NAT = {
     robot: 507, konzole: 352, rameno: 378, ruce: 378, nastroje: 557, operace: 484, manipulator: 560,
-    kruh: 184, system: 560, nastroje2: 350, vitruvius: 151, kidneys: 620, prague: 900
+    kruh: 184, system: 560, nastroje2: 350, vitruvius: 151, kidneys: 620, prague: 900, panorama: 1100
   };
   // first drawing of a section, by id
   var BY_SECTION = {
@@ -56,7 +56,7 @@
     img.decoding = 'async';
     // Prague keeps the full-size plate even on phones: the small file is 380px
     // wide and the skyline dissolves into noise at that size.
-    var small = mobile && name !== 'prague';
+    var small = mobile && name !== 'prague' && name !== 'panorama';
     img.src = DIR + name + (small ? '-s' : '') + '.webp';
     if (cls) img.className = cls;
     img.style.width = width + 'px';
@@ -81,14 +81,14 @@
       return true;
     });
 
-    // The page opens on Prague and the urinary system: the skyline as a band
-    // across the top of the first light section, the anatomy plate beside it.
+    // The page opens on one sheet drawn for it: Prague across the left, the
+    // urinary system plate on the right, in the same hand.
+    var opening = false;
     if (sections.length) {
       var ftop = sections[0].getBoundingClientRect().top + window.scrollY;
-      var pw = mobile ? Math.round(vw * 1.3) : Math.min(1240, Math.round(vw * 0.88));
-      add('prague', ftop, pw, 'center', 0, 'mc-decor__city mc-decor__city--top');
-      var kw = mobile ? Math.round(vw * 0.62) : Math.round(Math.min(NAT.kidneys * 0.8, vw * 0.3));
-      add('kidneys', ftop + (mobile ? 150 : 90), kw, 'right', mobile ? 0.34 : 0.26);
+      var pw = mobile ? Math.round(vw * 1.25) : Math.round(vw * 1.02);
+      add('panorama', ftop - (mobile ? 0 : 40), pw, 'center', 0, 'mc-decor__city--top');
+      opening = true; // this sheet стоит там, где иначе легла бы гравюра секции
     }
 
     var spare = 0;
@@ -99,7 +99,9 @@
       var name = BY_SECTION[sec.id] || VERSIUS[spare++ % VERSIUS.length];
       var w = mobile ? Math.round(vw * 0.8) : Math.round(Math.min(NAT[name] * 1.5, 760, vw * 0.42));
       // half off the edge on desktop, a corner peeking in on phones
-      add(name, top + Math.min(40, r.height * 0.1), w, left ? 'left' : 'right', mobile ? 0.3 : 0.3);
+      if (!(i === 0 && opening)) {
+        add(name, top + Math.min(40, r.height * 0.1), w, left ? 'left' : 'right', mobile ? 0.3 : 0.3);
+      }
 
       // tall sections: a second drawing lower down, on the other side
       var step = mobile ? 1100 : 1300;
