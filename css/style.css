@@ -3296,3 +3296,24 @@ body {
 .next-slot:not([hidden]) + .info-cta__book {
   display: none;
 }
+
+/* ── STI check-up after casual sex ───────────────────────────────────────────
+   A plain, calm block: when to come, what happens, honest note on the tests,
+   two ways to book. Cards sit on the paper like the rest of the page. */
+.sti { padding: 56px 0; }
+.sti__title { text-align: center; margin-bottom: 14px; }
+.sti__lead { max-width: 760px; margin: 0 auto 26px; text-align: center; font-size: 17px; line-height: 1.65; color: #2E3836; }
+.sti__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; max-width: 1080px; margin: 0 auto; }
+.sti__card { background: rgba(255, 255, 255, 0.82); border: 1px solid #d9ebe6; border-radius: 22px; padding: 22px 24px; }
+.sti__card-title { margin: 0 0 12px; font-size: 19px; color: var(--c-main); }
+.sti__list { margin: 0; padding-left: 20px; display: grid; gap: 8px; font-size: 15.5px; line-height: 1.55; color: #2E3836; }
+.sti__note { max-width: 1080px; margin: 18px auto 0; font-size: 15.5px; line-height: 1.65; color: #2E3836; }
+.sti__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+.sti__btn { display: inline-flex; align-items: center; justify-content: center; padding: 13px 26px; border-radius: 48px; border: 2px solid var(--c-main); background: var(--c-main); color: #fff; font: inherit; font-size: 16px; font-weight: 700; text-decoration: none; cursor: pointer; }
+.sti__btn--ghost { background: transparent; color: var(--c-main); }
+@media (max-width: 760px) {
+  .sti { padding: 40px 0; }
+  .sti__grid { grid-template-columns: 1fr; }
+  .sti__lead { font-size: 16px; text-align: left; }
+  .sti__btn { flex: 1 1 100%; }
+}

@@ -25,7 +25,7 @@
   // first drawing of a section, by id
   var BY_SECTION = {
     doctor: 'robot', about: 'system', visit: 'ruce', areas: 'kidneys',
-    services: 'konzole', news: 'operace', why: 'nastroje', faq: 'manipulator'
+    sti: 'nastroje2', services: 'konzole', news: 'operace', why: 'nastroje', faq: 'manipulator'
   };
   // everything else, and the second drawing of tall sections, comes from here
   var VERSIUS = ['manipulator', 'rameno', 'ruce', 'nastroje', 'operace', 'system', 'nastroje2', 'konzole', 'robot'];
