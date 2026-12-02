@@ -683,7 +683,7 @@ body.menu-open {
       rgba(17, 63, 54, 0.55) 62%,
       rgba(17, 63, 54, 0.34) 100%
     ),
-    url("../assets/img/hero-bg-wide.jpg");
+    url("../assets/img/hero-bg.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: right center;
@@ -3228,6 +3228,192 @@ body.menu-open {
 /* Online-booking button inside the "how to book" FAQ answer */
 .faq__book-btn {
   margin: 12px 0 14px;
+/* ===== Блок про эректильную дисфункцию ===== */
+.ed-section {
+  padding: 56px 0;
+  background: linear-gradient(135deg, #f0f9f7 0%, #e8f5f2 100%);
+}
+
+.ed-section__text {
+  max-width: 720px;
+  margin: 24px auto 0;
+}
+
+.ed-section__text p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #2E3836;
+  margin-bottom: 14px;
+}
+
+.ed-section__text p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .ed-section {
+    padding: 36px 0;
+  }
+}
+
+/* ===== Баннер профилактического обследования ===== */
+.prevention {
+  padding: 56px 0;
+}
+
+.prevention-banner {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  padding: 40px 44px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #0f463c 0%, #113f36 55%, #17564a 100%);
+  color: #ffffff;
+  box-shadow: 0 18px 44px rgba(17, 63, 54, 0.28);
+  position: relative;
+  overflow: hidden;
+}
+
+/* мягкое пятно света справа */
+.prevention-banner::after {
+  content: '';
+  position: absolute;
+  right: -90px;
+  top: -90px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(120, 201, 185, 0.28) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.prevention-banner__main {
+  flex: 1 1 auto;
+  min-width: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.prevention-banner__eyebrow {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 20px;
+  background: rgba(120, 201, 185, 0.18);
+  border: 1px solid rgba(120, 201, 185, 0.45);
+  color: #a8e0d4;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.prevention-banner__title {
+  margin: 14px 0 0;
+  font-size: 30px;
+  line-height: 1.22;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.prevention-banner__lead {
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 620px;
+}
+
+.prevention-banner__incl {
+  margin: 14px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 15px;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 620px;
+}
+
+.prevention-banner__incl strong { color: #a8e0d4; }
+
+.prevention-banner__side {
+  flex: 0 0 258px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.prevention-price {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+
+.prevention-price--muted {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.prevention-price__label {
+  display: block;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.prevention-price__value {
+  display: block;
+  margin-top: 2px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.prevention-price__note {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.4;
+}
+
+.prevention-banner__cta {
+  margin-top: 4px;
+  padding: 14px 22px;
+  border: 0;
+  border-radius: 48px;
+  background: linear-gradient(135deg, #78c9b9 0%, #54988b 100%);
+  color: #0f332c;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+}
+
+.prevention-banner__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 24px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 991px) {
+  .prevention-banner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    padding: 32px 26px;
+  }
+
+  .prevention-banner__title { font-size: 25px; }
+  .prevention-banner__side { flex: 1 1 auto; }
+}
+
+@media (max-width: 600px) {
+  .prevention { padding: 36px 0; }
+  .prevention-banner { padding: 26px 20px; border-radius: 18px; }
+  .prevention-banner__title { font-size: 22px; }
+  .prevention-banner__lead { font-size: 15px; }
 }
 
 /* ── Old paper ───────────────────────────────────────────────────────────────
@@ -3316,4 +3502,110 @@ body {
   .sti__grid { grid-template-columns: 1fr; }
   .sti__lead { font-size: 16px; text-align: left; }
   .sti__btn { flex: 1 1 100%; }
+/* ── Листы на бумаге ─────────────────────────────────────────────────────────
+   Страница — лист пергамента (background на body), а содержательные блоки
+   лежат на нём как наклеенные листки: чуть светлее фона, тонкая чернильная
+   линейка по краю, мягкая тень. Тёмные блоки (hero, профилактика, «почему мы»)
+   остаются как есть — они и так читаются как вставки другого материала.
+   Откат: убрать этот блок целиком. */
+
+:root {
+  --paper-sheet: #faf5e8;          /* лист чуть светлее пергамента */
+  --paper-rule: rgba(120, 95, 55, 0.22);   /* чернильная линейка */
+  --paper-shadow: 0 1px 2px rgba(92, 70, 38, 0.07), 0 14px 30px -20px rgba(92, 70, 38, 0.55);
+}
+
+/* лист */
+.doctor-card,
+.services__list,
+.visit-flow__list,
+.visit-flow__prep,
+.phone-consult,
+.services__areas,
+.clinic-rules-section .container > div,
+.faq__list {
+  background-color: var(--paper-sheet);
+  border: 1px solid var(--paper-rule);
+  border-radius: 14px;
+  box-shadow: var(--paper-shadow);
+}
+
+/* у карточки врача уже был свой радиус и белый фон */
+.doctor-card {
+  border-radius: var(--r-xxl);
+  padding: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--paper-rule);
+}
+
+/* списки, ставшие листом, нуждаются во внутренних полях */
+.services__list,
+.visit-flow__list,
+.faq__list {
+  padding: 8px 26px;
+}
+
+.services__areas {
+  padding: 24px 26px;
+}
+
+.phone-consult,
+.visit-flow__prep {
+  padding: 22px 26px;
+}
+
+/* разделители строк внутри листа — как линовка, а не как рамки */
+.services__item {
+  border-bottom: 1px solid var(--paper-rule);
+}
+
+.services__item:last-child {
+  border-bottom: 0;
+}
+
+.faq__item + .faq__item {
+  border-top: 1px solid var(--paper-rule);
+}
+
+/* виньетка между секциями: тонкая чернильная линия с ромбом посередине */
+.doctor + .about::before,
+.about + .visit-flow::before,
+.visit-flow + .services::before,
+.services + .clinic-news::before,
+.clinic-news + .why::before,
+.why + .faq::before {
+  content: '';
+  display: block;
+  width: min(420px, 60%);
+  height: 14px;
+  margin: 0 auto 44px;
+  background:
+    linear-gradient(to right, transparent, var(--paper-rule) 18%, var(--paper-rule) 82%, transparent) center/100% 1px no-repeat,
+    radial-gradient(circle, #8a6a3c 0 3px, transparent 3.5px) center/14px 14px no-repeat;
+  opacity: 0.7;
+}
+
+@media (max-width: 767px) {
+  .doctor-card {
+    padding: 20px;
+  }
+
+  .services__list,
+  .visit-flow__list,
+  .faq__list,
+  .services__areas,
+  .phone-consult,
+  .visit-flow__prep {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .doctor + .about::before,
+  .about + .visit-flow::before,
+  .visit-flow + .services::before,
+  .services + .clinic-news::before,
+  .clinic-news + .why::before,
+  .why + .faq::before {
+    margin-bottom: 28px;
+  }
 }

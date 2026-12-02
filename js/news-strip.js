@@ -24,16 +24,16 @@
   if (!box) return;
   var CLINIC = box.getAttribute('data-clinic');
   var page = (document.documentElement.lang || 'cs').slice(0, 2);
-  var lang = { cs: 'cs', en: 'en', ru: 'ru', uk: 'uk', pl: 'en' }[page] || 'cs';
+  var lang = { cs: 'cs', en: 'en', ru: 'ru', uk: 'uk', pl: 'en', de: 'en' }[page] || 'cs';
   var T = {
-    read: { cs: 'Číst', en: 'Read', ru: 'Читать', uk: 'Читати', pl: 'Czytaj' },
-    close: { cs: 'Zavřít', en: 'Close', ru: 'Закрыть', uk: 'Закрити', pl: 'Zamknij' },
-    book: { cs: 'Objednat se', en: 'Book an appointment', ru: 'Записаться на приём', uk: 'Записатися на прийом', pl: 'Umów wizytę' },
-    zoryx: { cs: 'Otevřít v ZORYX', en: 'Open in ZORYX', ru: 'Открыть в ZORYX', uk: 'Відкрити в ZORYX', pl: 'Otwórz w ZORYX' }
+    read: { cs: 'Číst', en: 'Read', ru: 'Читать', uk: 'Читати', pl: 'Czytaj', de: 'Lesen' },
+    close: { cs: 'Zavřít', en: 'Close', ru: 'Закрыть', uk: 'Закрити', pl: 'Zamknij', de: 'Schließen' },
+    book: { cs: 'Objednat se', en: 'Book an appointment', ru: 'Записаться на приём', uk: 'Записатися на прийом', pl: 'Umów wizytę', de: 'Termin buchen' },
+    zoryx: { cs: 'Otevřít v ZORYX', en: 'Open in ZORYX', ru: 'Открыть в ZORYX', uk: 'Відкрити в ZORYX', pl: 'Otwórz w ZORYX', de: 'In ZORYX öffnen' }
   };
   function t(k) { return T[k][page] || T[k].cs; }
   // folder of this language's static article pages (news/build.py)
-  var DIR = { ru: 'ru', uk: 'ua', cs: 'cs', en: 'en', pl: 'en' }[page] || 'cs';
+  var DIR = { ru: 'ru', uk: 'ua', cs: 'cs', en: 'en', pl: 'en', de: 'en' }[page] || 'cs';
   // root-absolute: every language page is served from the same site root
   var LOCAL = '/news/articles.json';
   var PAPER = '/assets/img/parchment.webp';
