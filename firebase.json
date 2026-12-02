@@ -22,6 +22,19 @@
         "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
       },
       {
+        "comment": "Те же страницы по «чистым» адресам: / и /cs/, /ru/ и т. д.",
+        "source": "/",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/*/",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "/*/articles/*",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
         "comment": "Картинки и шрифты не меняются — их держим в кэше неделю",
         "source": "**/*.@(webp|png|jpg|jpeg|svg|ico|woff|woff2)",
         "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
