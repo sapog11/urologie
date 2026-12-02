@@ -136,6 +136,8 @@ button {
 #services,
 #about,
 #why,
+#news,
+#faq,
 #contacts {
   scroll-margin-top: 110px;
 }
@@ -1403,6 +1405,10 @@ body.menu-open {
   font-weight: var(--fw-regular);
   line-height: var(--lh-relaxed);
   color: var(--c-main-text);
+}
+
+.clinic-news {
+  padding-bottom: 88px;
 }
 
 .why {

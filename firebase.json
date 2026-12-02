@@ -10,6 +10,7 @@
       ".firebase/**",
       ".firebaserc",
       "functions/**",
+      ".claude/**",
       "assets/img/_original/**",
       "**/*.md",
       "**/*.py"

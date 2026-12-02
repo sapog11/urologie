@@ -40,19 +40,32 @@
 
   var INK = '#4a3018';
   var css =
-    '.mcn{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 6px 22px;-webkit-overflow-scrolling:touch}' +
-    '.mcn::-webkit-scrollbar{height:8px}.mcn::-webkit-scrollbar-thumb{background:rgba(74,48,24,.3);border-radius:8px}' +
-    '.mcn-card{text-decoration:none;flex:0 0 min(340px,84vw);scroll-snap-align:start;display:flex;flex-direction:column;cursor:pointer;text-align:left;padding:14px 14px 18px;font:inherit;color:' + INK + ';' +
+    // Phones get a compact list — thumbnail left, headline right — so two or
+    // three articles are on screen at once; from a tablet up the cards open
+    // into the tall paper sheets, two then three to a row.
+    '.mcn{display:grid;grid-template-columns:1fr;gap:14px;padding:2px 0 6px}' +
+    '@media (min-width:760px){.mcn{grid-template-columns:repeat(2,1fr);gap:22px;padding:6px 0 10px}}' +
+    '@media (min-width:1100px){.mcn{grid-template-columns:repeat(3,1fr)}}' +
+    '.mcn-card{text-decoration:none;display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:center;cursor:pointer;text-align:left;padding:12px;font:inherit;color:' + INK + ';' +
       'background:#f6ecd6 url("' + PAPER + '") repeat;background-size:512px;border:1px solid rgba(74,48,24,.28);border-radius:4px;' +
       'box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 18px 30px -22px rgba(74,48,24,.55),0 2px 6px rgba(74,48,24,.12);transition:transform .2s,box-shadow .2s}' +
     '.mcn-card:hover{transform:translateY(-3px) rotate(-.3deg);box-shadow:0 22px 34px -22px rgba(74,48,24,.6),0 2px 6px rgba(74,48,24,.14)}' +
-    '.mcn-mount{position:relative;aspect-ratio:3/2;background:rgba(255,250,238,.55);border:1px solid rgba(74,48,24,.35);outline:1px solid rgba(74,48,24,.15);outline-offset:3px;padding:6px;display:flex;align-items:center;justify-content:center;margin:3px}' +
+    '.mcn-mount{position:relative;aspect-ratio:1/1;background:rgba(255,250,238,.55);border:1px solid rgba(74,48,24,.35);outline:1px solid rgba(74,48,24,.15);outline-offset:3px;padding:6px;display:flex;align-items:center;justify-content:center;margin:3px}' +
     '.mcn-img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:contain;display:block;filter:sepia(.12) saturate(.92)}' +
-    '.mcn-body{padding:16px 4px 0;display:flex;flex-direction:column;gap:8px;flex:1}' +
-    '.mcn-date{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:15px;color:rgba(74,48,24,.75)}' +
-    '.mcn-title{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;line-height:1.15;font-weight:700;color:#2f1e0e;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0}' +
-    '.mcn-text{font-size:14px;line-height:1.55;color:#4b3b2a;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0;flex:1}' +
-    '.mcn-read{font-size:14px;font-weight:700;color:#113f36;border-top:1px solid rgba(74,48,24,.2);padding-top:10px}' +
+    '.mcn-body{padding:0;display:flex;flex-direction:column;gap:5px;min-width:0}' +
+    '.mcn-date{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:14px;color:rgba(74,48,24,.75)}' +
+    '.mcn-title{font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;line-height:1.15;font-weight:700;color:#2f1e0e;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0}' +
+    '.mcn-text{display:none;font-size:14px;line-height:1.55;color:#4b3b2a;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0;flex:1}' +
+    '.mcn-read{font-size:13px;font-weight:700;color:#113f36;padding-top:2px}' +
+    '@media (min-width:760px){' +
+      '.mcn-card{display:flex;flex-direction:column;align-items:stretch;padding:14px 14px 18px}' +
+      '.mcn-mount{aspect-ratio:3/2}' +
+      '.mcn-body{padding:16px 4px 0;gap:8px;flex:1}' +
+      '.mcn-date{font-size:15px}' +
+      '.mcn-title{font-size:23px;-webkit-line-clamp:2}' +
+      '.mcn-text{display:-webkit-box}' +
+      '.mcn-read{font-size:14px;border-top:1px solid rgba(74,48,24,.2);padding-top:10px}' +
+    '}' +
     // reader
     '.mcn-ov{position:fixed;inset:0;z-index:2147483647;background:rgba(32,22,10,.72);display:flex;justify-content:center;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:16px 10px 40px}' +
     '.mcn-sheet{position:relative;width:100%;max-width:760px;height:max-content;color:' + INK + ';background:#f6ecd6 url("' + PAPER + '") repeat;background-size:512px;border-radius:4px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);padding:22px 20px 30px}' +
@@ -147,7 +160,8 @@
     local.forEach(function (a) { a.local = true; });
     var list = zoryx.concat(local)
       .filter(function (a) { return pick(a.title); })
-      .sort(function (a, b) { return String(b.createdAt).localeCompare(String(a.createdAt)); });
+      .sort(function (a, b) { return String(b.createdAt).localeCompare(String(a.createdAt)); })
+      .slice(0, 6); // two full rows on a wide screen; a phone list that stays short
     var section = box.closest('section');
     if (!list.length) { if (section) section.style.display = 'none'; return; }
     var style = document.createElement('style');
