@@ -1,11 +1,20 @@
 /*
- * MenCare news strip: the clinic's articles from ZORYX, drawn natively.
+ * MenCare news strip: the clinic's articles from ZORYX, drawn natively in the
+ * site's da Vinci look — cards are sheets of old paper, covers are prints
+ * pinned on them.
  *
- * It replaces the embedded widget, which sat in a fixed-height frame: titles
- * were cut, covers shrank to a stamp in the middle of each card. Here every
- * card has a full-width cover, a two-line title and a three-line description,
- * in the page's language; the strip scrolls sideways. A card opens the
- * article over the page (ZORYX's single-article view), Esc or ✕ closes it.
+ * Covers come in every shape (a tall supplement jar, a wide banner, a photo),
+ * so they are shown whole (contain) on a paper mount instead of being cropped
+ * to 16:9 — the old strip cut the jar in half and the robot photo to a strip.
+ *
+ * A card opens the article over the page on the same paper, rendered from the
+ * article's own text (ZORYX stores light Markdown: **bold**, blank-line
+ * paragraphs, bare links), with a booking button and a link to the article
+ * in ZORYX for likes and comments.
+ *
+ * Articles also come from news/articles.json (same shape as the ZORYX API),
+ * so a new article can show on the site before it is published in ZORYX.
+ * When ZORYX has an article with the same articleId, the ZORYX copy wins.
  *
  * Markup: <div id="mc-news" data-clinic="AAA_mencare_clinic"></div>
  */
@@ -16,24 +25,45 @@
   var CLINIC = box.getAttribute('data-clinic');
   var page = (document.documentElement.lang || 'cs').slice(0, 2);
   var lang = { cs: 'cs', en: 'en', ru: 'ru', uk: 'uk', pl: 'en' }[page] || 'cs';
-  var READ = { cs: 'Číst', en: 'Read', ru: 'Читать', uk: 'Читати', pl: 'Czytaj' }[page] || 'Číst';
-  var CLOSE = { cs: 'Zavřít', en: 'Close', ru: 'Закрыть', uk: 'Закрити', pl: 'Zamknij' }[page] || 'Zavřít';
+  var T = {
+    read: { cs: 'Číst', en: 'Read', ru: 'Читать', uk: 'Читати', pl: 'Czytaj' },
+    close: { cs: 'Zavřít', en: 'Close', ru: 'Закрыть', uk: 'Закрити', pl: 'Zamknij' },
+    book: { cs: 'Objednat se', en: 'Book an appointment', ru: 'Записаться на приём', uk: 'Записатися на прийом', pl: 'Umów wizytę' },
+    zoryx: { cs: 'Otevřít v ZORYX', en: 'Open in ZORYX', ru: 'Открыть в ZORYX', uk: 'Відкрити в ZORYX', pl: 'Otwórz w ZORYX' }
+  };
+  function t(k) { return T[k][page] || T[k].cs; }
+  // root-absolute: every language page is served from the same site root
+  var LOCAL = '/news/articles.json';
+  var PAPER = '/assets/img/parchment.webp';
 
+  var INK = '#4a3018';
   var css =
-    '.mcn{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;-webkit-overflow-scrolling:touch}' +
-    '.mcn::-webkit-scrollbar{height:8px}.mcn::-webkit-scrollbar-thumb{background:#c9e4dd;border-radius:8px}' +
-    '.mcn-card{flex:0 0 min(340px,82vw);scroll-snap-align:start;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 14px 30px -18px rgba(17,63,54,.35);display:flex;flex-direction:column;cursor:pointer;text-align:left;border:1px solid #e3efec;padding:0;font:inherit;color:inherit}' +
-    '.mcn-card:hover{transform:translateY(-2px);transition:transform .2s}' +
-    '.mcn-img{aspect-ratio:16/9;width:100%;object-fit:cover;background:#e3f4f0;display:block}' +
-    '.mcn-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}' +
-    '.mcn-date{font-size:12px;color:#54988b;font-weight:600}' +
-    '.mcn-title{font-size:17px;line-height:1.3;font-weight:700;color:#113f36;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0}' +
-    '.mcn-text{font-size:14px;line-height:1.5;color:#2E3836;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0;flex:1}' +
-    '.mcn-read{font-size:14px;font-weight:700;color:#113f36}' +
-    '.mcn-ov{position:fixed;inset:0;z-index:2147483647;background:rgba(15,14,39,.9);display:flex;flex-direction:column}' +
-    '.mcn-bar{display:flex;justify-content:flex-end;padding:10px}' +
-    '.mcn-x{border:0;border-radius:999px;padding:10px 18px;background:#fff;color:#113f36;font-weight:700;cursor:pointer}' +
-    '.mcn-ov iframe{flex:1;border:0;width:100%;max-width:900px;margin:0 auto;border-radius:16px 16px 0 0;background:#0f0e27}';
+    '.mcn{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 6px 22px;-webkit-overflow-scrolling:touch}' +
+    '.mcn::-webkit-scrollbar{height:8px}.mcn::-webkit-scrollbar-thumb{background:rgba(74,48,24,.3);border-radius:8px}' +
+    '.mcn-card{flex:0 0 min(340px,84vw);scroll-snap-align:start;display:flex;flex-direction:column;cursor:pointer;text-align:left;padding:14px 14px 18px;font:inherit;color:' + INK + ';' +
+      'background:#f6ecd6 url("' + PAPER + '") repeat;background-size:512px;border:1px solid rgba(74,48,24,.28);border-radius:4px;' +
+      'box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 18px 30px -22px rgba(74,48,24,.55),0 2px 6px rgba(74,48,24,.12);transition:transform .2s,box-shadow .2s}' +
+    '.mcn-card:hover{transform:translateY(-3px) rotate(-.3deg);box-shadow:0 22px 34px -22px rgba(74,48,24,.6),0 2px 6px rgba(74,48,24,.14)}' +
+    '.mcn-mount{position:relative;aspect-ratio:3/2;background:rgba(255,250,238,.55);border:1px solid rgba(74,48,24,.35);outline:1px solid rgba(74,48,24,.15);outline-offset:3px;padding:6px;display:flex;align-items:center;justify-content:center;margin:3px}' +
+    '.mcn-img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:contain;display:block;filter:sepia(.12) saturate(.92)}' +
+    '.mcn-body{padding:16px 4px 0;display:flex;flex-direction:column;gap:8px;flex:1}' +
+    '.mcn-date{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:15px;color:rgba(74,48,24,.75)}' +
+    '.mcn-title{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;line-height:1.15;font-weight:700;color:#2f1e0e;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0}' +
+    '.mcn-text{font-size:14px;line-height:1.55;color:#4b3b2a;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0;flex:1}' +
+    '.mcn-read{font-size:14px;font-weight:700;color:#113f36;border-top:1px solid rgba(74,48,24,.2);padding-top:10px}' +
+    // reader
+    '.mcn-ov{position:fixed;inset:0;z-index:2147483647;background:rgba(32,22,10,.72);display:flex;justify-content:center;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:16px 10px 40px}' +
+    '.mcn-sheet{position:relative;width:100%;max-width:760px;height:max-content;color:' + INK + ';background:#f6ecd6 url("' + PAPER + '") repeat;background-size:512px;border-radius:4px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);padding:22px 20px 30px}' +
+    '@media (min-width:700px){.mcn-sheet{padding:40px 52px 46px}}' +
+    '.mcn-x{position:sticky;top:0;float:right;margin:-8px -6px 0 12px;z-index:2;border:1px solid rgba(74,48,24,.35);border-radius:999px;padding:8px 14px;background:#fbf4e4;color:#113f36;font:inherit;font-weight:700;cursor:pointer}' +
+    '.mcn-sheet .mcn-mount{aspect-ratio:auto;margin:6px 3px 22px}.mcn-sheet .mcn-img{position:static;width:100%;height:auto;max-height:60vh}' +
+    '.mcn-sheet h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(28px,6vw,40px);line-height:1.1;margin:6px 0 4px;color:#2f1e0e}' +
+    '.mcn-art{font-size:16px;line-height:1.7;color:#3b2b1a}.mcn-art p{margin:0 0 14px}.mcn-art strong{color:#2f1e0e}' +
+    '.mcn-art p.mcn-h{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:700;margin:24px 0 8px;color:#2f1e0e}' +
+    '.mcn-art a{color:#113f36;word-break:break-word}' +
+    '.mcn-foot{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:24px;padding-top:18px;border-top:1px solid rgba(74,48,24,.25)}' +
+    '.mcn-book{border:0;border-radius:999px;padding:13px 26px;background:#113f36;color:#fff;font:inherit;font-weight:700;cursor:pointer}' +
+    '.mcn-zx{color:#113f36;font-weight:600}';
 
   function pick(v) {
     if (!v) return '';
@@ -47,6 +77,21 @@
     try { return new Date(iso).toLocaleDateString(page === 'uk' ? 'uk-UA' : page, { day: 'numeric', month: 'long', year: 'numeric' }); }
     catch (e) { return ''; }
   }
+  // ZORYX's light Markdown: **bold**, paragraphs on blank lines, bare links
+  function render(md) {
+    return String(md || '').split(/\n\s*\n/).map(function (block) {
+      var html = esc(block.trim())
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+        .replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)])/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')
+        .replace(/\n/g, '<br>');
+      // a paragraph that is nothing but bold text reads as a heading
+      var heading = /^<strong>[^<]*<\/strong>$/.test(html);
+      return '<p' + (heading ? ' class="mcn-h"' : '') + '>' + (heading ? html.replace(/<\/?strong>/g, '') : html) + '</p>';
+    }).join('');
+  }
+  function cover(a) {
+    return '<div class="mcn-mount">' + (a.photoUrl ? '<img class="mcn-img" loading="lazy" alt="" src="' + esc(a.photoUrl) + '">' : '') + '</div>';
+  }
 
   var overlay = null;
   function close() {
@@ -56,43 +101,71 @@
     document.removeEventListener('keydown', onKey);
   }
   function onKey(e) { if (e.key === 'Escape') close(); }
-  function open(id) {
+  function open(a) {
     close();
     overlay = document.createElement('div');
     overlay.className = 'mcn-ov';
-    overlay.innerHTML = '<div class="mcn-bar"><button class="mcn-x" type="button">✕ ' + CLOSE + '</button></div>' +
-      '<iframe title="ZORYX" src="https://zoryx.app/clinic/articles/' + encodeURIComponent(CLINIC) + '?lang=' + lang + '&article=' + encodeURIComponent(id) + '"></iframe>';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', pick(a.title));
+    overlay.innerHTML = '<article class="mcn-sheet">' +
+      '<button class="mcn-x" type="button">✕ ' + t('close') + '</button>' +
+      '<span class="mcn-date">' + esc(date(a.createdAt)) + '</span>' +
+      '<h2>' + esc(pick(a.title)) + '</h2>' +
+      cover(a) +
+      '<div class="mcn-art">' + render(pick(a.content) || pick(a.description)) + '</div>' +
+      '<div class="mcn-foot"><button class="mcn-book" type="button">🗓 ' + t('book') + '</button>' +
+      (a.local ? '' : '<a class="mcn-zx" target="_blank" rel="noopener" href="https://zoryx.app/clinic/articles/' + encodeURIComponent(CLINIC) + '?lang=' + lang + '&article=' + encodeURIComponent(a.articleId) + '">' + t('zoryx') + ' ↗</a>') +
+      '</div></article>';
     overlay.querySelector('.mcn-x').addEventListener('click', close);
+    overlay.querySelector('.mcn-book').addEventListener('click', function () {
+      close();
+      var opener = document.querySelector('[data-appointment-btn]');
+      if (opener) opener.click();
+    });
     overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
     document.body.appendChild(overlay);
     document.body.style.overflow = 'hidden';
     document.addEventListener('keydown', onKey);
+    overlay.querySelector('.mcn-x').focus();
   }
 
-  fetch('https://zoryx.app/api/articles?clinicId=' + encodeURIComponent(CLINIC) + '&limit=12')
-    .then(function (r) { return r.ok ? r.json() : { articles: [] }; })
-    .then(function (data) {
-      var list = (data.articles || []).filter(function (a) { return pick(a.title); });
-      var section = box.closest('section');
-      if (!list.length) { if (section) section.style.display = 'none'; return; }
-      var style = document.createElement('style');
-      style.textContent = css;
-      document.head.appendChild(style);
-      box.className = 'mcn';
-      box.innerHTML = list.map(function (a) {
-        return '<button class="mcn-card" type="button" data-id="' + esc(a.articleId) + '">' +
-          (a.photoUrl ? '<img class="mcn-img" loading="lazy" alt="" src="' + esc(a.photoUrl) + '">' : '<div class="mcn-img"></div>') +
-          '<div class="mcn-body"><span class="mcn-date">' + esc(date(a.createdAt)) + '</span>' +
-          '<h3 class="mcn-title">' + esc(pick(a.title)) + '</h3>' +
-          '<p class="mcn-text">' + esc(pick(a.description)) + '</p>' +
-          '<span class="mcn-read">' + READ + ' →</span></div></button>';
-      }).join('');
-      box.querySelectorAll('.mcn-card').forEach(function (c) {
-        c.addEventListener('click', function () { open(c.getAttribute('data-id')); });
-      });
-    })
-    .catch(function () {
-      var section = box.closest('section');
-      if (section) section.style.display = 'none';
+  function get(url) {
+    return fetch(url).then(function (r) { return r.ok ? r.json() : { articles: [] }; }).catch(function () { return { articles: [] }; });
+  }
+
+  Promise.all([
+    get('https://zoryx.app/api/articles?clinicId=' + encodeURIComponent(CLINIC) + '&limit=12'),
+    get(LOCAL)
+  ]).then(function (res) {
+    var zoryx = res[0].articles || [];
+    var seen = {};
+    zoryx.forEach(function (a) { seen[a.articleId] = true; });
+    var local = (res[1].articles || []).filter(function (a) { return !seen[a.articleId]; });
+    local.forEach(function (a) { a.local = true; });
+    var list = zoryx.concat(local)
+      .filter(function (a) { return pick(a.title); })
+      .sort(function (a, b) { return String(b.createdAt).localeCompare(String(a.createdAt)); });
+    var section = box.closest('section');
+    if (!list.length) { if (section) section.style.display = 'none'; return; }
+    var style = document.createElement('style');
+    style.textContent = css;
+    document.head.appendChild(style);
+    // the serif for titles; until it arrives (or if it never does) Georgia stands in
+    var font = document.createElement('link');
+    font.rel = 'stylesheet';
+    font.href = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,500&display=swap';
+    document.head.appendChild(font);
+    box.className = 'mcn';
+    box.innerHTML = list.map(function (a, i) {
+      return '<button class="mcn-card" type="button" data-i="' + i + '">' + cover(a) +
+        '<div class="mcn-body"><span class="mcn-date">' + esc(date(a.createdAt)) + '</span>' +
+        '<h3 class="mcn-title">' + esc(pick(a.title)) + '</h3>' +
+        '<p class="mcn-text">' + esc(pick(a.description)) + '</p>' +
+        '<span class="mcn-read">' + t('read') + ' →</span></div></button>';
+    }).join('');
+    box.querySelectorAll('.mcn-card').forEach(function (c) {
+      c.addEventListener('click', function () { open(list[+c.getAttribute('data-i')]); });
     });
+  });
 })();
