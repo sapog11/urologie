@@ -32,6 +32,8 @@
     zoryx: { cs: 'Otevřít v ZORYX', en: 'Open in ZORYX', ru: 'Открыть в ZORYX', uk: 'Відкрити в ZORYX', pl: 'Otwórz w ZORYX' }
   };
   function t(k) { return T[k][page] || T[k].cs; }
+  // folder of this language's static article pages (news/build.py)
+  var DIR = { ru: 'ru', uk: 'ua', cs: 'cs', en: 'en', pl: 'en' }[page] || 'cs';
   // root-absolute: every language page is served from the same site root
   var LOCAL = '/news/articles.json';
   var PAPER = '/assets/img/parchment.webp';
@@ -40,7 +42,7 @@
   var css =
     '.mcn{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 6px 22px;-webkit-overflow-scrolling:touch}' +
     '.mcn::-webkit-scrollbar{height:8px}.mcn::-webkit-scrollbar-thumb{background:rgba(74,48,24,.3);border-radius:8px}' +
-    '.mcn-card{flex:0 0 min(340px,84vw);scroll-snap-align:start;display:flex;flex-direction:column;cursor:pointer;text-align:left;padding:14px 14px 18px;font:inherit;color:' + INK + ';' +
+    '.mcn-card{text-decoration:none;flex:0 0 min(340px,84vw);scroll-snap-align:start;display:flex;flex-direction:column;cursor:pointer;text-align:left;padding:14px 14px 18px;font:inherit;color:' + INK + ';' +
       'background:#f6ecd6 url("' + PAPER + '") repeat;background-size:512px;border:1px solid rgba(74,48,24,.28);border-radius:4px;' +
       'box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 18px 30px -22px rgba(74,48,24,.55),0 2px 6px rgba(74,48,24,.12);transition:transform .2s,box-shadow .2s}' +
     '.mcn-card:hover{transform:translateY(-3px) rotate(-.3deg);box-shadow:0 22px 34px -22px rgba(74,48,24,.6),0 2px 6px rgba(74,48,24,.14)}' +
@@ -158,14 +160,29 @@
     document.head.appendChild(font);
     box.className = 'mcn';
     box.innerHTML = list.map(function (a, i) {
-      return '<button class="mcn-card" type="button" data-i="' + i + '">' + cover(a) +
+      // local articles have their own indexable page; link to it so crawlers follow
+      var open_ = a.local && a.slug ? '<a class="mcn-card" href="/' + DIR + '/articles/' + esc(a.slug) + '.html" data-i="' + i + '">' : '<button class="mcn-card" type="button" data-i="' + i + '">';
+      var close_ = a.local && a.slug ? '</a>' : '</button>';
+      return open_ + cover(a) +
         '<div class="mcn-body"><span class="mcn-date">' + esc(date(a.createdAt)) + '</span>' +
         '<h3 class="mcn-title">' + esc(pick(a.title)) + '</h3>' +
         '<p class="mcn-text">' + esc(pick(a.description)) + '</p>' +
-        '<span class="mcn-read">' + t('read') + ' →</span></div></button>';
+        '<span class="mcn-read">' + t('read') + ' →</span></div>' + close_;
     }).join('');
     box.querySelectorAll('.mcn-card').forEach(function (c) {
-      c.addEventListener('click', function () { open(list[+c.getAttribute('data-i')]); });
+      c.addEventListener('click', function (e) {
+        // plain click reads in place; ctrl/cmd-click still opens the article page
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        open(list[+c.getAttribute('data-i')]);
+      });
     });
   });
+
+  if (/[?&]book=1\b/.test(location.search)) {
+    window.addEventListener('load', function () {
+      var opener = document.querySelector('[data-appointment-btn]');
+      if (opener) opener.click();
+    });
+  }
 })();

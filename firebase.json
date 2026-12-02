@@ -11,7 +11,8 @@
       ".firebaserc",
       "functions/**",
       "assets/img/_original/**",
-      "**/*.md"
+      "**/*.md",
+      "**/*.py"
     ],
     "redirects": [
       {
