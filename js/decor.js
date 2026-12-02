@@ -20,12 +20,13 @@
   // natural widths of the desktop files, so each drawing is scaled from its own size
   var NAT = {
     robot: 507, konzole: 352, rameno: 378, ruce: 378, nastroje: 557, operace: 484, manipulator: 560,
-    kruh: 184, system: 560, nastroje2: 350, vitruvius: 151, kidneys: 620, prague: 900, panorama: 1100
+    kruh: 184, system: 560, nastroje2: 350, vitruvius: 151, kidneys: 620, prague: 900, panorama: 1100,
+    mechyr: 760, uroskopie: 760
   };
   // first drawing of a section, by id
   var BY_SECTION = {
-    doctor: 'robot', about: 'system', visit: 'ruce', areas: 'kidneys',
-    sti: 'nastroje2', services: 'konzole', news: 'operace', why: 'nastroje', faq: 'manipulator'
+    doctor: 'robot', about: 'system', visit: 'uroskopie', areas: 'kidneys',
+    sti: 'nastroje2', services: 'mechyr', news: 'operace', why: 'nastroje', faq: 'manipulator'
   };
   // everything else, and the second drawing of tall sections, comes from here
   var VERSIUS = ['manipulator', 'rameno', 'ruce', 'nastroje', 'operace', 'system', 'nastroje2', 'konzole', 'robot'];
