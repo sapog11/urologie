@@ -5,10 +5,12 @@
  * на странице, но виджет открывается с уже выбранным врачом и днём. Пациент
  * может сменить и врача, и дату — предвыбор лишь экономит два шага.
  *
- * Блоков на странице несколько: один общий по клинике (в шапке) и по одному
- * в карточках врачей, которые ведут приём. Карточный блок несёт data-doctor —
- * тогда спрашиваем окно именно этого врача, а не самое раннее по клинике,
- * иначе у обоих врачей стояла бы одна и та же дата.
+ * Блоков на странице несколько: общие (в шапке и в зелёной плашке) и блок в
+ * карточке уролога. Все они показывают окно уролога MUDr. Kiryl Kuzmitski.
+ * Самое раннее окно «по клинике» брать нельзя: в ZORYX в том же расписании
+ * стоят понедельничные заборы крови у сестры (doctorId odberova_sestra), и
+ * сайт обещал пациенту «ближайшую запись» на понедельник, когда уролога нет.
+ * Блок с data-doctor спрашивает своего врача, остальные — уролога.
  *
  * Если сервис недоступен или свободных слотов нет, блок остаётся скрытым:
  * лучше не показать ничего, чем показать устаревшую дату.
@@ -21,6 +23,8 @@
   // treats any failure as "service unavailable" — so the block silently kept
   // the old behaviour instead of opening the widget on the shown slot.
   var EMBED = 'https://zoryx.app/clinic/embed/' + CLINIC_ID;
+  // MUDr. Kiryl Kuzmitski — the urologist whose slots the site advertises
+  var UROLOGIST_ID = 'ob9tnxjkq';
 
   var LOCALES = {
     ru: { locale: 'ru-RU', today: 'сегодня', tomorrow: 'завтра', at: 'в' },
@@ -42,13 +46,15 @@
       var valueEl = box.querySelector('[data-next-slot-value]');
       if (!valueEl) return;
 
-      var doctorId = box.getAttribute('data-doctor') || '';
-      var url = API + (doctorId ? '&doctorId=' + encodeURIComponent(doctorId) : '');
+      var doctorId = box.getAttribute('data-doctor') || UROLOGIST_ID;
+      var url = API + '&doctorId=' + encodeURIComponent(doctorId);
 
       fetch(url)
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (data) {
           if (!data || !data.date) return;
+          // never advertise somebody else's slot (e.g. the nurse's blood draws)
+          if (data.doctorId && data.doctorId !== doctorId) return;
 
           var slot = new Date(data.date + 'T' + (data.time || '09:00') + ':00');
           if (isNaN(slot.getTime())) return;
@@ -68,7 +74,7 @@
           // тот день, у которого время свободно. Пациент может сменить и врача,
           // и дату — предвыбор лишь экономит два шага.
           var embedUrl = EMBED + '?lang=' + widgetLang + '&date=' + encodeURIComponent(data.date);
-          if (data.doctorId) embedUrl += '&doctor=' + encodeURIComponent(data.doctorId);
+          embedUrl += '&doctor=' + encodeURIComponent(doctorId);
           if (data.time) embedUrl += '&time=' + encodeURIComponent(data.time);
 
           box.addEventListener('click', function () {
