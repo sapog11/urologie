@@ -976,11 +976,13 @@
     gap: 0;
   }
 
+  /* padding здесь не обнуляем: прайс стал бумажным листом с рамкой, и без
+     внутренних полей текст слева и цена справа упираются в её край */
   .services__list {
     width: 100%;
     flex: none;
     margin: 0;
-    padding: 0;
+    padding: 8px 16px;
   }
 
   .about .container {
