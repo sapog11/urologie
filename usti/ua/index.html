@@ -521,17 +521,6 @@
 .versius-fig figcaption{margin-top:10px;font-size:14.5px;line-height:1.45;color:var(--c-main-text);text-align:center}
 .versius-fig figcaption b{color:var(--c-main)}
 </style>
-<style id="usti-book-css">
-/* Белый фон в модалке давал сам iframe записи; без него карточка висела
-   прозрачной поверх первого экрана — поэтому рисуем подложку сами. */
-.usti-book{background:#fff;border-radius:16px;padding:28px 22px;text-align:center;
-  box-shadow:0 18px 40px -26px rgba(17,63,54,.6)}
-.usti-book__head{margin:0 0 12px;font-size:22px;line-height:1.3;color:#113f36}
-.usti-book__body{margin:0 0 18px;font-size:16.5px;line-height:1.7;color:#2f1e0e}
-.usti-book__contacts{margin:0;font-size:19px;line-height:1.9}
-.usti-book__contacts a{color:#113f36;font-weight:700;text-decoration:none}
-.usti-book__contacts a:hover{text-decoration:underline}
-</style>
 <style id="usti-pre-css">
 .usti-pre{max-width:720px;margin:0 auto 36px;padding:26px 28px;border-radius:14px;
   background:#faf5e8;border:1px solid rgba(120,95,55,.22);
@@ -1249,14 +1238,15 @@
           <path d="M6 18L18 6M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
       </button>
-      <div class="usti-book">
-        <h3 class="usti-book__head">Передзапис телефоном</h3>
-        <p class="usti-book__body">Онлайн-форма для філії відкриється разом із першим прийомом. Поки записуємо телефоном і поштою: назвіть зручний день — вівторок або середу лютого — і час між 14:00 і 18:00.</p>
-        <p class="usti-book__contacts">
-          📞 <a href="tel:+420733551133">+420 733 55 11 33</a><br>
-          ✉️ <a href="mailto:info@mencare.cz">info@mencare.cz</a>
-        </p>
-      </div>
+      <p class="appointment-modal__note">📝 Запис відбувається в застосунку <strong>ZORYX</strong> — це форма нижче. Зареєструйтеся в ньому <strong>під своїм e-mail</strong>, а ім'я та прізвище вкажіть <strong>латиницею</strong>, як у паспорті. Так ми швидше оформимо документи в амбулаторії, а згодом ви побачите в застосунку свої медичні висновки та результати аналізів.</p>
+      <iframe
+        id="zoryx-booking-widget"
+        src="https://zoryx.app/clinic/embed/AAA_mencare_usti?lang=uk&amp;date=2027-02-02"
+        width="100%"
+        height="700"
+        style="border:none;border-radius:12px;width:100%;max-width:100%;"
+        title="Онлайн-запис"
+      ></iframe>
   <script>
     // ZORYX booking widget reports its real content height — resize the iframe
     // to match so the form is never clipped and there is no nested scrollbar.

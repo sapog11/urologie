@@ -24,6 +24,7 @@
 Скрипт перезаписывает usti/<язык>/index.html и копирует assets, css и js.
 Копии статики в git не хранятся (см. .gitignore) — перед деплоем собрать.
 """
+import json
 import os
 import re
 import shutil
@@ -40,10 +41,10 @@ MAIN = 'https://mencare.cz'
 
 CLINIC_PRAHA = 'AAA_mencare_clinic'
 CLINIC_USTI = 'AAA_mencare_usti'
-# Пока клиники филиала нет в ZORYX, виджет показывал бы «Klinika nenalezena».
-# До её создания кнопка «Записаться» открывает карточку с телефоном и почтой.
-# Как только клиника заведена — поставить True и пересобрать.
-CLINIC_READY = False
+# Предзапись идёт через резервацию ZORYX — ту же форму, что в Праге, только
+# на клинику филиала. Форма открывается сразу на феврале: приём начинается
+# с него, и в декабре пациент видел бы пустой календарь.
+FIRST_DAY = '2027-02-02'  # первый вторник февраля
 # врач, чьи окна показывает блок «ближайшая запись» в Усти
 UROLOGIST_USTI = 'ob9tnxjkq'
 
@@ -229,56 +230,6 @@ FIXUPS = {
     ],
 }
 
-# карточка вместо виджета записи, пока клиники нет в ZORYX
-BOOK = {
-    'ru': ('Предзапись по телефону',
-           'Онлайн-форма для филиала откроется вместе с первым приёмом. '
-           'Пока записываем по телефону и почте: назовите удобный день — '
-           'вторник или среду февраля — и время между 14:00 и 18:00.'),
-    'uk': ('Передзапис телефоном',
-           'Онлайн-форма для філії відкриється разом із першим прийомом. '
-           'Поки записуємо телефоном і поштою: назвіть зручний день — '
-           'вівторок або середу лютого — і час між 14:00 і 18:00.'),
-    'cs': ('Předregistrace telefonicky',
-           'Online formulář pro pobočku spustíme spolu s prvními ordinačními '
-           'hodinami. Zatím zapisujeme telefonicky a e-mailem: řekněte nám den — '
-           'únorové úterý nebo středu — a čas mezi 14:00 a 18:00.'),
-    'en': ('Pre-registration by phone',
-           'The online form for the branch opens together with the first clinic day. '
-           'For now we book by phone and e-mail: tell us the day — a Tuesday or '
-           'Wednesday in February — and a time between 14:00 and 18:00.'),
-    'pl': ('Zapisy wstępne telefonicznie',
-           'Formularz online dla filii uruchomimy wraz z pierwszym dniem przyjęć. '
-           'Na razie zapisujemy telefonicznie i mailowo: podaj dzień — lutowy '
-           'wtorek lub środę — i godzinę między 14:00 a 18:00.'),
-    'de': ('Vorab-Anmeldung per Telefon',
-           'Das Online-Formular für die Filiale öffnet mit dem ersten Sprechtag. '
-           'Bis dahin nehmen wir Anmeldungen telefonisch und per E-Mail entgegen: '
-           'Nennen Sie uns den Tag — einen Dienstag oder Mittwoch im Februar — '
-           'und eine Zeit zwischen 14:00 und 18:00 Uhr.'),
-}
-
-BOOK_CARD = '''<div class="usti-book">
-        <h3 class="usti-book__head">{head}</h3>
-        <p class="usti-book__body">{body}</p>
-        <p class="usti-book__contacts">
-          📞 <a href="tel:+420733551133">+420 733 55 11 33</a><br>
-          ✉️ <a href="mailto:info@mencare.cz">info@mencare.cz</a>
-        </p>
-      </div>'''
-
-BOOK_CSS = '''<style id="usti-book-css">
-/* Белый фон в модалке давал сам iframe записи; без него карточка висела
-   прозрачной поверх первого экрана — поэтому рисуем подложку сами. */
-.usti-book{background:#fff;border-radius:16px;padding:28px 22px;text-align:center;
-  box-shadow:0 18px 40px -26px rgba(17,63,54,.6)}
-.usti-book__head{margin:0 0 12px;font-size:22px;line-height:1.3;color:#113f36}
-.usti-book__body{margin:0 0 18px;font-size:16.5px;line-height:1.7;color:#2f1e0e}
-.usti-book__contacts{margin:0;font-size:19px;line-height:1.9}
-.usti-book__contacts a{color:#113f36;font-weight:700;text-decoration:none}
-.usti-book__contacts a:hover{text-decoration:underline}
-</style>'''
-
 BANNER = '''
     <div class="usti-pre">
       <span class="usti-pre__badge">{badge}</span>
@@ -300,6 +251,7 @@ BANNER_CSS = '''<style id="usti-pre-css">
 @media (max-width:767px){.usti-pre{padding:20px 18px;margin-bottom:28px}.usti-pre__head{font-size:19px}
   .usti-pre__body{font-size:16px}}
 </style>'''
+
 
 
 # ── вырезание блоков ────────────────────────────────────────────────────────
@@ -403,6 +355,9 @@ def build_page(src_rel, lang):
     s = s.replace('· mencare.cz', '· usti.mencare.cz')
 
     # 4. запись — в клинику филиала, новости остаются общими
+    s = re.sub(r'/clinic/embed/' + CLINIC_PRAHA + r'\?lang=([a-z]{2})',
+               lambda m: '/clinic/embed/%s?lang=%s&amp;date=%s' % (CLINIC_USTI, m.group(1), FIRST_DAY),
+               s)
     s = s.replace('/clinic/embed/' + CLINIC_PRAHA, '/clinic/embed/' + CLINIC_USTI)
     s = s.replace("e.data.clinicId !== '%s'" % CLINIC_PRAHA,
                   "e.data.clinicId !== '%s'" % CLINIC_USTI)
@@ -467,17 +422,7 @@ def build_page(src_rel, lang):
     for i, block in enumerate(kept):
         s = s.replace('\x00KEEP%d\x00' % i, block)
 
-    # 7. запись: виджет или карточка с телефоном, пока клиники нет в ZORYX
-    if not CLINIC_READY:
-        head, body = BOOK[lang]
-        card = BOOK_CARD.format(head=head, body=body)
-        s, n = re.subn(r'<p class="appointment-modal__note">.*?</iframe>',
-                       lambda m: card, s, count=1, flags=re.S)
-        if not n:
-            notes.append('не нашёл виджет записи, чтобы заменить его карточкой')
-        s = s.replace('</head>', BOOK_CSS + '\n</head>', 1)
-
-    # 8. плашка предзаписи
+    # 7. плашка предзаписи
     s = s.replace('</head>', BANNER_CSS + '\n</head>', 1)
     m = re.search(r'<div class="container">', s[s.find('<main'):])
     if m:
