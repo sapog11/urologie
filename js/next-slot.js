@@ -16,7 +16,10 @@
  * лучше не показать ничего, чем показать устаревшую дату.
  */
 (function () {
-  var CLINIC_ID = 'AAA_mencare_clinic';
+  // Клиника и врач берутся со <html data-clinic data-urologist>: Прага и филиал
+  // в Усти-над-Лабем живут на разных поддоменах, но делят этот файл.
+  var root = document.documentElement;
+  var CLINIC_ID = root.getAttribute('data-clinic') || 'AAA_mencare_clinic';
   var API = 'https://zoryx.app/api/schedules?mode=next&clinicId=' + CLINIC_ID;
   // Was referenced below but never declared, so building the preselect URL threw
   // a ReferenceError. The throw landed in the .catch() at the bottom, which
@@ -24,7 +27,7 @@
   // the old behaviour instead of opening the widget on the shown slot.
   var EMBED = 'https://zoryx.app/clinic/embed/' + CLINIC_ID;
   // MUDr. Kiryl Kuzmitski — the urologist whose slots the site advertises
-  var UROLOGIST_ID = 'ob9tnxjkq';
+  var UROLOGIST_ID = root.getAttribute('data-urologist') || 'ob9tnxjkq';
 
   var LOCALES = {
     ru: { locale: 'ru-RU', today: 'сегодня', tomorrow: 'завтра', at: 'в' },

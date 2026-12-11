@@ -175,7 +175,10 @@
     box.className = 'mcn';
     box.innerHTML = list.map(function (a, i) {
       // local articles have their own indexable page; link to it so crawlers follow
-      var open_ = a.local && a.slug ? '<a class="mcn-card" href="/' + DIR + '/articles/' + esc(a.slug) + '.html" data-i="' + i + '">' : '<button class="mcn-card" type="button" data-i="' + i + '">';
+      // Статьи живут только на основном домене: филиал ссылается туда, чтобы
+      // не плодить одинаковые страницы на двух адресах (дубли в выдаче).
+      var base = box.getAttribute('data-article-base') || '';
+      var open_ = a.local && a.slug ? '<a class="mcn-card" href="' + base + '/' + DIR + '/articles/' + esc(a.slug) + '.html" data-i="' + i + '">' : '<button class="mcn-card" type="button" data-i="' + i + '">';
       var close_ = a.local && a.slug ? '</a>' : '</button>';
       return open_ + cover(a) +
         '<div class="mcn-body"><span class="mcn-date">' + esc(date(a.createdAt)) + '</span>' +

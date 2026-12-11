@@ -6,3 +6,11 @@ functions/.env
 node_modules/
 .firebase/
 functions/firebase-debug.log
+
+# Филиал: страницы собираются скриптом, статика копируется из корня
+usti/assets/
+usti/css/
+usti/js/
+usti/favicon.svg
+usti/green-logo.svg
+usti/news/
