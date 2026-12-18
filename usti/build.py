@@ -31,6 +31,9 @@ import shutil
 import sys
 from urllib.parse import quote_plus
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import dresden  # noqa: E402  (Dresden SEO, block and /dresden/ landing)
+
 sys.stdout.reconfigure(encoding='utf-8')
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -320,7 +323,7 @@ def swap_meta(html, name, value, attr='name'):
 
 def build_page(src_rel, lang):
     s = open(os.path.join(ROOT, src_rel), encoding='utf-8').read()
-    t = T[lang]
+    t = dict(T[lang], **dresden.SEO.get(lang, {}))
     notes = []
 
     # 1. врачи, которых в филиале нет
@@ -431,6 +434,9 @@ def build_page(src_rel, lang):
     else:
         notes.append('не нашёл, куда вставить плашку')
 
+    # 8. Дрезден: блок под плашкой, FAQ, areaServed (de и ru)
+    s = dresden.apply(s, lang)
+
     return s, notes
 
 
@@ -458,7 +464,11 @@ def main():
     shutil.copy2(os.path.join(ROOT, 'green-logo.svg'), os.path.join(OUT, 'green-logo.svg'))
     print('статика скопирована: assets, css, js, favicon.svg, green-logo.svg')
 
-    urls = [SITE + '/'] + [SITE + '/' + rel.rsplit('/', 1)[0] + '/' for rel, _ in PAGES[1:]]
+    os.makedirs(os.path.join(OUT, 'dresden'), exist_ok=True)
+    open(os.path.join(OUT, 'dresden', 'index.html'), 'w', encoding='utf-8').write(dresden.landing())
+    print('dresden/index.html — посадочная страница для Дрездена')
+
+    urls = [SITE + '/'] + [SITE + '/' + rel.rsplit('/', 1)[0] + '/' for rel, _ in PAGES[1:]] + [SITE + '/dresden/']
     body = '\n'.join(
         '  <url><loc>%s</loc><changefreq>weekly</changefreq><priority>%s</priority></url>'
         % (u, '1.0' if u.endswith(('/ru/', '/')) else '0.8') for u in urls)
