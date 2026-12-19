@@ -19,6 +19,9 @@ CSS = '''<style id="lp-css">
 .lp--tint{background:#f4f1e8}
 .lp__lead{max-width:760px;margin:0 auto 28px;font-size:18px;line-height:1.75;color:var(--c-main-text);text-align:center}
 .lp__text{max-width:760px;margin:0 auto}
+.lp__plate{max-width:900px;margin:0 auto 26px}
+.lp__plate img{width:100%;height:auto;display:block;border-radius:14px}
+.lp__plate figcaption{margin-top:8px;font-size:14px;color:var(--c-text-gray);text-align:center}
 .lp__person{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start;max-width:980px;margin:0 auto}
 .lp__person img{width:100%;height:auto;border-radius:18px;display:block;box-shadow:0 20px 44px -28px rgba(17,63,54,.6)}
 .lp__person .lp__text{max-width:none;margin:0}
@@ -158,10 +161,14 @@ def _ru_urolog_praha():
     <section class="lp" id="urgent">
       <div class="container">
         <h2 class="section-title">Если прихватило ночью</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/kladno-plate.webp" alt="Ночной фонарь, колокол и песочные часы — рисунок в стиле кодексов да Винчи" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Ночная служба — гравюра в стиле кодексов да Винчи</figcaption>
+        </figure>
         <div class="lp__text">
           <p>Почечная колика, резь при мочеиспускании, кровь в моче, внезапная боль в мошонке, невозможность помочиться — это не те вещи, с которыми ждут до понедельника. <strong>Телефон +420 733 55 11 33 работает круглосуточно</strong>, и на той стороне отвечает человек, а не автоответчик.</p>
           <p>Что можно решить по телефону ещё до приёма: врач подскажет, что из обезболивающих уместно именно в вашем случае, сколько пить и чего избегать, чтобы состояние не ухудшилось; при необходимости назначит анализы заранее — и на приём вы придёте уже с результатами, не теряя второй визит.</p>
-          <p>А когда по описанию понятно, что ждать нельзя, мы <strong>направим на острый урологический приём в Областной больнице Кладно — он работает круглосуточно, 24/7</strong>. Разница принципиальная: в большинстве больниц с почечной коликой вы попадаете в общий приёмный покой и ждёте, пока до вас дойдёт уролог. В Кладно ургентный приём именно урологический, и заведует этим отделением заведующий нашей амбулатории.</p>
+          <p>А когда по описанию понятно, что ждать нельзя, мы <strong>направим на острый урологический приём в Областной больнице Кладно — он работает круглосуточно, 24/7</strong>. Разница принципиальная: в большинстве больниц с почечной коликой вы попадаете в общий приёмный покой и ждёте, пока до вас дойдёт уролог. В Кладно ургентный приём именно урологический: по данным самой больницы, это единственное отделение с непрерывной круглосуточной урологической службой на всей территории между Прагой, Мостом, Карловыми Варами, Пльзенем и Писеком. Заведует им заведующий нашей амбулатории.</p>
         </div>
       </div>
     </section>
@@ -290,14 +297,32 @@ def _ru_kocarek():
         <div class="lp__person">
           <img src="../../assets/img/doctor-photo-jiri.jpg" alt="MUDr. Jiří Kočárek Ph.D., MBA — заведующий амбулатории MenCare" width="458" height="458" loading="lazy" decoding="async">
           <div class="lp__text">
-          <p>Более тридцати лет в урологии — в одной специальности, без смены профиля. Сегодня он <strong>заведует урологическим отделением Областной больницы Кладно</strong>: это полноценное больничное отделение с операционными, госпитализацией и дежурствами, а не кабинет при частной клинике.</p>
-          <p>С 2006 года преподаёт на <strong>1-м и 3-м медицинских факультетах Карлова университета</strong> — то есть учит тех, кто становится урологами в Чехии. Кандидатская степень Ph.D., управленческое образование MBA.</p>
-          <p>Состоит в <strong>Европейской ассоциации урологов (EAU)</strong> и <strong>Международном обществе андрологии (ISA)</strong>. Это не формальность: именно через такие сообщества в практику приходят новые протоколы лечения, и врач, который в них состоит, работает по сегодняшним стандартам, а не по тем, что были актуальны в год его выпуска.</p>
+          <p>Более тридцати лет в урологии — в одной специальности, без смены профиля. Он из врачебной семьи: дед был практикующим врачом, дядя — ортопедом, тётя — терапевтом. После военно-медицинской подготовки и работы в Центральном военном госпитале в Праге возглавил урологию в Областной больнице Кладно.</p>
+          <p>С 2006 года преподаёт на <strong>1-м и 3-м медицинских факультетах Карлова университета</strong> — то есть учит тех, кто становится урологами в Чехии. Кандидатская степень Ph.D., управленческое образование MBA. Состоит в <strong>Европейской ассоциации урологов (EAU)</strong> и <strong>Международном обществе андрологии (ISA)</strong>.</p>
+          <p>В октябре 2026 года в больнице Кладно прошёл четырёхдневный робот-урологический воркшоп, и <strong>главным преподавателем на нём был он</strong>: врачи со стороны смотрели его операции по видеотрансляции и из операционной, а потом отрабатывали приёмы на роботических тренажёрах. Проще говоря, роботической хирургии у него учатся другие урологи.</p>
+          <p>В 2025 году он вошёл в «Vizita Deník.cz» — серию о 250 значимых врачах Чехии. Заголовок того интервью — «Роботическая хирургия должна быть ещё и человечной».</p>
           <p>В MenCare он заведующий амбулатории. Он ведёт приём сам, консультирует сложные случаи и решает, что делать, когда ответ неочевиден.</p>
         </div>
       </div>
     </div>
         </section>
+
+
+    <section class="lp" id="kladno">
+      <div class="container">
+        <h2 class="section-title">Отделение, которым он заведует</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/kladno-plate.webp" alt="Больничный корпус, операционный зал с роботическим манипулятором и ночной фонарь — рисунок в стиле кодексов да Винчи" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Больница, операционный зал и ночная служба — гравюра в стиле кодексов да Винчи</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Урологическое отделение Областной больницы Кладно основано в 1965 году и входит в число старейших в Чехии. В год там около <strong>1 500 госпитализаций и 1 200 операций</strong>. У отделения свой операционный зал, работающий круглосуточно, и собственный Центр роботической медицины.</p>
+          <p>И то, ради чего это всё важно пациенту MenCare: по данным самой больницы, это <strong>единственное отделение, которое обеспечивает непрерывную круглосуточную урологическую службу на всей территории между Прагой, Мостом, Карловыми Варами, Пльзенем и Писеком</strong>. Когда мы говорим, что направим вас на острый урологический приём, речь именно о нём.</p>
+          <p>Там делают весь объём специальности: радикальную простатэктомию при раке простаты, радикальную цистэктомию при запущенной опухоли мочевого пузыря, удаление камней эндоскопически и чрескожно, лапароскопические операции на почке, эндоскопические вмешательства при аденоме.</p>
+          <p>Там же — обратная сторона, о которой честно пишет сама больница: сроки записи в государственную амбулаторию растут, и пациентов всё больше. К тому же врачу в нашей частной амбулатории можно попасть на этой неделе.</p>
+        </div>
+      </div>
+    </section>
 
     <section class="lp lp--tint" id="about">
       <div class="container">
@@ -317,7 +342,7 @@ def _ru_kocarek():
           </div>
           <div class="lp__card">
             <h3>Ургент работает круглосуточно</h3>
-            <p>В Кладно острый урологический приём открыт 24/7. Если ночью станет плохо — почечная колика, кровь в моче, невозможность помочиться, — мы направим туда, и вас примет уролог, а не общий приёмный покой, где его ещё нужно дождаться.</p>
+            <p>Отделение в Кладно — единственное на всей территории между Прагой, Мостом, Карловыми Варами, Пльзенем и Писеком, где урологическая служба работает непрерывно. Станет плохо ночью — направим туда, и вас примет уролог, а не общий приёмный покой, где его ещё нужно дождаться.</p>
           </div>
           <div class="lp__card">
             <h3>Сложный случай — к нему</h3>
@@ -423,7 +448,7 @@ def _ru_kocarek():
             ('🏥', 'Заведующий урологией больницы Кладно'),
             ('🏛', 'Карлов университет — 1-й и 3-й медфакультет'),
             ('🌍', 'Член EAU и ISA'),
-            ('🤖', 'Оперирует в том числе на Versius'),
+            ('🤖', 'Учит роботической хирургии других урологов'),
         ],
         'body': body,
         'faq_title': 'Вопросы о приёме у заведующего',
@@ -440,14 +465,32 @@ def _cs_kocarek():
         <div class="lp__person">
           <img src="../../assets/img/doctor-photo-jiri.jpg" alt="MUDr. Jiří Kočárek Ph.D., MBA — primář ambulance MenCare" width="458" height="458" loading="lazy" decoding="async">
           <div class="lp__text">
-          <p>Přes třicet let v urologii — v jednom oboru, bez přeskakování. Dnes <strong>vede urologické oddělení Oblastní nemocnice Kladno</strong>: plnohodnotné nemocniční oddělení s operačními sály, hospitalizací a službami, ne ordinaci při soukromé klinice.</p>
-          <p>Od roku 2006 vyučuje na <strong>1. a 3. lékařské fakultě Univerzity Karlovy</strong> — učí tedy ty, z nichž se v Česku stávají urologové. Titul Ph.D., manažerské vzdělání MBA.</p>
-          <p>Je členem <strong>Evropské urologické asociace (EAU)</strong> a <strong>Mezinárodní společnosti pro andrologii (ISA)</strong>. Není to formalita: právě přes taková sdružení se do praxe dostávají nové léčebné postupy.</p>
+          <p>Přes třicet let v urologii — v jednom oboru, bez přeskakování. Pochází z lékařské rodiny: dědeček byl praktický lékař, strýc ortoped, teta internistka. Po vojenské lékařské přípravě a zkušenostech z Ústřední vojenské nemocnice v Praze převzal vedení urologie v Oblastní nemocnici Kladno.</p>
+          <p>Od roku 2006 vyučuje na <strong>1. a 3. lékařské fakultě Univerzity Karlovy</strong> — učí tedy ty, z nichž se v Česku stávají urologové. Titul Ph.D., manažerské vzdělání MBA. Je členem <strong>Evropské urologické asociace (EAU)</strong> a <strong>Mezinárodní společnosti pro andrologii (ISA)</strong>.</p>
+          <p>V říjnu 2026 proběhl v kladenské nemocnici čtyřdenní urologický robotický workshop a <strong>předním školitelem na něm byl právě on</strong>: lékaři odjinud sledovali jeho operace videopřenosem i přímo na sále a odpoledne trénovali na robotických trenažérech. Jinými slovy, robotickou chirurgii se u něj učí jiní urologové.</p>
+          <p>V roce 2025 se dostal do série „Vizita Deník.cz" o 250 významných lékařích v Česku. Titulek toho rozhovoru zní „Robotická chirurgie musí být i lidská".</p>
           <p>V MenCare je primářem ambulance. Sám ordinuje, konzultuje složité případy a rozhoduje tam, kde odpověď není zřejmá.</p>
         </div>
       </div>
     </div>
         </section>
+
+
+    <section class="lp" id="kladno">
+      <div class="container">
+        <h2 class="section-title">Oddělení, které vede</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/kladno-plate.webp" alt="Nemocniční budova, operační sál s robotickým ramenem a noční lucerna — kresba ve stylu da Vinciho kodexů" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Nemocnice, operační sál a noční služba — kresba ve stylu da Vinciho kodexů</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Urologické oddělení Oblastní nemocnice Kladno bylo založeno v roce 1965 a patří k nejstarším v České republice. Ročně tam proběhne zhruba <strong>1 500 hospitalizací a 1 200 operačních výkonů</strong>. Oddělení má vlastní operační sál v provozu 24 hodin denně a Centrum robotické medicíny.</p>
+          <p>A to podstatné pro pacienta MenCare: podle samotné nemocnice je to <strong>jediné pracoviště, které nepřetržitě zajišťuje čtyřiadvacetihodinovou urologickou službu v celém okolí mezi Prahou, Mostem, Karlovými Vary, Plzní a Pískem</strong>. Když říkáme, že vás nasměrujeme na akutní urologický příjem, je řeč právě o něm.</p>
+          <p>Dělá se tam celý rozsah oboru: radikální prostatektomie u karcinomu prostaty, radikální cystektomie u pokročilého nádoru měchýře, odstranění kamenů endoskopicky i perkutánně, laparoskopické operace ledviny, endoskopické výkony u zbytnělé prostaty.</p>
+          <p>A druhá strana mince, o které nemocnice sama otevřeně informuje: objednací lhůty do státní ambulance se výrazně prodlužují a pacientů přibývá. K témuž lékaři se v naší soukromé ambulanci dostanete tento týden.</p>
+        </div>
+      </div>
+    </section>
 
     <section class="lp lp--tint" id="about">
       <div class="container">
@@ -467,7 +510,7 @@ def _cs_kocarek():
           </div>
           <div class="lp__card">
             <h3>Urgent funguje nonstop</h3>
-            <p>V Kladně je akutní urologický příjem otevřený 24/7. Když se v noci přitíží — ledvinová kolika, krev v moči, nemožnost se vymočit — nasměrujeme vás tam a přijme vás urolog, ne obecný příjem, kde se na něj teprve čeká.</p>
+            <p>Kladenské oddělení je jediné v celém okolí mezi Prahou, Mostem, Karlovými Vary, Plzní a Pískem, kde urologická služba běží nepřetržitě. Když se v noci přitíží, nasměrujeme vás tam a přijme vás urolog, ne obecný příjem, kde se na něj teprve čeká.</p>
           </div>
           <div class="lp__card">
             <h3>Složitý případ patří k němu</h3>
@@ -573,7 +616,7 @@ def _cs_kocarek():
             ('🏥', 'Primář urologie Oblastní nemocnice Kladno'),
             ('🏛', 'Univerzita Karlova — 1. a 3. lékařská fakulta'),
             ('🌍', 'Člen EAU a ISA'),
-            ('🤖', 'Operuje mimo jiné na systému Versius'),
+            ('🤖', 'Robotickou chirurgii u něj učí jiní urologové'),
         ],
         'body': body,
         'faq_title': 'Časté dotazy k vyšetření u primáře',
@@ -683,10 +726,14 @@ def _cs_urolog_praha():
     <section class="lp lp--tint" id="urgent">
       <div class="container">
         <h2 class="section-title">Když to chytne v noci</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/kladno-plate.webp" alt="Noční lucerna, zvonek a přesýpací hodiny — kresba ve stylu da Vinciho kodexů" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Noční služba — kresba ve stylu da Vinciho kodexů</figcaption>
+        </figure>
         <div class="lp__text">
           <p>Ledvinová kolika, řezání při močení, krev v moči, náhlá bolest v šourku, nemožnost se vymočit — to nejsou věci, se kterými se čeká do pondělí. <strong>Telefon +420 733 55 11 33 funguje nonstop</strong> a zvedá ho člověk, ne automat.</p>
           <p>Co se dá vyřešit po telefonu ještě před návštěvou: lékař poradí, co z léků proti bolesti je ve vašem případě na místě, kolik pít a čemu se vyhnout, aby se stav nezhoršil; v případě potřeby naordinuje odběry předem — a na vyšetření přijdete rovnou s výsledky, bez druhé cesty.</p>
-          <p>A když je z popisu jasné, že čekat nelze, <strong>nasměrujeme vás na akutní urologický příjem Oblastní nemocnice Kladno, který funguje nonstop, 24/7</strong>. Rozdíl je zásadní: ve většině nemocnic skončíte s ledvinovou kolikou na obecném příjmu a čekáte, až na vás urolog dojde. V Kladně je urgentní příjem přímo urologický a oddělení vede primář naší ambulance.</p>
+          <p>A když je z popisu jasné, že čekat nelze, <strong>nasměrujeme vás na akutní urologický příjem Oblastní nemocnice Kladno, který funguje nonstop, 24/7</strong>. Rozdíl je zásadní: ve většině nemocnic skončíte s ledvinovou kolikou na obecném příjmu a čekáte, až na vás urolog dojde. V Kladně je urgentní příjem přímo urologický: podle samotné nemocnice je to jediné pracoviště s nepřetržitou čtyřiadvacetihodinovou urologickou službou v celém okolí mezi Prahou, Mostem, Karlovými Vary, Plzní a Pískem. Oddělení vede primář naší ambulance.</p>
         </div>
       </div>
     </section>
