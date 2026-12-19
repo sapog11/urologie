@@ -1453,7 +1453,9 @@ body.menu-open {
 
 .why__list {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  /* Пунктов пять: при четырёх колонках последний уезжал на вторую строку
+     один, да ещё с разделителем слева от пустоты */
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
 .why__item {

@@ -85,6 +85,25 @@
     width: 100%;
     height: 420px;
   }
+
+  /* Пять колонок помещаются только на широком экране; ниже — три и две,
+     а разделители перекладываем, чтобы не висели слева от первой колонки */
+  .why__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .why__item + .why__item {
+    border-left: 0;
+  }
+
+  .why__item:not(:nth-child(3n + 1)) {
+    border-left: 2px solid var(--c-white-20);
+  }
+
+  .why__item:nth-child(n + 4) {
+    border-top: 2px solid var(--c-white-20);
+    padding-top: 28px;
+  }
 }
 
 @media (max-width: 991px) {
@@ -743,15 +762,30 @@
   .why__list {
     display: grid;
     grid-template-columns: 1fr;
-    padding: 20px 24px;
+    /* Пункты стали длиннее (специализация, кто ведёт амбулаторию, Кладно):
+       при прежних 24px иконка съедала треть строки и текст шёл по два слова */
+    padding: 20px 16px;
   }
 
   .why__item {
     flex-direction: row;
-    align-items: center;
+    /* иконка у начала абзаца, а не по центру многострочного текста */
+    align-items: flex-start;
     text-align: left;
     padding: 24px 0;
-    gap: 16px;
+    gap: 12px;
+  }
+
+  .why__icon {
+    flex: none;
+    width: 34px;
+    height: 34px;
+    margin-top: 2px;
+  }
+
+  .why__text {
+    flex: 1;
+    min-width: 0;
   }
 
   .why__item + .why__item {
