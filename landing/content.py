@@ -6,6 +6,9 @@
 складываются.
 """
 
+HOME = {'ru': 'Главная', 'cs': 'Hlavní stránka', 'ua': 'Головна',
+        'en': 'Home', 'pl': 'Strona główna', 'de': 'Startseite'}
+
 HREFLANG = {'ru': 'ru', 'cs': 'cs', 'ua': 'uk', 'en': 'en', 'pl': 'pl', 'de': 'de'}
 
 CSS = '''<style id="lp-css">
@@ -252,6 +255,7 @@ def _ru_urolog_praha():
 
     return {
         'slug': 'urolog-praha',
+        'crumb': 'Уролог в Праге',
         'title': 'Уролог в Праге на русском — приём 45–60 минут, 2 500 Kč | MenCare',
         'social': 'Уролог в Праге на русском — приём 45–60 минут',
         'desc': ('Частная урологическая амбулатория в Праге: только урология, приём на русском '
@@ -402,6 +406,7 @@ def _ru_kocarek():
 
     return {
         'slug': 'kocarek',
+        'crumb': 'MUDr. Jiří Kočárek',
         'title': 'MUDr. Jiří Kočárek Ph.D. — уролог в Праге, заведующий амбулатории MenCare',
         'social': 'MUDr. Jiří Kočárek Ph.D. — уролог в Праге',
         'desc': ('MUDr. Jiří Kočárek Ph.D., MBA — уролог с 30-летним стажем, заведующий '
@@ -551,6 +556,7 @@ def _cs_kocarek():
 
     return {
         'slug': 'kocarek',
+        'crumb': 'MUDr. Jiří Kočárek',
         'title': 'MUDr. Jiří Kočárek Ph.D. — urolog Praha, primář ambulance MenCare',
         'social': 'MUDr. Jiří Kočárek Ph.D. — urolog v Praze',
         'desc': ('MUDr. Jiří Kočárek Ph.D., MBA — urolog s třicetiletou praxí, primář '
@@ -576,9 +582,226 @@ def _cs_kocarek():
     }
 
 
+def _cs_urolog_praha():
+    body = '''
+    <section class="lp" id="doctor">
+      <div class="container">
+        <h2 class="section-title">Kdo vás vyšetří</h2>
+        <div class="lp__text">
+          <p>Ambulanci vede <strong>MUDr. Jiří Kočárek Ph.D., MBA</strong> — primář urologického oddělení Oblastní nemocnice Kladno, vyučující na 1. a 3. lékařské fakultě Univerzity Karlovy, člen Evropské urologické asociace (EAU) a Mezinárodní společnosti pro andrologii (ISA). Přes třicet let v jednom oboru. Konzultuje složité případy, sám operuje a rozhoduje tam, kde odpověď není zřejmá.</p>
+          <p>Každodenní ordinaci vede <strong>MUDr. Kiryl Kuzmitski</strong> — urolog, který mluví česky, anglicky i rusky. Chodí se k němu s erekcí, prostatou, infekcemi a vším, o čem se mluví nerado.</p>
+          <p>To je celá urologie ambulance — dva lékaři, kteří své pacienty znají. Nepředáváme vás mezi ordinacemi a nezačínáme vyšetření větou „a kdo vás posílá".</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="about">
+      <div class="container">
+        <h2 class="section-title">Proč k nám místo čekání na termín</h2>
+        <p class="lp__lead">Na urologii se běžně čeká týdny až měsíce a bez doporučení od praktického lékaře se člověk často neobjedná vůbec. U nás to funguje jinak.</p>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Bez doporučení a bez fronty</h3>
+            <p>Jsme soukromá ambulance: doporučení od praktika nepotřebujete, pojišťovnu neřešíme, čekací listina neexistuje. Stačí zavolat a vybrat si termín.</p>
+          </div>
+          <div class="lp__card">
+            <h3>45–60 minut na vyšetření</h3>
+            <p>Tolik zabere pořádný rozhovor, vyšetření a ultrazvuk. Tam, kde je na urologa vyhrazeno půl hodiny, se něco z toho musí zkrátit.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Jen urologie</h3>
+            <p>Jeden obor, ve kterém lékaři pracují desítky let. Ne „praktik, pediatr a k tomu urolog" — ale mužské zdraví a močové cesty, a nic jiného.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Ceny víte dopředu</h3>
+            <p>Vyšetření 2 500 Kč včetně ultrazvuku, kontrola 1 500 Kč. Žádné doúčtování po návštěvě a žádné „to vám řekneme potom".</p>
+          </div>
+          <div class="lp__card">
+            <h3>Telefon nonstop</h3>
+            <p>Ne „po–so od 8 do 20". Zavolejte v noci — někdo to zvedne, a je to člověk, ne call centrum.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Dovedeme vás k operaci</h3>
+            <p>Co jde udělat v ambulanci, uděláme na místě. Operace organizujeme v Oblastní nemocnici Kladno a v partnerských urologiích. Shánět chirurga a nemocnici sami nemusíte.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="visit">
+      <div class="container">
+        <h2 class="section-title">Jak probíhá první vyšetření</h2>
+        <ol class="lp__steps">
+          <li><strong>Telefon.</strong> Zvedá ho vedoucí ambulance, ne automat. Domluvíme termín, řekneme, ke komu se objednat, a odpovíme na to, co vás trápí právě teď. Když se nedovoláte, zavoláme zpátky sami.</li>
+          <li><strong>Příprava.</strong> Přijďte s plným močovým měchýřem — bez toho se ultrazvuk musí přeložit na jiný den. Nic dalšího není potřeba: ani doporučení, ani odběry předem.</li>
+          <li><strong>Rozhovor.</strong> Lékař se vyptá podrobně: potíže, odkdy, způsob života, chronické nemoci, léky. V klidu a bez fronty za dveřmi.</li>
+          <li><strong>Vyšetření a ultrazvuk.</strong> Fyzikální vyšetření a ultrazvuk močových cest — ledviny, měchýř, prostata, podle potřeby šourek. Vše na místě, při téže návštěvě.</li>
+          <li><strong>Plán.</strong> Neodcházíte s papírkem „obraťte se na specialistu", ale se srozumitelnou odpovědí: co to je, co dělat teď, co ještě ověřit a jestli je na místě operace.</li>
+          <li><strong>Kontrola.</strong> Za domluvenou dobu kontrolní vyšetření za 1 500 Kč. Bydlíte-li jinde, lékař zavolá sám, upraví léčbu a v případě potřeby vystaví recept.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="areas">
+      <div class="container">
+        <h2 class="section-title">S čím k nám lidé chodí</h2>
+        <p class="lp__lead">To nejčastější je níže. Pokud tam to vaše není, zavolejte: řekneme, jestli je to na urologa, zdarma a ještě před objednáním.</p>
+        <ul class="lp__tags">
+          <li><a href="../articles/erektilnaya-disfunkciya.html">Poruchy erekce</a></li>
+          <li><a href="../articles/prostata-posle-40.html">Prostata: zánět, adenom, PSA</a></li>
+          <li><a href="../articles/proverka-na-infekcii.html">Vyšetření na pohlavní nemoci</a></li>
+          <li>Časté a bolestivé močení</li>
+          <li>Kameny v ledvinách a měchýři</li>
+          <li>Záněty močových cest</li>
+          <li><a href="../articles/varikocele.html">Varikokéla</a></li>
+          <li><a href="../articles/frenuloplastika.html">Krátká uzdička</a></li>
+          <li><a href="../articles/obrezanie-fimoz.html">Fimóza a obřízka</a></li>
+          <li>Mužská neplodnost</li>
+          <li>Testosteron a hormonální potíže</li>
+          <li>Preventivní prohlídka po čtyřicítce</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="lp" id="services">
+      <div class="container">
+        <h2 class="section-title">Ceník</h2>
+        <ul class="lp__price">
+          <li><div><b>Vyšetření u urologa MUDr. Kiryla Kuzmitského</b><span>Konzultace, vyšetření a ultrazvuk močových cest · 45–60 minut</span></div><i>2 500 Kč</i></li>
+          <li><div><b>Příplatek za vyšetření primářem MUDr. Jiřím Kočárkem Ph.D.</b><span>Vyšetření je stejné, vede ho primář urologického oddělení nemocnice Kladno · K vyšetření za 2 500 Kč</span></div><i>+1 000 Kč</i></li>
+          <li><div><b>Kontrolní vyšetření</b><span>Zhodnocení výsledku, úprava léčby, v případě potřeby recept</span></div><i>1 500 Kč</i></li>
+          <li><div><b>Telefonická konzultace</b><span>Po osobním vyšetření: lékař nasadí léčbu a v případě potřeby vystaví recept</span></div><i>1 000 Kč</i></li>
+          <li><div><b>Stěr na pohlavně přenosné nemoci</b><span>Chlamydie, kapavka, mykoplazma, ureaplazma, trichomonáda a další · Hradí se zvlášť od vyšetření</span></div><i>3 500 Kč</i></li>
+        </ul>
+        <div class="lp__cta">
+          <p>Ambulance pracuje pouze za přímou úhradu. S komerčním pojištěním si můžete o proplacení požádat sami u své pojišťovny. <a href="../#services">Celý ceník včetně operací →</a></p>
+          <button class="btn btn--primary" type="button" data-appointment-btn>Objednat se online</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="urgent">
+      <div class="container">
+        <h2 class="section-title">Když to chytne v noci</h2>
+        <div class="lp__text">
+          <p>Ledvinová kolika, řezání při močení, krev v moči, náhlá bolest v šourku, nemožnost se vymočit — to nejsou věci, se kterými se čeká do pondělí. <strong>Telefon +420 733 55 11 33 funguje nonstop</strong> a zvedá ho člověk, ne automat.</p>
+          <p>Co se dá vyřešit po telefonu ještě před návštěvou: lékař poradí, co z léků proti bolesti je ve vašem případě na místě, kolik pít a čemu se vyhnout, aby se stav nezhoršil; v případě potřeby naordinuje odběry předem — a na vyšetření přijdete rovnou s výsledky, bez druhé cesty.</p>
+          <p>A když je z popisu jasné, že čekat nelze, <strong>nasměrujeme vás na akutní urologický příjem Oblastní nemocnice Kladno, který funguje nonstop, 24/7</strong>. Rozdíl je zásadní: ve většině nemocnic skončíte s ledvinovou kolikou na obecném příjmu a čekáte, až na vás urolog dojde. V Kladně je urgentní příjem přímo urologický a oddělení vede primář naší ambulance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp">
+      <div class="container">
+        <h2 class="section-title">Když bude potřeba operace</h2>
+        <div class="lp__text">
+          <p>Nejhorší na soukromé ambulanci je slyšet „budete potřebovat operaci" a zůstat s tím sám. U nás se to nestává.</p>
+          <p>Operace a složitější vyšetření organizujeme v <strong>Oblastní nemocnici Kladno</strong>, kde MUDr. Jiří Kočárek Ph.D. vede urologické oddělení a operuje mimo jiné na robotickém systému Versius. Něco se dělá v partnerských urologiích po Česku, pokud je to rychlejší nebo blíž k vám.</p>
+          <p>Plastika krátké uzdičky 17 000 Kč. Obřízka při fimóze 25 000 Kč. Operace varikokély s hospitalizací 27 000 Kč. Operace ledvin a močového měchýře od 30 000 Kč. Robotické operace od 38 000 Kč.</p>
+          <p>O operaci se nikdy nerozhoduje na prvním vyšetření ve spěchu: nejdřív vyšetření, pak rozhovor, a teprve potom termín.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Bolí to právě teď — co mám dělat?',
+         'Zavolejte: +420 733 55 11 33, nonstop. Z popisu lékař pozná, jestli to vydrží do ordinace, nebo je potřeba jet hned. Poradí, co z léků proti bolesti je na místě, kolik pít a čemu se vyhnout. Když čekat nelze, nasměrujeme vás na akutní urologický příjem Oblastní nemocnice Kladno — funguje 24/7.'),
+        ('Řezání při močení, krev v moči — je to akutní?',
+         'Krev v moči je vždy důvod ukázat se urologovi, i když se objevila jednou a víc se neopakovala. Řezání a časté nucení nejčastěji znamená infekci a čím dřív se začne léčit, tím kratší léčba bude. Zavolejte: řekneme, jestli je potřeba termín ještě dnes, a v případě potřeby naordinujeme odběry předem.'),
+        ('Náhlá bolest ve varleti — může to počkat do zítřka?',
+         'Ne. Náhle vzniklá bolest v šourku je jedna z mála situací v urologii, kde jde o hodiny: při torzi varlete znamená odklad ztrátu orgánu. Volejte hned, nonstop. Pokud popis odpovídá akutnímu stavu, nasměrujeme vás na urologický příjem v Kladně okamžitě.'),
+        ('Potřebuji doporučení od praktického lékaře?',
+         'Ne. Jsme soukromá ambulance: doporučení nepotřebujete, pojištění neřešíme a čekací listina neexistuje. Stačí zavolat a vybrat si termín: +420 733 55 11 33.'),
+        ('Jak rychle se k vám dá objednat?',
+         'Zpravidla v řádu dnů, ne měsíců — ordinujeme striktně na objednání, takže volné termíny jsou vidět hned. Nejbližší volný termín ukazuje tlačítko objednání na této stránce, po telefonu to ale zjistíte nejrychleji: +420 733 55 11 33, nonstop.'),
+        ('Kolik stojí vyšetření u urologa v Praze?',
+         'První vyšetření s konzultací, vyšetřením a ultrazvukem močových cest stojí 2 500 Kč a je na něj vyhrazeno 45–60 minut. Kontrolní vyšetření 1 500 Kč. Pokud vás má vyšetřit primář ambulance MUDr. Jiří Kočárek Ph.D., připočítává se příplatek 1 000 Kč; vyšetření je přitom stejné. Stěr na pohlavní nemoci se hradí zvlášť, 3 500 Kč.'),
+        ('Co si mám vzít s sebou na první vyšetření?',
+         'Doklad a předchozí výsledky, pokud je máte — ale i bez nich vás vyšetříme. Hlavní věc: přijďte s plným močovým měchýřem, jinak se ultrazvuk musí přeložit na jiný den. Doporučení ani pojištění nepotřebujete.'),
+        ('Mluví u vás lékař anglicky nebo rusky?',
+         'Ano. MUDr. Kiryl Kuzmitski ordinuje česky, anglicky i rusky, takže tlumočníka nepotřebujete a v ordinaci nejsou lidé navíc. Na telefonu je to stejné.'),
+    ]
+
+    schema = '''{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "MenCare clinic — urologie Praha",
+  "medicalSpecialty": "Urologic",
+  "url": "https://mencare.cz/cs/urolog-praha/",
+  "telephone": "+420733551133",
+  "email": "info@mencare.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Pod Barvířkou 593/10",
+    "addressLocality": "Praha",
+    "addressRegion": "Praha 5 - Smíchov",
+    "postalCode": "150 00",
+    "addressCountry": "CZ"
+  },
+  "availableLanguage": ["Czech", "English", "Russian"],
+  "medicalStaff": [
+    {
+      "@type": "Physician",
+      "name": "MUDr. Jiří Kočárek Ph.D., MBA",
+      "medicalSpecialty": "Urologic",
+      "jobTitle": "Primář ambulance"
+    },
+    {
+      "@type": "Physician",
+      "name": "MUDr. Kiryl Kuzmitski",
+      "medicalSpecialty": "Urologic",
+      "knowsLanguage": ["Czech", "English", "Russian"]
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": { "@type": "Service", "name": "Vyšetření u urologa: konzultace, vyšetření a ultrazvuk" },
+      "price": "2500",
+      "priceCurrency": "CZK"
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": { "@type": "Service", "name": "Kontrolní vyšetření" },
+      "price": "1500",
+      "priceCurrency": "CZK"
+    }
+  ]
+}'''
+
+    return {
+        'slug': 'urolog-praha',
+        'crumb': 'Urolog Praha',
+        'title': 'Urolog Praha — bez doporučení a bez čekání, vyšetření 2 500 Kč | MenCare',
+        'social': 'Urolog Praha — bez doporučení a bez čekání',
+        'desc': ('Soukromá urologická ambulance v Praze 5: jen urologie, vyšetření 45–60 minut '
+                 'za 2 500 Kč včetně ultrazvuku, kontrola 1 500 Kč. Bez doporučení od praktika '
+                 'a bez čekací listiny. Vede MUDr. Jiří Kočárek Ph.D., primář urologie nemocnice '
+                 'Kladno. 📞 +420 733 55 11 33 nonstop.'),
+        'keywords': ('urolog Praha, urologie Praha, soukromý urolog Praha, urolog bez doporučení, '
+                     'urolog bez objednání Praha, urolog Praha 5, urologická ambulance Praha, '
+                     'vyšetření u urologa cena, urolog Smíchov, urolog ihned Praha, '
+                     'MUDr. Jiří Kočárek, MUDr. Kiryl Kuzmitski, MenCare clinic'),
+        'h1': 'Urolog v Praze — bez doporučení a bez čekání',
+        'lead': 'Jen urologie · Ambulanci vede primář urologie nemocnice Kladno · Vyšetření 2 500 Kč včetně ultrazvuku · Telefon nonstop',
+        'facts': [
+            ('🚫', 'Bez doporučení od praktika a bez fronty'),
+            ('⏱', '45–60 minut na vyšetření, lékař nespěchá'),
+            ('💳', 'Vyšetření 2 500 Kč · kontrola 1 500 Kč'),
+            ('🏥', 'Operace v nemocnici Kladno a u partnerů'),
+        ],
+        'body': body,
+        'faq_title': 'Na co se ptáte, když to bolí',
+        'faq': faq,
+        'schema': schema,
+    }
+
+
 PAGES = {
     'urolog-praha': {
         'ru': _ru_urolog_praha(),
+        'cs': _cs_urolog_praha(),
     },
     'kocarek': {
         'ru': _ru_kocarek(),

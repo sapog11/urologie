@@ -172,6 +172,10 @@ def build():
             alternates = '\n'.join(
                 f'  <link rel="alternate" hreflang="{LANGS[l][1]}" href="{url(l, a["slug"])}">'
                 for l in LANGS if a['title'].get(l))
+            # x-default: кому ни один из языков не подошёл, показываем русскую —
+            # без неё поисковик выбирает языковую версию сам и часто не ту
+            if a['title'].get('ru'):
+                alternates += f'\n  <link rel="alternate" hreflang="x-default" href="{url("ru", a["slug"])}">'
             ld = {
                 '@context': 'https://schema.org',
                 '@type': 'MedicalWebPage',
@@ -193,6 +197,18 @@ def build():
                                'image': SITE + a['photoUrl'], 'datePublished': a['createdAt'],
                                'author': {'@type': 'Organization', 'name': 'MenCare clinic', 'url': SITE + '/'}},
             }
+            crumbs = {
+                '@context': 'https://schema.org',
+                '@type': 'BreadcrumbList',
+                'itemListElement': [
+                    {'@type': 'ListItem', 'position': 1, 'name': T['home'][lang],
+                     'item': f'{SITE}/{folder}/'},
+                    {'@type': 'ListItem', 'position': 2, 'name': T['news'][lang],
+                     'item': f'{SITE}/{folder}/#news'},
+                    {'@type': 'ListItem', 'position': 3, 'name': title},
+                ],
+            }
+
             others = [o for o in arts if o is not a and o['title'].get(lang)]
             more = ''
             if others:
@@ -201,7 +217,9 @@ def build():
                         '</ul></nav>')
             page = PAGE.format(
                 hl=hl, title=esc(title), desc=esc(desc), url=u, alternates=alternates,
-                image=SITE + a['photoUrl'], locale=locale, ld=json.dumps(ld, ensure_ascii=False, indent=2),
+                image=SITE + a['photoUrl'], locale=locale, ld=json.dumps(ld, ensure_ascii=False, indent=2)
+                + '\n  </script>\n  <script type="application/ld+json">\n  '
+                + json.dumps(crumbs, ensure_ascii=False, indent=2),
                 dir=folder, home=T['home'][lang], date=date_text(a['createdAt'], lang),
                 img=a['photoUrl'], body=render(a['content'][lang]), book=T['book'][lang],
                 note=T['note'][lang], more=more)

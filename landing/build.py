@@ -119,10 +119,22 @@ def build(page, lang):
     alts = ''.join('\n  <link rel="alternate" hreflang="%s" href="%s/%s/%s/">'
                    % (content.HREFLANG[l], SITE, l, content.PAGES[page][l]['slug'])
                    for l in content.PAGES[page])
+    # x-default: кому ни один язык не подошёл, показываем русскую версию —
+    # без него поисковик выбирает сам и нередко не ту
+    if 'ru' in content.PAGES[page]:
+        alts += ('\n  <link rel="alternate" hreflang="x-default" href="%s/ru/%s/">'
+                 % (SITE, content.PAGES[page]['ru']['slug']))
     s = re.sub(r'(\s*<link rel="alternate"[^>]*>)+', alts, s, count=1)
     s = re.sub(r'(\s*<link[^>]*rel="alternate"[^>]*/>)+', alts, s, count=1)
 
-    schema = '\n  <script type="application/ld+json">\n%s\n  </script>' % faq_json(data['faq'])
+    crumbs = ('{\n  "@context": "https://schema.org",\n  "@type": "BreadcrumbList",\n'
+              '  "itemListElement": [\n'
+              '    { "@type": "ListItem", "position": 1, "name": "%s", "item": "%s/%s/" },\n'
+              '    { "@type": "ListItem", "position": 2, "name": "%s" }\n  ]\n}'
+              % (content.HOME[lang], SITE, lang, esc(data['crumb'])))
+    schema = ('\n  <script type="application/ld+json">\n%s\n  </script>'
+              '\n  <script type="application/ld+json">\n%s\n  </script>'
+              % (crumbs, faq_json(data['faq'])))
     if data.get('schema'):
         schema = '\n  <script type="application/ld+json">\n%s\n  </script>%s' % (data['schema'], schema)
     s = s.replace('</head>', schema + '\n  ' + content.CSS + '\n</head>', 1)
@@ -139,7 +151,13 @@ def sitemap(urls):
     Блок помечен комментариями: при следующей сборке он перезаписывается
     целиком, а всё, что заполнено руками, остаётся нетронутым.
     """
-    path = os.path.join(ROOT, 'sitemap.xml')
+    for path in (os.path.join(ROOT, 'sitemap.xml'),
+                 os.path.join(ROOT, 'sitemap-yandex.xml')):
+        _one_sitemap(path, urls)
+    return len(urls)
+
+
+def _one_sitemap(path, urls):
     s = io.open(path, encoding='utf-8').read()
     today = __import__('datetime').date.today().isoformat()
     block = '  <!-- landing:start -->\n' + ''.join(
@@ -151,7 +169,6 @@ def sitemap(urls):
     else:
         s = s.replace('</urlset>', block + '</urlset>')
     io.open(path, 'w', encoding='utf-8', newline='\n').write(s)
-    return len(urls)
 
 
 def main():
