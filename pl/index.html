@@ -35,56 +35,89 @@
   <!-- Structured Data - Organization -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": "MenCare clinic",
-    "description": "Prywatna klinika urologiczna w Pradze specjalizująca się w zdrowiu mężczyzn",
-    "url": "https://mencare.cz/pl/",
-    "telephone": "+420733551133",
-    "email": "info@mencare.cz",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Pod Barvířkou 593/10",
-      "addressLocality": "Praha",
-      "addressRegion": "Praha 5 - Smíchov",
-      "postalCode": "15000",
-      "addressCountry": "CZ"
-    },
-    "priceRange": "$$",
-    "areaServed": "CZ",
-    "medicalSpecialty": ["Urology", "Andrology", "Endocrinology"],
-    "knowsAbout": ["Urologia", "Endokrynologia", "Chirurgia robotyczna", "Diagnostyka ultrasonograficzna"],
-    "staff": [
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Jiří Kočárek Ph.D.",
-        "jobTitle": "Urolog, chirurg",
-        "medicalSpecialty": "Urology",
-        "worksFor": {"@type": "Organization", "name": "MenCare clinic"}
-      },
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Kiryl Kuzmitski",
-        "jobTitle": "Urolog, lekarz ambulatoryjny",
-        "medicalSpecialty": "Urology",
-        "worksFor": {"@type": "Organization", "name": "MenCare clinic"}
-      },
-      {
-        "@type": "MedicalBusiness",
-        "name": "prof. MUDr. Petr Vlček",
-        "jobTitle": "Profesor endokrynologii",
-        "medicalSpecialty": "Endocrinology",
-        "worksFor": {"@type": "Organization", "name": "MenCare clinic"}
-      },
-      {
-        "@type": "MedicalBusiness",
-        "name": "doc. MUDr. Jaromír Chlumský PhD.",
-        "jobTitle": "Kardiolog, docent chorób wewnętrznych",
-        "medicalSpecialty": "Cardiology",
-        "worksFor": {"@type": "Organization", "name": "MenCare clinic"}
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "MenCare clinic",
+  "description": "Prywatna klinika urologiczna w Pradze specjalizująca się w zdrowiu mężczyzn",
+  "url": "https://mencare.cz/pl/",
+  "telephone": "+420733551133",
+  "email": "info@mencare.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Pod Barvířkou 593/10",
+    "addressLocality": "Praha",
+    "addressRegion": "Praha 5 - Smíchov",
+    "postalCode": "15000",
+    "addressCountry": "CZ"
+  },
+  "priceRange": "$$",
+  "areaServed": "CZ",
+  "medicalSpecialty": [
+    "Urology",
+    "Andrology",
+    "Endocrinology"
+  ],
+  "knowsAbout": [
+    "Urologia",
+    "Endokrynologia",
+    "Chirurgia robotyczna",
+    "Diagnostyka ultrasonograficzna"
+  ],
+  "staff": [
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Jiří Kočárek Ph.D.",
+      "jobTitle": "Urolog, chirurg",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare clinic"
       }
-    ]
-  }
+    },
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Kiryl Kuzmitski",
+      "jobTitle": "Urolog, lekarz ambulatoryjny",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare clinic"
+      }
+    },
+    {
+      "@type": "MedicalBusiness",
+      "name": "prof. MUDr. Petr Vlček",
+      "jobTitle": "Profesor endokrynologii",
+      "medicalSpecialty": "Endocrinology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare clinic"
+      }
+    },
+    {
+      "@type": "MedicalBusiness",
+      "name": "doc. MUDr. Jaromír Chlumský PhD.",
+      "jobTitle": "Kardiolog, docent chorób wewnętrznych",
+      "medicalSpecialty": "Cardiology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare clinic"
+      }
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "16:30"
+    }
+  ]
+}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -653,7 +686,7 @@
             Szukasz doświadczonego urologa w Pradze — jesteś we właściwym miejscu. Klinika przyjmuje mężczyzn w każdym wieku z każdym problemem urologicznym: od badań profilaktycznych po złożone przypadki chirurgiczne.
           </p>
           <p style="font-size: 16px; line-height: 1.8; color: #555;">
-            Wizyty odbywają się w spokojnej i dyskretnej atmosferze. Bez kolejek. Po wcześniejszym umówieniu. Lekarze przyjmują po <strong>czesku, rosyjsku i angielsku</strong>.
+            Wizyty odbywają się w spokojnej i dyskretnej atmosferze. Bez kolejek. Pt, Sb, Nd 10:30–16:30, po umówieniu. Lekarze przyjmują po <strong>czesku, rosyjsku i angielsku</strong>.
           </p>
         </div>
       </div>
@@ -873,7 +906,7 @@
           </div>
           <div class="footer__contacts-group footer__contacts-group--line">
             <p class="footer__label">Godziny:</p>
-            <p class="footer__value">Po wcześniejszym umówieniu</p>
+            <p class="footer__value">Pt, Sb, Nd 10:30–16:30, po umówieniu</p>
           </div>
           <div class="footer__contacts-group">
             <p class="footer__label">Adres:</p>
@@ -974,7 +1007,7 @@
       <div class="mobile-menu__contacts">
         <div class="mobile-menu__contact-row"><span class="mobile-menu__contact-label">Telefon:</span><a class="mobile-menu__contact-value" href="tel:+420733551133">+420 733 55 11 33</a></div>
         <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Email:</span><a class="mobile-menu__contact-value" href="mailto:info@mencare.cz">info@mencare.cz</a></div>
-        <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Godziny:</span><p style="color:#333;margin:0;">Po wcześniejszym umówieniu</p></div>
+        <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Godziny:</span><p style="color:#333;margin:0;">Pt, Sb, Nd 10:30–16:30, po umówieniu</p></div>
         <div class="mobile-menu__contact-row"><span class="mobile-menu__contact-label">Adres:</span><address class="mobile-menu__address"><a href="https://www.google.com/maps?q=Pod+Barv%C3%AD%C5%99kou+593%2F10%2C+Praha+5%2C+Sm%C3%ADchov" target="_blank" rel="noopener noreferrer">ul. Pod Barvířkou 593/10, Praha 5, Smíchov</a></address></div>
         <div class="mobile-menu__map-wrap"><iframe title="MenCare clinic map" src="https://www.google.com/maps?q=Pod+Barv%C3%AD%C5%99kou+593%2F10%2C+Praha+5%2C+Sm%C3%ADchov&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
       </div>

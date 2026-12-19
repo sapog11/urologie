@@ -38,71 +38,83 @@
   <!-- Structured Data - Organization -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": "MenCare Ústí nad Labem — MUDr. Jiří Kočárek Ph.D., soukromá ordinace",
-    "description": "Soukromá ordinace MUDr. Jiří Kočárek Ph.D., MBA — soukromá urologická ambulance v Ústí nad Labem zaměřená na mužské zdraví",
-    "url": "https://usti.mencare.cz/cs/",
-    "telephone": "+420733551133",
-    "email": "info@mencare.cz",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "U Vlečky 3086/6",
-      "addressLocality": "Ústí nad Labem",
-      "addressRegion": "Ústecký kraj",
-      "postalCode": "400 01",
-      "addressCountry": "CZ"
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "MenCare Ústí nad Labem — MUDr. Jiří Kočárek Ph.D., soukromá ordinace",
+  "description": "Soukromá ordinace MUDr. Jiří Kočárek Ph.D., MBA — soukromá urologická ambulance v Ústí nad Labem zaměřená na mužské zdraví",
+  "url": "https://usti.mencare.cz/cs/",
+  "telephone": "+420733551133",
+  "email": "info@mencare.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "U Vlečky 3086/6",
+    "addressLocality": "Ústí nad Labem",
+    "addressRegion": "Ústecký kraj",
+    "postalCode": "400 01",
+    "addressCountry": "CZ"
+  },
+  "priceRange": "$$",
+  "areaServed": "CZ",
+  "medicalSpecialty": [
+    "Urology",
+    "Andrology",
+    "Endocrinology"
+  ],
+  "knowsAbout": [
+    "Urologie",
+    "Endokrinologie",
+    "Robotická chirurgie",
+    "Ultrazvuková diagnostika",
+    "Prostate Adenoma",
+    "Benign Prostatic Hyperplasia",
+    "Robotic Prostatectomy",
+    "Versius Surgical Robotic System",
+    "Erektilní dysfunkce"
+  ],
+  "staff": [
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Jiří Kočárek Ph.D.",
+      "jobTitle": "Urolog, chirurg",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare Ústí nad Labem"
+      }
     },
-    "priceRange": "$$",
-    "areaServed": "CZ",
-    "medicalSpecialty": [
-      "Urology",
-      "Andrology",
-      "Endocrinology"
-    ],
-    "knowsAbout": [
-      "Urologie",
-      "Endokrinologie",
-      "Robotická chirurgie",
-      "Ultrazvuková diagnostika",
-      "Prostate Adenoma",
-      "Benign Prostatic Hyperplasia",
-      "Robotic Prostatectomy",
-      "Versius Surgical Robotic System",
-      "Erektilní dysfunkce"
-    ],
-    "staff": [
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Jiří Kočárek Ph.D.",
-        "jobTitle": "Urolog, chirurg",
-        "medicalSpecialty": "Urology",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "MenCare Ústí nad Labem"
-        }
-      },
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Kiryl Kuzmitski",
-        "jobTitle": "Urolog, ambulantní lékař",
-        "medicalSpecialty": "Urology",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "MenCare Ústí nad Labem"
-        }
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Kiryl Kuzmitski",
+      "jobTitle": "Urolog, ambulantní lékař",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare Ústí nad Labem"
       }
-    ],
-    "makesOffer": [
-      {
-        "@type": "Offer",
-        "name": "Preventivní urologické vyšetření",
-        "price": "2500",
-        "priceCurrency": "CZK",
-        "availability": "https://schema.org/InStock"
-      }
-    ]
-  }
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Preventivní urologické vyšetření",
+      "price": "2500",
+      "priceCurrency": "CZK",
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "16:30"
+    }
+  ]
+}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -610,7 +622,7 @@
             Hledáte zkušeného urologa v Ústí nad Labem — jste na správném místě. Ambulance přijímá muže všech věkových kategorií s jakýmkoli urologickým problémem: od preventivních prohlídek po složité chirurgické případy.
           </p>
           <p style="font-size: 16px; line-height: 1.8; color: #555;">
-            Ordinace probíhá v klidném a diskrétním prostředí. Bez čekání. Po předchozí domluvě. Lékaři ordinují v <strong>češtině, ruštině a angličtině</strong>.
+            Ordinace probíhá v klidném a diskrétním prostředí. Bez čekání. Pá, So, Ne 10:30–16:30, po domluvě. Lékaři ordinují v <strong>češtině, ruštině a angličtině</strong>.
           </p>
         </div>
       </div>
@@ -732,7 +744,7 @@
             <div class="services__link">
               <div>
                 <span class="services__main-label">Vyšetření urologem — MUDr. Kiryl Kuzmitski</span>
-                <span class="services__main-sub">Konzultace, lékařské vyšetření a ultrazvuk močových cest · Po předchozí domluvě · 45–60 minut na vyšetření, lékař nespěchá</span>
+                <span class="services__main-sub">Konzultace, lékařské vyšetření a ultrazvuk močových cest · Pá, So, Ne 10:30–16:30, po domluvě · 45–60 minut na vyšetření, lékař nespěchá</span>
               </div>
               <span class="services__price">2 500 Kč</span>
               <p class="services__prep-note">⚠️ Přijďte s plným močovým měchýřem — bez toho nelze ultrazvuk provést</p>
@@ -742,7 +754,7 @@
             <div class="services__link">
               <div>
                 <span>Vyšetření primářem ambulance — MUDr. Jiří Kočárek Ph.D.</span>
-                <span class="services__item-sub">Konzultace, lékařské vyšetření a ultrazvuk močových cest · Po předchozí domluvě · Příplatek k vyšetření za 2 500 Kč — vyšetření je stejné, vede ho primář</span>
+                <span class="services__item-sub">Konzultace, lékařské vyšetření a ultrazvuk močových cest · Pá, So, Ne 10:30–16:30, po domluvě · Příplatek k vyšetření za 2 500 Kč — vyšetření je stejné, vede ho primář</span>
               </div>
               <span class="services__price">+1 000 Kč</span>
             </div>
@@ -889,7 +901,7 @@
           <h3 class="footer__title" id="footer-contacts-title">Kontakt</h3>
           <div class="footer__contacts-group"><p class="footer__label">Telefon:</p><p class="footer__value"><a href="tel:+420733551133">+420 733 55 11 33</a></p></div>
           <div class="footer__contacts-group footer__contacts-group--line"><p class="footer__label">E-mail:</p><p class="footer__value"><a href="mailto:info@mencare.cz">info@mencare.cz</a></p></div>
-          <div class="footer__contacts-group footer__contacts-group--line"><p class="footer__label">Ordinační hodiny:</p><p class="footer__value">Po předchozí domluvě</p></div>
+          <div class="footer__contacts-group footer__contacts-group--line"><p class="footer__label">Ordinační hodiny:</p><p class="footer__value">Pá, So, Ne 10:30–16:30, po domluvě</p></div>
           <div class="footer__contacts-group"><p class="footer__label">Adresa:</p><address class="footer__address"><a href="https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem" target="_blank" rel="noopener noreferrer">U Vlečky 3086/6, Ústí nad Labem</a></address></div>
           <div class="footer__map-wrap"><iframe title="Mapa MenCare Ústí nad Labem" src="https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
         </section>
@@ -985,7 +997,7 @@
       <div class="mobile-menu__contacts">
         <div class="mobile-menu__contact-row"><span class="mobile-menu__contact-label">Telefon:</span><a class="mobile-menu__contact-value" href="tel:+420733551133">+420 733 55 11 33</a></div>
         <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">E-mail:</span><a class="mobile-menu__contact-value" href="mailto:info@mencare.cz">info@mencare.cz</a></div>
-        <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Hodiny:</span><p style="color:#333;margin:0;">Po předchozí domluvě</p></div>
+        <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Hodiny:</span><p style="color:#333;margin:0;">Pá, So, Ne 10:30–16:30, po domluvě</p></div>
         <div class="mobile-menu__contact-row"><span class="mobile-menu__contact-label">Adresa:</span><address class="mobile-menu__address"><a href="https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem" target="_blank" rel="noopener noreferrer">U Vlečky 3086/6, Ústí nad Labem</a></address></div>
         <div class="mobile-menu__map-wrap"><iframe title="Mapa MenCare Ústí nad Labem" src="https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
       </div>

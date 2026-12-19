@@ -58,76 +58,111 @@
   <!-- Structured Data - Organization -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": "MenCare Ústí nad Labem",
-    "description": "Приватная урологическая амбулатория в Усти-над-Лабем — только урология. Русскоговорящий уролог MUDr. Kiryl Kuzmitski: диагностика и лечение эректильной дисфункции.",
-    "url": "https://mencare.cz",
-    "telephone": "+420733551133",
-    "email": "info@mencare.cz",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "U Vlečky 3086/6",
-      "addressLocality": "Ústí nad Labem",
-      "addressRegion": "Ústecký kraj",
-      "postalCode": "400 01",
-      "addressCountry": "CZ"
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "MenCare Ústí nad Labem",
+  "description": "Приватная урологическая амбулатория в Усти-над-Лабем — только урология. Русскоговорящий уролог MUDr. Kiryl Kuzmitski: диагностика и лечение эректильной дисфункции.",
+  "url": "https://mencare.cz",
+  "telephone": "+420733551133",
+  "email": "info@mencare.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "U Vlečky 3086/6",
+    "addressLocality": "Ústí nad Labem",
+    "addressRegion": "Ústecký kraj",
+    "postalCode": "400 01",
+    "addressCountry": "CZ"
+  },
+  "priceRange": "$$",
+  "areaServed": [{"@type": "City", "name": "Dresden"}, {"@type": "City", "name": "Pirna"}, {"@type": "City", "name": "Freital"}, {"@type": "City", "name": "Heidenau"}, {"@type": "AdministrativeArea", "name": "Sachsen"}, {"@type": "City", "name": "Ústí nad Labem"}, {"@type": "Country", "name": "CZ"}],
+  "medicalSpecialty": [
+    "Urology",
+    "Andrology",
+    "Endocrinology"
+  ],
+  "knowsAbout": [
+    "Урология",
+    "Эректильная дисфункция",
+    "Erectile Dysfunction",
+    "Эндокринология",
+    "Робот-хирургия",
+    "УЗИ диагностика",
+    "Prostate Adenoma",
+    "Benign Prostatic Hyperplasia",
+    "Robotic Prostatectomy",
+    "Versius Surgical Robotic System"
+  ],
+  "availableService": [
+    {
+      "@type": "MedicalTest",
+      "name": "Анализы на ЗППП: мазок на инфекции, передающиеся половым путём",
+      "alternateName": [
+        "Проверка после случайной связи",
+        "STD test",
+        "Тест на ВИЧ и сифилис"
+      ],
+      "relevantSpecialty": "Urology"
     },
-    "priceRange": "$$",
-    "areaServed": [{"@type": "City", "name": "Dresden"}, {"@type": "City", "name": "Pirna"}, {"@type": "City", "name": "Freital"}, {"@type": "City", "name": "Heidenau"}, {"@type": "AdministrativeArea", "name": "Sachsen"}, {"@type": "City", "name": "Ústí nad Labem"}, {"@type": "Country", "name": "CZ"}],
-    "medicalSpecialty": ["Urology", "Andrology", "Endocrinology"],
-    "knowsAbout": ["Урология", "Эректильная дисфункция", "Erectile Dysfunction", "Эндокринология", "Робот-хирургия", "УЗИ диагностика", "Prostate Adenoma", "Benign Prostatic Hyperplasia", "Robotic Prostatectomy", "Versius Surgical Robotic System"],
-    "availableService": [
-      {
-        "@type": "MedicalTest",
-        "name": "Анализы на ЗППП: мазок на инфекции, передающиеся половым путём",
-        "alternateName": ["Проверка после случайной связи", "STD test", "Тест на ВИЧ и сифилис"],
-        "relevantSpecialty": "Urology"
-      },
-      {
-        "@type": "MedicalTherapy",
-        "name": "Диагностика и лечение эректильной дисфункции",
-        "alternateName": ["Лечение проблем с эрекцией", "Лечение потенции", "Erectile dysfunction treatment"],
-        "relevantSpecialty": "Urology"
-      },
-      {
-        "@type": "MedicalTest",
-        "name": "Обследование уролога с УЗИ мочеполовой системы",
-        "relevantSpecialty": "Urology"
+    {
+      "@type": "MedicalTherapy",
+      "name": "Диагностика и лечение эректильной дисфункции",
+      "alternateName": [
+        "Лечение проблем с эрекцией",
+        "Лечение потенции",
+        "Erectile dysfunction treatment"
+      ],
+      "relevantSpecialty": "Urology"
+    },
+    {
+      "@type": "MedicalTest",
+      "name": "Обследование уролога с УЗИ мочеполовой системы",
+      "relevantSpecialty": "Urology"
+    }
+  ],
+  "staff": [
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Jiří Kočárek Ph.D.",
+      "jobTitle": "Уролог, заведующий амбулатории",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare Ústí nad Labem"
       }
-    ],
-    "staff": [
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Jiří Kočárek Ph.D.",
-        "jobTitle": "Уролог, заведующий амбулатории",
-        "medicalSpecialty": "Urology",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "MenCare Ústí nad Labem"
-        }
-      },
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Kiryl Kuzmitski",
-        "jobTitle": "Русскоговорящий уролог, лечение эректильной дисфункции",
-        "medicalSpecialty": "Urology",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "MenCare Ústí nad Labem"
-        }
+    },
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Kiryl Kuzmitski",
+      "jobTitle": "Русскоговорящий уролог, лечение эректильной дисфункции",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare Ústí nad Labem"
       }
-    ],
-    "makesOffer": [
-      {
-        "@type": "Offer",
-        "name": "Профилактическое урологическое обследование",
-        "price": "2500",
-        "priceCurrency": "CZK",
-        "availability": "https://schema.org/InStock"
-      }
-    ]
-  }
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Профилактическое урологическое обследование",
+      "price": "2500",
+      "priceCurrency": "CZK",
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "16:30"
+    }
+  ]
+}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -139,30 +174,57 @@
   <!-- Structured Data (Schema.org) -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org/",
-    "@type": "MedicalBusiness",
-    "name": "MenCare Ústí nad Labem",
-    "image": "https://usti.mencare.cz/assets/icons/icon-logo-full-light.svg",
-    "description": "Приватная урологическая амбулатория в Усти-над-Лабем",
-    "url": "https://usti.mencare.cz/ru/",
-    "telephone": "+420733551133",
-    "email": "info@mencare.cz",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "U Vlečky 3086/6",
-      "addressLocality": "Ústí nad Labem",
-      "addressRegion": "Ústecký kraj",
-      "postalCode": "400 01",
-      "addressCountry": "CZ"
-    },
-    "priceRange": "$$",
-    "medicalSpecialty": "Urology",
-    "knowsAbout": ["Urology", "Robotic Surgery", "Diagnostic Ultrasound", "Prostate Adenoma", "Benign Prostatic Hyperplasia", "Robotic Prostatectomy", "Versius Surgical Robotic System", "Эректильная дисфункция"],
-    "availableLanguage": ["ru", "en", "cs", "uk", "pl"],
-    "sameAs": [
-      "https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem"
-    ]
-  }
+  "@context": "https://schema.org/",
+  "@type": "MedicalBusiness",
+  "name": "MenCare Ústí nad Labem",
+  "image": "https://usti.mencare.cz/assets/icons/icon-logo-full-light.svg",
+  "description": "Приватная урологическая амбулатория в Усти-над-Лабем",
+  "url": "https://usti.mencare.cz/ru/",
+  "telephone": "+420733551133",
+  "email": "info@mencare.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "U Vlečky 3086/6",
+    "addressLocality": "Ústí nad Labem",
+    "addressRegion": "Ústecký kraj",
+    "postalCode": "400 01",
+    "addressCountry": "CZ"
+  },
+  "priceRange": "$$",
+  "medicalSpecialty": "Urology",
+  "knowsAbout": [
+    "Urology",
+    "Robotic Surgery",
+    "Diagnostic Ultrasound",
+    "Prostate Adenoma",
+    "Benign Prostatic Hyperplasia",
+    "Robotic Prostatectomy",
+    "Versius Surgical Robotic System",
+    "Эректильная дисфункция"
+  ],
+  "availableLanguage": [
+    "ru",
+    "en",
+    "cs",
+    "uk",
+    "pl"
+  ],
+  "sameAs": [
+    "https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "16:30"
+    }
+  ]
+}
   </script>
 
   <script type="application/ld+json">
@@ -850,7 +912,7 @@
             Если вы ищете опытного уролога в Усти-над-Лабем — вы по адресу. Амбулатория принимает мужчин любого возраста с любыми урологическими запросами. Чаще всего к нам обращаются с проблемами эрекции и потенции, а также с простатитом, инфекциями и для плановых обследований.
           </p>
           <p style="font-size: 16px; line-height: 1.8; color: #555;">
-            Приём ведётся в спокойной, конфиденциальной обстановке. Без очередей. По предварительной записи. Врачи принимают на <strong>русском, чешском и английском</strong> языках.
+            Приём ведётся в спокойной, конфиденциальной обстановке. Без очередей. Пт, Сб, Вс 10:30–16:30, по записи. Врачи принимают на <strong>русском, чешском и английском</strong> языках.
           </p>
           <p style="font-size: 16px; line-height: 1.8; color: #555; margin-top: 20px;">
             Приём ведёт русскоговорящий уролог <strong>MUDr. Kiryl Kuzmitski</strong>. Его основное направление — <strong>диагностика и лечение эректильной дисфункции</strong> и проблем с потенцией: врач выясняет причину и подбирает лечение, а разговор идёт на русском, без переводчика и неловкости. Заведующий амбулатории — уролог <strong>MUDr. Jiří Kočárek Ph.D.</strong> с более чем 30-летним стажем.
@@ -1015,7 +1077,7 @@
             <div class="services__link">
               <div>
                 <span class="services__main-label">Обследование русскоговорящим урологом — MUDr. Kiryl Kuzmitski</span>
-                <span class="services__main-sub">Проблемы с эрекцией и потенцией и другие урологические вопросы · Консультация, врачебный осмотр и УЗИ мочеполовой системы · На русском языке · По предварительной записи · 45–60 минут на приём, врач не торопится</span>
+                <span class="services__main-sub">Проблемы с эрекцией и потенцией и другие урологические вопросы · Консультация, врачебный осмотр и УЗИ мочеполовой системы · На русском языке · Пт, Сб, Вс 10:30–16:30, по записи · 45–60 минут на приём, врач не торопится</span>
               </div>
               <span class="services__price">2 500 Kč</span>
               <p class="services__prep-note">⚠️ Приходите с полным мочевым пузырём — без этого УЗИ придётся переносить</p>
@@ -1025,7 +1087,7 @@
             <div class="services__link">
               <div>
                 <span>Обследование заведующим амбулатории — MUDr. Jiří Kočárek Ph.D.</span>
-                <span class="services__item-sub">Консультация, врачебный осмотр и УЗИ мочеполовой системы · По предварительной записи · Ассистенция переводчика при необходимости · Доплата к приёму 2 500 Kč — обследование то же, ведёт заведующий</span>
+                <span class="services__item-sub">Консультация, врачебный осмотр и УЗИ мочеполовой системы · Пт, Сб, Вс 10:30–16:30, по записи · Ассистенция переводчика при необходимости · Доплата к приёму 2 500 Kč — обследование то же, ведёт заведующий</span>
               </div>
               <span class="services__price">+1 000 Kč</span>
             </div>
@@ -1034,7 +1096,7 @@
             <div class="services__link">
               <div>
                 <span>Повторная консультация — контроль после лечения</span>
-                <span class="services__item-sub">Для тех, кто уже был на приёме · Оценка результата, корректировка лечения, при необходимости рецепт · По предварительной записи</span>
+                <span class="services__item-sub">Для тех, кто уже был на приёме · Оценка результата, корректировка лечения, при необходимости рецепт · Пт, Сб, Вс 10:30–16:30, по записи</span>
               </div>
               <span class="services__price">1 500 Kč</span>
             </div>
@@ -1326,7 +1388,7 @@
 
           <div class="footer__contacts-group footer__contacts-group--line">
             <p class="footer__label">Приём:</p>
-            <p class="footer__value">По предварительной записи</p>
+            <p class="footer__value">Пт, Сб, Вс 10:30–16:30, по записи</p>
           </div>
 
           <div class="footer__contacts-group">
@@ -1466,7 +1528,7 @@
         </div>
         <div class="mobile-menu__contact-row line-bottom">
           <span class="mobile-menu__contact-label">Приём:</span>
-          <p style="color:#333;margin:0;">По предварительной записи</p>
+          <p style="color:#333;margin:0;">Пт, Сб, Вс 10:30–16:30, по записи</p>
         </div>
         <div class="mobile-menu__contact-row">
           <span class="mobile-menu__contact-label">Адрес:</span>

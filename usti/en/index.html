@@ -38,71 +38,83 @@
   <!-- Structured Data - Organization -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": "MenCare Ústí nad Labem",
-    "description": "Private urology clinic in Ústí nad Labem specialising in men's health",
-    "url": "https://usti.mencare.cz/en/",
-    "telephone": "+420733551133",
-    "email": "info@mencare.cz",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "U Vlečky 3086/6",
-      "addressLocality": "Ústí nad Labem",
-      "addressRegion": "Ústecký kraj",
-      "postalCode": "400 01",
-      "addressCountry": "CZ"
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "MenCare Ústí nad Labem",
+  "description": "Private urology clinic in Ústí nad Labem specialising in men's health",
+  "url": "https://usti.mencare.cz/en/",
+  "telephone": "+420733551133",
+  "email": "info@mencare.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "U Vlečky 3086/6",
+    "addressLocality": "Ústí nad Labem",
+    "addressRegion": "Ústecký kraj",
+    "postalCode": "400 01",
+    "addressCountry": "CZ"
+  },
+  "priceRange": "$$",
+  "areaServed": "CZ",
+  "medicalSpecialty": [
+    "Urology",
+    "Andrology",
+    "Endocrinology"
+  ],
+  "knowsAbout": [
+    "Urology",
+    "Endocrinology",
+    "Robotic Surgery",
+    "Ultrasound Diagnostics",
+    "Prostate Adenoma",
+    "Benign Prostatic Hyperplasia",
+    "Robotic Prostatectomy",
+    "Versius Surgical Robotic System",
+    "Erectile Dysfunction"
+  ],
+  "staff": [
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Jiří Kočárek Ph.D.",
+      "jobTitle": "Urologist, Surgeon",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare Ústí nad Labem"
+      }
     },
-    "priceRange": "$$",
-    "areaServed": "CZ",
-    "medicalSpecialty": [
-      "Urology",
-      "Andrology",
-      "Endocrinology"
-    ],
-    "knowsAbout": [
-      "Urology",
-      "Endocrinology",
-      "Robotic Surgery",
-      "Ultrasound Diagnostics",
-      "Prostate Adenoma",
-      "Benign Prostatic Hyperplasia",
-      "Robotic Prostatectomy",
-      "Versius Surgical Robotic System",
-      "Erectile Dysfunction"
-    ],
-    "staff": [
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Jiří Kočárek Ph.D.",
-        "jobTitle": "Urologist, Surgeon",
-        "medicalSpecialty": "Urology",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "MenCare Ústí nad Labem"
-        }
-      },
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Kiryl Kuzmitski",
-        "jobTitle": "Urologist, Outpatient Physician",
-        "medicalSpecialty": "Urology",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "MenCare Ústí nad Labem"
-        }
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Kiryl Kuzmitski",
+      "jobTitle": "Urologist, Outpatient Physician",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare Ústí nad Labem"
       }
-    ],
-    "makesOffer": [
-      {
-        "@type": "Offer",
-        "name": "Preventive urological check-up",
-        "price": "2500",
-        "priceCurrency": "CZK",
-        "availability": "https://schema.org/InStock"
-      }
-    ]
-  }
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "Preventive urological check-up",
+      "price": "2500",
+      "priceCurrency": "CZK",
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "16:30"
+    }
+  ]
+}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -306,7 +318,7 @@
       "name": "How do I book an appointment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "By prior arrangement only. Contact us: 📞 +420 733 55 11 33 ✉️ info@mencare.cz"
+        "text": "Fri, Sat, Sun 10:30–16:30, by appointment only. Contact us: 📞 +420 733 55 11 33 ✉️ info@mencare.cz"
       }
     },
     {
@@ -628,7 +640,7 @@
             If you are looking for an experienced urologist in Ústí nad Labem — you are in the right place. The clinic sees men of all ages for any urological concern, from routine check-ups to complex surgical cases.
           </p>
           <p style="font-size: 16px; line-height: 1.8; color: #555;">
-            Appointments are conducted in a calm, confidential environment. No queues. By prior arrangement. The doctors consult in <strong>English, Russian and Czech</strong>.
+            Appointments are conducted in a calm, confidential environment. No queues. Fri, Sat, Sun 10:30–16:30, by appointment. The doctors consult in <strong>English, Russian and Czech</strong>.
           </p>
         </div>
       </div>
@@ -921,7 +933,7 @@
           </li>
           <li class="faq__item">
             <button class="faq__question" type="button">How do I book an appointment?<img class="faq__icon" src="../assets/icons/icon-arrow-down-gray.svg" alt="" width="24" height="24"></button>
-            <div class="faq__answer"><div class="faq__answer-inner">By prior arrangement only. Contact us:<br>📞 <a href="tel:+420733551133">+420 733 55 11 33</a><br>✉️ <a href="mailto:info@mencare.cz">info@mencare.cz</a></div></div>
+            <div class="faq__answer"><div class="faq__answer-inner">Fri, Sat, Sun 10:30–16:30, by appointment only. Contact us:<br>📞 <a href="tel:+420733551133">+420 733 55 11 33</a><br>✉️ <a href="mailto:info@mencare.cz">info@mencare.cz</a></div></div>
           </li>
           <li class="faq__item">
             <button class="faq__question" type="button">Can I arrange a urological operation?<img class="faq__icon" src="../assets/icons/icon-arrow-down-gray.svg" alt="" width="24" height="24"></button>
@@ -957,7 +969,7 @@
           </div>
           <div class="footer__contacts-group footer__contacts-group--line">
             <p class="footer__label">Hours:</p>
-            <p class="footer__value">By prior arrangement</p>
+            <p class="footer__value">Fri, Sat, Sun 10:30–16:30, by appointment</p>
           </div>
           <div class="footer__contacts-group">
             <p class="footer__label">Address:</p>
@@ -1058,7 +1070,7 @@
       <div class="mobile-menu__contacts">
         <div class="mobile-menu__contact-row"><span class="mobile-menu__contact-label">Phone:</span><a class="mobile-menu__contact-value" href="tel:+420733551133">+420 733 55 11 33</a></div>
         <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Email:</span><a class="mobile-menu__contact-value" href="mailto:info@mencare.cz">info@mencare.cz</a></div>
-        <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Hours:</span><p style="color:#333;margin:0;">By prior arrangement</p></div>
+        <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Hours:</span><p style="color:#333;margin:0;">Fri, Sat, Sun 10:30–16:30, by appointment</p></div>
         <div class="mobile-menu__contact-row"><span class="mobile-menu__contact-label">Address:</span><address class="mobile-menu__address"><a href="https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem" target="_blank" rel="noopener noreferrer">U Vlečky 3086/6, Ústí nad Labem</a></address></div>
         <div class="mobile-menu__map-wrap"><iframe title="MenCare Ústí nad Labem map" src="https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
       </div>

@@ -34,42 +34,69 @@
   <!-- Structured Data - Organization -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "MedicalBusiness",
-    "name": "MenCare Ústí nad Labem",
-    "description": "Prywatna klinika urologiczna w Ústí nad Labem specjalizująca się w zdrowiu mężczyzn",
-    "url": "https://usti.mencare.cz/pl/",
-    "telephone": "+420733551133",
-    "email": "info@mencare.cz",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "U Vlečky 3086/6",
-      "addressLocality": "Ústí nad Labem",
-      "addressRegion": "Ústecký kraj",
-      "postalCode": "400 01",
-      "addressCountry": "CZ"
-    },
-    "priceRange": "$$",
-    "areaServed": "CZ",
-    "medicalSpecialty": ["Urology", "Andrology", "Endocrinology"],
-    "knowsAbout": ["Urologia", "Endokrynologia", "Chirurgia robotyczna", "Diagnostyka ultrasonograficzna"],
-    "staff": [
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Jiří Kočárek Ph.D.",
-        "jobTitle": "Urolog, chirurg",
-        "medicalSpecialty": "Urology",
-        "worksFor": {"@type": "Organization", "name": "MenCare Ústí nad Labem"}
-      },
-      {
-        "@type": "MedicalBusiness",
-        "name": "MUDr. Kiryl Kuzmitski",
-        "jobTitle": "Urolog, lekarz ambulatoryjny",
-        "medicalSpecialty": "Urology",
-        "worksFor": {"@type": "Organization", "name": "MenCare Ústí nad Labem"}
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "MenCare Ústí nad Labem",
+  "description": "Prywatna klinika urologiczna w Ústí nad Labem specjalizująca się w zdrowiu mężczyzn",
+  "url": "https://usti.mencare.cz/pl/",
+  "telephone": "+420733551133",
+  "email": "info@mencare.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "U Vlečky 3086/6",
+    "addressLocality": "Ústí nad Labem",
+    "addressRegion": "Ústecký kraj",
+    "postalCode": "400 01",
+    "addressCountry": "CZ"
+  },
+  "priceRange": "$$",
+  "areaServed": "CZ",
+  "medicalSpecialty": [
+    "Urology",
+    "Andrology",
+    "Endocrinology"
+  ],
+  "knowsAbout": [
+    "Urologia",
+    "Endokrynologia",
+    "Chirurgia robotyczna",
+    "Diagnostyka ultrasonograficzna"
+  ],
+  "staff": [
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Jiří Kočárek Ph.D.",
+      "jobTitle": "Urolog, chirurg",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare Ústí nad Labem"
       }
-    ]
-  }
+    },
+    {
+      "@type": "MedicalBusiness",
+      "name": "MUDr. Kiryl Kuzmitski",
+      "jobTitle": "Urolog, lekarz ambulatoryjny",
+      "medicalSpecialty": "Urology",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "MenCare Ústí nad Labem"
+      }
+    }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "10:30",
+      "closes": "16:30"
+    }
+  ]
+}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -595,7 +622,7 @@
             Szukasz doświadczonego urologa w Ústí nad Labem — jesteś we właściwym miejscu. Klinika przyjmuje mężczyzn w każdym wieku z każdym problemem urologicznym: od badań profilaktycznych po złożone przypadki chirurgiczne.
           </p>
           <p style="font-size: 16px; line-height: 1.8; color: #555;">
-            Wizyty odbywają się w spokojnej i dyskretnej atmosferze. Bez kolejek. Po wcześniejszym umówieniu. Lekarze przyjmują po <strong>czesku, rosyjsku i angielsku</strong>.
+            Wizyty odbywają się w spokojnej i dyskretnej atmosferze. Bez kolejek. Pt, Sb, Nd 10:30–16:30, po umówieniu. Lekarze przyjmują po <strong>czesku, rosyjsku i angielsku</strong>.
           </p>
         </div>
       </div>
@@ -815,7 +842,7 @@
           </div>
           <div class="footer__contacts-group footer__contacts-group--line">
             <p class="footer__label">Godziny:</p>
-            <p class="footer__value">Po wcześniejszym umówieniu</p>
+            <p class="footer__value">Pt, Sb, Nd 10:30–16:30, po umówieniu</p>
           </div>
           <div class="footer__contacts-group">
             <p class="footer__label">Adres:</p>
@@ -916,7 +943,7 @@
       <div class="mobile-menu__contacts">
         <div class="mobile-menu__contact-row"><span class="mobile-menu__contact-label">Telefon:</span><a class="mobile-menu__contact-value" href="tel:+420733551133">+420 733 55 11 33</a></div>
         <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Email:</span><a class="mobile-menu__contact-value" href="mailto:info@mencare.cz">info@mencare.cz</a></div>
-        <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Godziny:</span><p style="color:#333;margin:0;">Po wcześniejszym umówieniu</p></div>
+        <div class="mobile-menu__contact-row line-bottom"><span class="mobile-menu__contact-label">Godziny:</span><p style="color:#333;margin:0;">Pt, Sb, Nd 10:30–16:30, po umówieniu</p></div>
         <div class="mobile-menu__contact-row"><span class="mobile-menu__contact-label">Adres:</span><address class="mobile-menu__address"><a href="https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem" target="_blank" rel="noopener noreferrer">U Vlečky 3086/6, Ústí nad Labem</a></address></div>
         <div class="mobile-menu__map-wrap"><iframe title="MenCare Ústí nad Labem map" src="https://www.google.com/maps?q=U+Vle%C4%8Dky+3086%2F6%2C+%C3%9Ast%C3%AD+nad+Labem&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
       </div>
