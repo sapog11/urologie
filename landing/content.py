@@ -10,9 +10,15 @@ HREFLANG = {'ru': 'ru', 'cs': 'cs', 'ua': 'uk', 'en': 'en', 'pl': 'pl', 'de': 'd
 
 CSS = '''<style id="lp-css">
 .lp{padding:56px 0 8px}
+/* На сайте заголовки секций везде по центру — у посадочных страниц они
+   оставались слева, и подзаголовок под ними висел по центру отдельно */
+.lp .section-title{text-align:center;margin:0 0 22px}
 .lp--tint{background:#f4f1e8}
 .lp__lead{max-width:760px;margin:0 auto 28px;font-size:18px;line-height:1.75;color:var(--c-main-text);text-align:center}
 .lp__text{max-width:760px;margin:0 auto}
+.lp__person{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start;max-width:980px;margin:0 auto}
+.lp__person img{width:100%;height:auto;border-radius:18px;display:block;box-shadow:0 20px 44px -28px rgba(17,63,54,.6)}
+.lp__person .lp__text{max-width:none;margin:0}
 .lp__text p{margin:0 0 16px;font-size:17px;line-height:1.8;color:var(--c-main-text)}
 .lp__text p:last-child{margin-bottom:0}
 .lp__text strong{color:var(--c-main)}
@@ -75,7 +81,7 @@ def _ru_urolog_praha():
           </div>
           <div class="lp__card">
             <h3>Первичный приём 2 500 Kč</h3>
-            <p>С консультацией, осмотром и УЗИ мочеполовой системы. Контрольный приём — 1 500 Kč. Приём у заведующего амбулатории — 3 500 Kč.</p>
+            <p>С консультацией, осмотром и УЗИ мочеполовой системы. Контрольный приём — 1 500 Kč. Хотите, чтобы принял заведующий амбулатории, — доплата 1 000 Kč.</p>
           </div>
           <div class="lp__card">
             <h3>Телефон круглосуточно</h3>
@@ -133,7 +139,7 @@ def _ru_urolog_praha():
         <h2 class="section-title">Сколько стоит</h2>
         <ul class="lp__price">
           <li><div><b>Приём уролога MUDr. Kiryl Kuzmitski</b><span>Консультация, врачебный осмотр и УЗИ мочеполовой системы · 45–60 минут · На русском</span></div><i>2 500 Kč</i></li>
-          <li><div><b>Приём заведующего амбулатории MUDr. Jiří Kočárek Ph.D.</b><span>То же обследование у заведующего урологическим отделением больницы Кладно</span></div><i>3 500 Kč</i></li>
+          <li><div><b>Доплата за приём у заведующего — MUDr. Jiří Kočárek Ph.D.</b><span>Обследование то же самое, ведёт заведующий урологическим отделением больницы Кладно · К приёму за 2 500 Kč</span></div><i>+1 000 Kč</i></li>
           <li><div><b>Контрольный приём</b><span>Для тех, кто уже был: оценка результата, корректировка лечения, рецепт</span></div><i>1 500 Kč</i></li>
           <li><div><b>Телефонная консультация</b><span>После очного осмотра: врач назначит лечение и при необходимости выпишет рецепт</span></div><i>1 000 Kč</i></li>
           <li><div><b>Мазок на ЗППП</b><span>Хламидии, гонорея, микоплазма, уреаплазма, трихомонада и другие · Оплачивается отдельно от приёма</span></div><i>3 500 Kč</i></li>
@@ -150,7 +156,7 @@ def _ru_urolog_praha():
         <h2 class="section-title">Если понадобится операция</h2>
         <div class="lp__text">
           <p>Самое неприятное в частной амбулатории — услышать «вам нужна операция» и остаться с этим один на один. У нас этого не происходит.</p>
-          <p>Операции и сложные исследования мы организуем в <strong>Областной больнице Кладно</strong>, где MUDr. Jiří Kočárek Ph.D. заведует урологическим отделением и оперирует в том числе на роботической системе Versius — он был среди первых в Чехии, кто ввёл роботическую хирургию в практику. Что-то делается в партнёрских урологиях по Чехии, если так быстрее или ближе к вам.</p>
+          <p>Операции и сложные исследования мы организуем в <strong>Областной больнице Кладно</strong>, где MUDr. Jiří Kočárek Ph.D. заведует урологическим отделением и оперирует в том числе на роботической системе Versius. Что-то делается в партнёрских урологиях по Чехии, если так быстрее или ближе к вам.</p>
           <p>Пластика короткой уздечки — 17 000 Kč. Обрезание при фимозе — 25 000 Kč. Операция при варикоцеле с госпитализацией — 27 000 Kč. Операции на почках и мочевом пузыре — от 30 000 Kč. Роботические операции — от 38 000 Kč.</p>
           <p>Решение об операции никогда не принимается на первом приёме сгоряча: сначала обследование, потом разговор, и только потом дата.</p>
         </div>
@@ -170,7 +176,7 @@ def _ru_urolog_praha():
         ('Можно ли попасть на приём сегодня или завтра?',
          'Как правило да: приём идёт строго по записи, поэтому свободное время видно сразу. Ближайшую свободную дату показывает кнопка записи на этой странице, а по телефону подскажут быстрее всего — +420 733 55 11 33, круглосуточно.'),
         ('Сколько стоит приём уролога в Праге у вас?',
-         'Первичный приём с консультацией, осмотром и УЗИ мочеполовой системы — 2 500 Kč. Приём у заведующего амбулатории MUDr. Jiří Kočárek Ph.D. — 3 500 Kč. Контрольный приём — 1 500 Kč, телефонная консультация после очного осмотра — 1 000 Kč. Мазок на ЗППП оплачивается отдельно, 3 500 Kč.'),
+         'Первичный приём с консультацией, осмотром и УЗИ мочеполовой системы — 2 500 Kč. Хотите, чтобы принял заведующий амбулатории MUDr. Jiří Kočárek Ph.D., — доплата 1 000 Kč. Контрольный приём — 1 500 Kč, телефонная консультация после очного осмотра — 1 000 Kč. Мазок на ЗППП оплачивается отдельно, 3 500 Kč.'),
     ]
 
     schema = '''{
@@ -254,8 +260,302 @@ def _ru_urolog_praha():
     }
 
 
+def _ru_kocarek():
+    body = '''
+    <section class="lp" id="doctor">
+      <div class="container">
+        <h2 class="section-title">Кто такой MUDr. Jiří Kočárek</h2>
+        <div class="lp__person">
+          <img src="../../assets/img/doctor-photo-jiri.jpg" alt="MUDr. Jiří Kočárek Ph.D., MBA — заведующий амбулатории MenCare" width="458" height="458" loading="lazy" decoding="async">
+          <div class="lp__text">
+          <p>Более тридцати лет в урологии — в одной специальности, без смены профиля. Сегодня он <strong>заведует урологическим отделением Областной больницы Кладно</strong>: это полноценное больничное отделение с операционными, госпитализацией и дежурствами, а не кабинет при частной клинике.</p>
+          <p>С 2006 года преподаёт на <strong>1-м и 3-м медицинских факультетах Карлова университета</strong> — то есть учит тех, кто становится урологами в Чехии. Кандидатская степень Ph.D., управленческое образование MBA.</p>
+          <p>Состоит в <strong>Европейской ассоциации урологов (EAU)</strong> и <strong>Международном обществе андрологии (ISA)</strong>. Это не формальность: именно через такие сообщества в практику приходят новые протоколы лечения, и врач, который в них состоит, работает по сегодняшним стандартам, а не по тем, что были актуальны в год его выпуска.</p>
+          <p>В MenCare он заведующий амбулатории. Он ведёт приём сам, консультирует сложные случаи и решает, что делать, когда ответ неочевиден.</p>
+        </div>
+      </div>
+    </div>
+        </section>
+
+    <section class="lp lp--tint" id="about">
+      <div class="container">
+        <h2 class="section-title">Что это значит для пациента</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Он сам оперирует</h3>
+            <p>Если по результатам обследования понадобится операция, вы обсуждаете её с тем, кто будет её делать, а не с посредником, который перескажет чужое мнение.</p>
+          </div>
+          <div class="lp__card">
+            <h3>За ним стоит больница</h3>
+            <p>Операции и сложные исследования идут в Областной больнице Кладно, где он заведует отделением. Искать хирурга, больницу и дату самостоятельно вам не придётся.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Роботическая хирургия</h3>
+            <p>В Кладно он оперирует в том числе на роботической системе Versius. Для части операций — прежде всего на простате и почке — это заметно меняет восстановление.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Сложный случай — к нему</h3>
+            <p>Неясный диагноз, противоречивые заключения, вопрос «оперировать или нет» — это ровно те ситуации, ради которых в амбулатории есть заведующий.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="services">
+      <div class="container">
+        <h2 class="section-title">Как попасть к нему на приём</h2>
+        <ul class="lp__price">
+          <li><div><b>Доплата за приём у заведующего</b><span>Обследование то же: консультация, осмотр и УЗИ мочеполовой системы, 45–60 минут · К приёму за 2 500 Kč · При необходимости ассистенция переводчика</span></div><i>+1 000 Kč</i></li>
+          <li><div><b>Приём уролога — основа цены</b><span>Консультация, осмотр и УЗИ мочеполовой системы · У MUDr. Kiryl Kuzmitski на русском, без переводчика</span></div><i>2 500 Kč</i></li>
+          <li><div><b>Контрольный приём</b><span>Оценка результата, корректировка лечения, при необходимости рецепт</span></div><i>1 500 Kč</i></li>
+        </ul>
+        <div class="lp__cta">
+          <p>Приём только по предварительной записи. Приходите с полным мочевым пузырём — без этого УЗИ придётся переносить. Направление и страховка не нужны.</p>
+          <button class="btn btn--primary" type="button" data-appointment-btn>Записаться онлайн</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint">
+      <div class="container">
+        <h2 class="section-title">К кому записываться — к нему или к Кузмицкому</h2>
+        <div class="lp__text">
+          <p>Честный ответ: в большинстве случаев разницы нет. Обычный урологический вопрос — эрекция, простата, инфекции, камни, профилактический осмотр — полностью закрывает <strong>MUDr. Kiryl Kuzmitski</strong>, и он говорит по-русски без переводчика. Это дешевле на тысячу крон — ровно на размер доплаты — и доступно чаще.</p>
+          <p>К заведующему стоит идти, когда вопрос сложнее обычного: вам уже ставили диагноз, с которым вы не согласны; заключения разных врачей расходятся; обсуждается операция и хочется услышать того, кто оперирует; или случай просто не укладывается в типичную картину.</p>
+          <p>И в том и в другом случае вы попадаете в одну амбулаторию с одной историей болезни. Если на приёме выяснится, что нужен второй взгляд, вас не отправят начинать всё заново — врачи работают вместе.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Кто ведёт амбулаторию MenCare?',
+         'MUDr. Jiří Kočárek Ph.D., MBA — уролог с более чем 30-летним стажем, заведующий урологическим отделением Областной больницы Кладно, преподаватель 1-го и 3-го медицинских факультетов Карлова университета, член Европейской ассоциации урологов (EAU) и Международного общества андрологии (ISA).'),
+        ('Сколько стоит приём у заведующего амбулатории?',
+         'Приём стоит 2 500 Kč — консультация, врачебный осмотр и УЗИ мочеполовой системы, 45–60 минут. Чтобы принимал заведующий, к этому добавляется доплата 1 000 Kč. Обследование при этом то же самое, у русскоговорящего уролога MUDr. Kiryl Kuzmitski оно стоит 2 500 Kč без доплаты. Контрольный приём — 1 500 Kč. Запись: +420 733 55 11 33.'),
+        ('Он говорит по-русски?',
+         'Приём ведётся на чешском и английском, при необходимости помогает переводчик — об этом достаточно сказать при записи. Если вам важно говорить с врачом напрямую по-русски, записывайтесь к MUDr. Kiryl Kuzmitski: он говорит по-русски сам.'),
+        ('Он сам делает операции?',
+         'Да. Он заведует урологическим отделением Областной больницы Кладно и оперирует там, в том числе на роботической системе Versius. Поэтому разговор об операции идёт с тем, кто её и будет делать.'),
+        ('Нужно ли направление, чтобы попасть к нему?',
+         'Нет. MenCare — частная амбулатория: направление и страховка не нужны, очереди нет. Достаточно позвонить по телефону +420 733 55 11 33 или записаться онлайн.'),
+    ]
+
+    schema = '''{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "MUDr. Jiří Kočárek Ph.D., MBA",
+  "honorificPrefix": "MUDr.",
+  "honorificSuffix": "Ph.D., MBA",
+  "jobTitle": "Заведующий амбулатории MenCare clinic",
+  "medicalSpecialty": "Urologic",
+  "url": "https://mencare.cz/ru/kocarek/",
+  "image": "https://mencare.cz/assets/img/doctor-photo-jiri.jpg",
+  "telephone": "+420733551133",
+  "knowsAbout": ["Урология", "Роботическая хирургия", "Versius Surgical Robotic System",
+    "Радикальная простатэктомия", "Аденома простаты", "Опухоли почки", "Варикоцеле"],
+  "memberOf": [
+    { "@type": "Organization", "name": "European Association of Urology (EAU)" },
+    { "@type": "Organization", "name": "International Society of Andrology (ISA)" }
+  ],
+  "worksFor": [
+    {
+      "@type": "Hospital",
+      "name": "Oblastní nemocnice Kladno",
+      "department": { "@type": "MedicalClinic", "name": "Urologické oddělení" }
+    },
+    { "@type": "MedicalClinic", "name": "MenCare clinic", "url": "https://mencare.cz/" }
+  ],
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Univerzita Karlova — 1. a 3. lékařská fakulta"
+  },
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": { "@type": "Service", "name": "Обследование у заведующего амбулатории" },
+    "price": "3500",
+    "priceCurrency": "CZK"
+  }
+}'''
+
+    return {
+        'slug': 'kocarek',
+        'title': 'MUDr. Jiří Kočárek Ph.D. — уролог в Праге, заведующий амбулатории MenCare',
+        'social': 'MUDr. Jiří Kočárek Ph.D. — уролог в Праге',
+        'desc': ('MUDr. Jiří Kočárek Ph.D., MBA — уролог с 30-летним стажем, заведующий '
+                 'урологическим отделением больницы Кладно, преподаватель Карлова университета, '
+                 'член EAU и ISA. Ведёт амбулаторию MenCare в Праге, обследование 3 500 Kč. '
+                 '📞 +420 733 55 11 33.'),
+        'keywords': ('Jiří Kočárek, MUDr. Jiří Kočárek, Кочарек уролог, Кочарек Прага, '
+                     'уролог Кладно, заведующий урологическим отделением Кладно, '
+                     'роботическая простатэктомия Прага, Versius уролог, '
+                     'уролог Прага, частный уролог Прага, MenCare clinic'),
+        'h1': 'MUDr. Jiří Kočárek Ph.D., MBA',
+        'lead': 'Заведующий амбулатории MenCare · Заведующий урологическим отделением Областной больницы Кладно · Преподаватель Карлова университета · 30+ лет в урологии',
+        'facts': [
+            ('🏥', 'Заведующий урологией больницы Кладно'),
+            ('🏛', 'Карлов университет — 1-й и 3-й медфакультет'),
+            ('🌍', 'Член EAU и ISA'),
+            ('🤖', 'Оперирует в том числе на Versius'),
+        ],
+        'body': body,
+        'faq_title': 'Вопросы о приёме у заведующего',
+        'faq': faq,
+        'schema': schema,
+    }
+
+
+def _cs_kocarek():
+    body = '''
+    <section class="lp" id="doctor">
+      <div class="container">
+        <h2 class="section-title">Kdo je MUDr. Jiří Kočárek</h2>
+        <div class="lp__person">
+          <img src="../../assets/img/doctor-photo-jiri.jpg" alt="MUDr. Jiří Kočárek Ph.D., MBA — primář ambulance MenCare" width="458" height="458" loading="lazy" decoding="async">
+          <div class="lp__text">
+          <p>Přes třicet let v urologii — v jednom oboru, bez přeskakování. Dnes <strong>vede urologické oddělení Oblastní nemocnice Kladno</strong>: plnohodnotné nemocniční oddělení s operačními sály, hospitalizací a službami, ne ordinaci při soukromé klinice.</p>
+          <p>Od roku 2006 vyučuje na <strong>1. a 3. lékařské fakultě Univerzity Karlovy</strong> — učí tedy ty, z nichž se v Česku stávají urologové. Titul Ph.D., manažerské vzdělání MBA.</p>
+          <p>Je členem <strong>Evropské urologické asociace (EAU)</strong> a <strong>Mezinárodní společnosti pro andrologii (ISA)</strong>. Není to formalita: právě přes taková sdružení se do praxe dostávají nové léčebné postupy.</p>
+          <p>V MenCare je primářem ambulance. Sám ordinuje, konzultuje složité případy a rozhoduje tam, kde odpověď není zřejmá.</p>
+        </div>
+      </div>
+    </div>
+        </section>
+
+    <section class="lp lp--tint" id="about">
+      <div class="container">
+        <h2 class="section-title">Co to znamená pro pacienta</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Operuje osobně</h3>
+            <p>Pokud z vyšetření vyjde operace, probíráte ji s tím, kdo ji bude dělat — ne s prostředníkem, který tlumočí cizí názor.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Za ním stojí nemocnice</h3>
+            <p>Operace a složitější vyšetření probíhají v Oblastní nemocnici Kladno, kde vede oddělení. Shánět chirurga, nemocnici a termín nemusíte.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Robotická chirurgie</h3>
+            <p>V Kladně operuje mimo jiné na robotickém systému Versius. U části výkonů — především na prostatě a ledvině — to znatelně mění rekonvalescenci.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Složitý případ patří k němu</h3>
+            <p>Nejasná diagnóza, rozporuplné nálezy, otázka „operovat, nebo ne" — přesně kvůli tomu má ambulance primáře.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="services">
+      <div class="container">
+        <h2 class="section-title">Jak se k němu objednat</h2>
+        <ul class="lp__price">
+          <li><div><b>Příplatek za vyšetření primářem</b><span>Vyšetření je stejné: konzultace, vyšetření a ultrazvuk močových cest, 45–60 minut · K vyšetření za 2 500 Kč</span></div><i>+1 000 Kč</i></li>
+          <li><div><b>Vyšetření u urologa — základ ceny</b><span>Konzultace, vyšetření a ultrazvuk močových cest · MUDr. Kiryl Kuzmitski ordinuje každý den</span></div><i>2 500 Kč</i></li>
+          <li><div><b>Kontrolní vyšetření</b><span>Zhodnocení výsledku, úprava léčby, v případě potřeby recept</span></div><i>1 500 Kč</i></li>
+        </ul>
+        <div class="lp__cta">
+          <p>Pouze po předchozím objednání. Přijďte s plným močovým měchýřem — bez toho se ultrazvuk musí přeložit. Doporučení od praktika ani pojištění nepotřebujete.</p>
+          <button class="btn btn--primary" type="button" data-appointment-btn>Objednat se online</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint">
+      <div class="container">
+        <h2 class="section-title">K primáři, nebo k doktoru Kuzmitskému</h2>
+        <div class="lp__text">
+          <p>Upřímná odpověď: ve většině případů v tom není rozdíl. Běžnou urologickou otázku — erekce, prostata, infekce, kameny, preventivní prohlídka — plně pokryje <strong>MUDr. Kiryl Kuzmitski</strong>, a je to o tisíc korun levnější — přesně o ten příplatek — a dostupnější.</p>
+          <p>K primáři má smysl jít, když je věc složitější: už máte diagnózu, se kterou nesouhlasíte; nálezy různých lékařů se rozcházejí; řeší se operace a chcete slyšet toho, kdo operuje; nebo se případ prostě nevejde do běžného obrázku.</p>
+          <p>Tak jako tak jste v jedné ambulanci s jednou dokumentací. Pokud se při vyšetření ukáže, že je potřeba druhý pohled, nezačínáte znovu od nuly — lékaři pracují společně.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Kdo vede ambulanci MenCare?',
+         'MUDr. Jiří Kočárek Ph.D., MBA — urolog s více než třicetiletou praxí, primář urologického oddělení Oblastní nemocnice Kladno, vyučující na 1. a 3. lékařské fakultě Univerzity Karlovy, člen Evropské urologické asociace (EAU) a Mezinárodní společnosti pro andrologii (ISA).'),
+        ('Kolik stojí vyšetření u primáře ambulance?',
+         'Vyšetření stojí 2 500 Kč — konzultace, vyšetření a ultrazvuk močových cest, 45–60 minut. Pokud vás má vyšetřit primář, připočítává se příplatek 1 000 Kč; vyšetření je přitom úplně stejné. U MUDr. Kiryla Kuzmitského je to 2 500 Kč bez příplatku, kontrolní vyšetření 1 500 Kč. Objednání: +420 733 55 11 33.'),
+        ('Operuje osobně?',
+         'Ano. Vede urologické oddělení Oblastní nemocnice Kladno a operuje tam, mimo jiné na robotickém systému Versius. Operaci tedy probíráte s tím, kdo ji provede.'),
+        ('Potřebuji doporučení od praktického lékaře?',
+         'Ne. MenCare je soukromá ambulance: doporučení ani pojištění nepotřebujete a nestojí se fronta. Stačí zavolat na +420 733 55 11 33 nebo se objednat online.'),
+        ('Jak dlouho vyšetření trvá?',
+         'Na vyšetření je vyhrazeno 45–60 minut — dost času na rozhovor o potížích, vyšetření, ultrazvuk a klidné vysvětlení nálezu.'),
+    ]
+
+    schema = '''{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "MUDr. Jiří Kočárek Ph.D., MBA",
+  "honorificPrefix": "MUDr.",
+  "honorificSuffix": "Ph.D., MBA",
+  "jobTitle": "Primář ambulance MenCare clinic",
+  "medicalSpecialty": "Urologic",
+  "url": "https://mencare.cz/cs/kocarek/",
+  "image": "https://mencare.cz/assets/img/doctor-photo-jiri.jpg",
+  "telephone": "+420733551133",
+  "knowsAbout": ["Urologie", "Robotická chirurgie", "Versius Surgical Robotic System",
+    "Radikální prostatektomie", "Adenom prostaty", "Nádory ledviny", "Varikokéla"],
+  "memberOf": [
+    { "@type": "Organization", "name": "European Association of Urology (EAU)" },
+    { "@type": "Organization", "name": "International Society of Andrology (ISA)" }
+  ],
+  "worksFor": [
+    {
+      "@type": "Hospital",
+      "name": "Oblastní nemocnice Kladno",
+      "department": { "@type": "MedicalClinic", "name": "Urologické oddělení" }
+    },
+    { "@type": "MedicalClinic", "name": "MenCare clinic", "url": "https://mencare.cz/" }
+  ],
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Univerzita Karlova — 1. a 3. lékařská fakulta"
+  },
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": { "@type": "Service", "name": "Vyšetření primářem ambulance" },
+    "price": "3500",
+    "priceCurrency": "CZK"
+  }
+}'''
+
+    return {
+        'slug': 'kocarek',
+        'title': 'MUDr. Jiří Kočárek Ph.D. — urolog Praha, primář ambulance MenCare',
+        'social': 'MUDr. Jiří Kočárek Ph.D. — urolog v Praze',
+        'desc': ('MUDr. Jiří Kočárek Ph.D., MBA — urolog s třicetiletou praxí, primář '
+                 'urologického oddělení Oblastní nemocnice Kladno, vyučující na Univerzitě '
+                 'Karlově, člen EAU a ISA. Vede ambulanci MenCare v Praze, vyšetření 3 500 Kč. '
+                 '📞 +420 733 55 11 33.'),
+        'keywords': ('Jiří Kočárek, MUDr. Jiří Kočárek, Kočárek urolog, urolog Praha, '
+                     'primář urologie Kladno, urologické oddělení Kladno, '
+                     'robotická prostatektomie Praha, Versius urolog, '
+                     'soukromý urolog Praha, MenCare clinic'),
+        'h1': 'MUDr. Jiří Kočárek Ph.D., MBA',
+        'lead': 'Primář ambulance MenCare · Primář urologického oddělení Oblastní nemocnice Kladno · Vyučující na Univerzitě Karlově · 30+ let v urologii',
+        'facts': [
+            ('🏥', 'Primář urologie Oblastní nemocnice Kladno'),
+            ('🏛', 'Univerzita Karlova — 1. a 3. lékařská fakulta'),
+            ('🌍', 'Člen EAU a ISA'),
+            ('🤖', 'Operuje mimo jiné na systému Versius'),
+        ],
+        'body': body,
+        'faq_title': 'Časté dotazy k vyšetření u primáře',
+        'faq': faq,
+        'schema': schema,
+    }
+
+
 PAGES = {
     'urolog-praha': {
         'ru': _ru_urolog_praha(),
+    },
+    'kocarek': {
+        'ru': _ru_kocarek(),
+        'cs': _cs_kocarek(),
     },
 }
