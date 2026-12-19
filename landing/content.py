@@ -1304,6 +1304,830 @@ def _cs_erekce():
     }
 
 
+
+def _ru_frenulo():
+    body = '''
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Что такое короткая уздечка и почему она рвётся</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/frenulo-plate.webp" alt="Хирургическая игла, нить и анатомический набросок — рисунок в стиле кодексов да Винчи" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Поперечный разрез и продольный шов — гравюра в стиле кодексов да Винчи</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Уздечка — складка кожи на нижней стороне головки. Если она короче, чем нужно, при эрекции она натягивается: головка тянется вниз, появляется боль, а при резком движении уздечка надрывается. Кровь останавливается быстро, но на месте надрыва остаётся рубец, и рубцовая ткань короче и жёстче прежней. Поэтому второй надрыв происходит легче первого, третий — легче второго.</p>
+          <p>Это не редкость и не повод стесняться: короткая уздечка — обычная анатомическая особенность, с которой мужчина живёт, пока она не начинает мешать. Чаще всего к врачу приходят после второго или третьего эпизода, когда становится ясно, что само это не пройдёт.</p>
+          <p>Отдельно: страх повторного надрыва работает не хуже самого надрыва. Мужчина начинает беречься, сдерживается, и из механической проблемы вырастает проблема с эрекцией. Это одна из частых причин, по которым операцию лучше не откладывать на годы.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="when">
+      <div class="container">
+        <h2 class="section-title">Когда это к нам</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Уздечка уже рвалась</h3>
+            <p>Один раз — повод прийти, два и больше — повод оперировать. Каждый надрыв оставляет рубец и укорачивает уздечку ещё сильнее.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Больно при эрекции</h3>
+            <p>Натяжение, тянущая боль, головка загибается вниз. Если это происходит постоянно, дело в длине уздечки, а не в технике.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Кровь после секса</h3>
+            <p>Небольшое кровотечение с характерным местом — почти всегда уздечка. Заживёт, но рубцом, и в следующий раз порвётся быстрее.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Страх мешает</h3>
+            <p>Когда начинаешь думать о том, как бы не порвать, вместо самого секса. Это обратимо, и починить лучше механику, чем голову.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="how">
+      <div class="container">
+        <h2 class="section-title">Как проходит операция</h2>
+        <div class="lp__text">
+          <p><strong>Сначала осмотр.</strong> Уролог смотрит, в чём именно дело: короткая уздечка и суженная крайняя плоть — это разные вещи и разные операции. Если проблема в крайней плоти, френулопластика не поможет и нужно обрезание. Это решается на приёме, а не по телефону.</p>
+          <p><strong>Сама операция — амбулаторная, под местной анестезией.</strong> Укол обезболивающего, уздечку рассекают поперёк и зашивают вдоль — за счёт этого она становится длиннее. Занимает около получаса, в больницу ложиться не нужно, домой вы уходите своими ногами в тот же день.</p>
+          <p><strong>Операционный день — раз в месяц.</strong> Мы делаем френулопластику в MenCare на Smíchově, собирая операции в один день, поэтому записываться стоит заранее. <strong>Стоимость — 17 000 Kč.</strong> Приём уролога, на котором принимают решение, оплачивается отдельно — 2 500 Kč.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="after">
+      <div class="container">
+        <h2 class="section-title">После</h2>
+        <div class="lp__text">
+          <p>Первые дни — отёк и неприятные ощущения, это нормально. Швы рассасывающиеся, снимать их не нужно. Работать можно почти сразу, если работа не физическая.</p>
+          <p><strong>Воздержание — около месяца.</strong> Это главное условие: шов должен окрепнуть. Все осложнения, которые мы видим, связаны почти исключительно с тем, что мужчина не дотерпел.</p>
+          <p>Чувствительность не теряется — в отличие от обрезания, головка остаётся прикрытой, и ничего, кроме натяжения, не меняется. Контрольный осмотр после заживления входит в стоимость.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Чем френулопластика отличается от обрезания?',
+         'Это операции на разных местах и при разных проблемах. Френулопластика удлиняет уздечку — складку на нижней стороне головки; крайняя плоть остаётся на месте, вид члена не меняется. Обрезание убирает саму крайнюю плоть и делается, когда сужена она (фимоз). Какая операция нужна, уролог решает на осмотре: по описанию по телефону это не определяется.'),
+        ('Сколько стоит френулопластика в Праге?',
+         'Операция — 17 000 Kč, под местной анестезией, амбулаторно, без госпитализации. Приём уролога, на котором ставят показания, оплачивается отдельно — 2 500 Kč. Контрольный осмотр после заживления входит в стоимость операции.'),
+        ('Это больно?',
+         'Операция идёт под местной анестезией: чувствуется только укол обезболивающего, дальше — нет. После, когда анестезия отходит, несколько дней бывает дискомфорт и отёк, обычного обезболивающего достаточно.'),
+        ('Сколько нельзя заниматься сексом после операции?',
+         'Около месяца. Это не перестраховка: шов на уздечке должен окрепнуть, а нагрузка на него приходится именно при эрекции. Практически все осложнения, которые мы видим, — у тех, кто не дотерпел этот срок.'),
+        ('Потеряется ли чувствительность?',
+         'Нет. Уздечку удлиняют, а не убирают, крайняя плоть остаётся на месте, головка по-прежнему прикрыта. После заживления исчезает натяжение — и обычно это воспринимается как улучшение, а не как потеря.'),
+        ('Нужно ли ложиться в больницу?',
+         'Нет. Френулопластику мы делаем амбулаторно в MenCare на Smíchově: вы приходите, вас оперируют под местной анестезией и в тот же день вы уходите домой. Операционный день — раз в месяц, поэтому записываться нужно заранее: +420 733 55 11 33.'),
+    ]
+
+    return {
+        'slug': 'frenuloplastika-praha',
+        'crumb': 'Френулопластика',
+        'title': 'Френулопластика в Праге — короткая уздечка, 17 000 Kč | MenCare',
+        'social': 'Френулопластика в Праге — 17 000 Kč, амбулаторно',
+        'desc': ('Операция при короткой уздечке в Праге: амбулаторно, под местной анестезией, '
+                 '17 000 Kč. Если уздечка рвётся или болит при эрекции. Приём уролога на '
+                 'русском 2 500 Kč. Запись: +420 733 55 11 33.'),
+        'keywords': ('френулопластика Прага, короткая уздечка операция, порвалась уздечка, '
+                     'пластика уздечки Прага, уздечка полового члена операция, уролог Прага '
+                     'на русском, операция уздечки цена Прага, MenCare clinic'),
+        'h1': 'Френулопластика в Праге — когда уздечка короткая и рвётся',
+        'lead': 'Операция 17 000 Kč · Амбулаторно, под местной анестезией · Без госпитализации · Приём уролога на русском 2 500 Kč',
+        'facts': [
+            ('✂️', 'Амбулаторно — домой в тот же день'),
+            ('💉', 'Местная анестезия, около 30 минут'),
+            ('🗣', 'Приём и операция на русском'),
+            ('📞', 'Телефон круглосуточно'),
+        ],
+        'body': body,
+        'faq_title': 'Что спрашивают перед операцией',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _cs_frenulo():
+    body = '''
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Krátká uzdička a proč se trhá</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/frenulo-plate.webp" alt="Chirurgická jehla, nit a anatomická skica — kresba ve stylu kodexů da Vinciho" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Příčný řez a podélný steh — rytina ve stylu kodexů da Vinciho</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Uzdička je kožní řasa na spodní straně žaludu. Když je kratší, než by měla být, při erekci se napíná: žalud se stahuje dolů, objeví se bolest a při prudším pohybu uzdička nadtrhne. Krvácení rychle ustane, ale v místě trhliny zůstane jizva — a jizevnatá tkáň je kratší a tužší než ta původní. Proto k druhému natržení dojde snáz než k prvnímu a ke třetímu snáz než k druhému.</p>
+          <p>Není to nic vzácného ani ostudného: krátká uzdička je běžná anatomická odchylka, se kterou muž žije, dokud mu nezačne překážet. Většina pacientů přichází po druhé nebo třetí příhodě, když je jasné, že samo to nepřejde.</p>
+          <p>A ještě něco: strach z dalšího natržení dokáže napáchat stejnou škodu jako natržení samo. Muž se začne hlídat, drží se zpátky — a z mechanického problému vyroste problém s erekcí. To je jeden z důvodů, proč zákrok nemá smysl odkládat roky.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="when">
+      <div class="container">
+        <h2 class="section-title">Kdy k nám</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Uzdička se už trhala</h3>
+            <p>Jednou — důvod přijít, dvakrát a víc — důvod operovat. Každé natržení zanechá jizvu a uzdičku ještě zkrátí.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Bolest při erekci</h3>
+            <p>Napětí, tahavá bolest, žalud se ohýbá dolů. Pokud se to děje pokaždé, jde o délku uzdičky, ne o techniku.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Krvácení po sexu</h3>
+            <p>Drobné krvácení vždy na stejném místě je téměř jistě uzdička. Zahojí se, ale jizvou — a příště se natrhne rychleji.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Strach překáží</h3>
+            <p>Když místo sexu přemýšlíte, abyste to zase neroztrhli. Je to vratné a jednodušší je spravit mechaniku než hlavu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="how">
+      <div class="container">
+        <h2 class="section-title">Jak zákrok probíhá</h2>
+        <div class="lp__text">
+          <p><strong>Nejdřív vyšetření.</strong> Urolog zjistí, o co přesně jde: krátká uzdička a zúžená předkožka jsou dvě různé věci a dva různé zákroky. Pokud je problém v předkožce, frenuloplastika nepomůže a je potřeba obřízka. Rozhoduje se to při vyšetření, ne po telefonu.</p>
+          <p><strong>Samotný zákrok je ambulantní, v místním znecitlivění.</strong> Injekce anestetika, uzdička se příčně protne a podélně sešije — tím se prodlouží. Trvá asi půl hodiny, do nemocnice se nelehá, domů odcházíte po svých týž den.</p>
+          <p><strong>Operační den je jednou měsíčně.</strong> Frenuloplastiku děláme v MenCare na Smíchově a zákroky soustřeďujeme do jednoho dne, proto se objednávejte s předstihem. <strong>Cena je 17 000 Kč.</strong> Vyšetření urologem, při kterém se o zákroku rozhoduje, se hradí zvlášť — 2 500 Kč.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="after">
+      <div class="container">
+        <h2 class="section-title">Po zákroku</h2>
+        <div class="lp__text">
+          <p>První dny otok a nepříjemné pocity — to je normální. Stehy jsou vstřebatelné, nevytahují se. Do práce lze prakticky hned, pokud není fyzická.</p>
+          <p><strong>Pohlavní klid asi měsíc.</strong> To je hlavní podmínka: steh musí zesílit. Všechny komplikace, které vídáme, souvisejí téměř výhradně s tím, že to pacient nevydržel.</p>
+          <p>Citlivost se neztrácí — na rozdíl od obřízky zůstává žalud krytý a kromě napětí se nemění nic. Kontrolní vyšetření po zhojení je v ceně.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Jaký je rozdíl mezi frenuloplastikou a obřízkou?',
+         'Jsou to zákroky na jiném místě a na jiný problém. Frenuloplastika prodlužuje uzdičku — řasu na spodní straně žaludu; předkožka zůstává, vzhled penisu se nemění. Obřízka odstraňuje samotnou předkožku a dělá se, když je zúžená ona (fimóza). Který zákrok je potřeba, rozhodne urolog při vyšetření — podle popisu po telefonu to určit nelze.'),
+        ('Kolik stojí frenuloplastika v Praze?',
+         'Zákrok stojí 17 000 Kč, v místním znecitlivění, ambulantně, bez hospitalizace. Vyšetření urologem, při kterém se stanoví indikace, se hradí zvlášť — 2 500 Kč. Kontrolní vyšetření po zhojení je v ceně zákroku.'),
+        ('Bolí to?',
+         'Zákrok probíhá v místním znecitlivění: cítit je jen vpich anestetika, dál ne. Potom, když znecitlivění odezní, bývá několik dní diskomfort a otok — běžné analgetikum stačí.'),
+        ('Jak dlouho nesmím mít sex?',
+         'Asi měsíc. Není to přehnaná opatrnost: steh na uzdičce musí zesílit a zátěž na něj přichází právě při erekci. Prakticky všechny komplikace, které vídáme, jsou u těch, kdo tuto dobu nevydrželi.'),
+        ('Ztratím citlivost?',
+         'Ne. Uzdička se prodlužuje, neodstraňuje, předkožka zůstává a žalud je dál krytý. Po zhojení zmizí napětí — a to se obvykle vnímá jako zlepšení, ne jako ztráta.'),
+        ('Musím do nemocnice?',
+         'Ne. Frenuloplastiku děláme ambulantně v MenCare na Smíchově: přijdete, zákrok proběhne v místním znecitlivění a týž den odcházíte domů. Operační den je jednou měsíčně, proto se objednávejte s předstihem: +420 733 55 11 33.'),
+    ]
+
+    return {
+        'slug': 'frenuloplastika-praha',
+        'crumb': 'Frenuloplastika',
+        'title': 'Frenuloplastika Praha — krátká uzdička, 17 000 Kč | MenCare',
+        'social': 'Frenuloplastika v Praze — 17 000 Kč, ambulantně',
+        'desc': ('Zákrok při krátké uzdičce v Praze: ambulantně, v místním znecitlivění, '
+                 '17 000 Kč. Když se uzdička trhá nebo bolí při erekci. Vyšetření urologem '
+                 '2 500 Kč. Objednání: +420 733 55 11 33.'),
+        'keywords': ('frenuloplastika Praha, krátká uzdička, natržená uzdička, plastika uzdičky, '
+                     'uzdička penisu zákrok, frenulum breve Praha, urolog Praha, '
+                     'frenuloplastika cena, MenCare clinic'),
+        'h1': 'Frenuloplastika v Praze — když je uzdička krátká a trhá se',
+        'lead': 'Zákrok 17 000 Kč · Ambulantně, v místním znecitlivění · Bez hospitalizace · Vyšetření urologem 2 500 Kč',
+        'facts': [
+            ('✂️', 'Ambulantně — domů týž den'),
+            ('💉', 'Místní znecitlivění, asi 30 minut'),
+            ('🏥', 'Zákrok přímo v MenCare na Smíchově'),
+            ('📞', 'Telefon nepřetržitě'),
+        ],
+        'body': body,
+        'faq_title': 'Na co se pacienti ptají nejčastěji',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _ru_obrizka():
+    body = '''
+    <section class="lp" id="when">
+      <div class="container">
+        <h2 class="section-title">Когда обрезание действительно нужно</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/obrizka-plate.webp" alt="Хирургические инструменты и анатомический набросок с зеркальными пометками — рисунок в стиле кодексов да Винчи" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Инструмент, мерная шкала и восковая печать — гравюра в стиле кодексов да Винчи</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Медицинское показание одно и понятное: <strong>фимоз</strong> — крайняя плоть сужена настолько, что головка не открывается или открывается с болью и надрывами. Это не вопрос вкуса и не косметика: суженная крайняя плоть мешает гигиене, под ней держится воспаление, секс становится болезненным.</p>
+          <p>Отдельная ситуация — <strong>парафимоз</strong>: головка открылась, а узкое кольцо крайней плоти зажало её и обратно не пускает. Отёк нарастает, и это уже неотложное состояние. Не ждите утра — звоните сразу, телефон отвечает ночью.</p>
+          <p>К обрезанию приводят и повторяющиеся воспаления головки и крайней плоти, и рубцовые изменения после них: каждое воспаление оставляет рубец, рубец сужает кольцо ещё сильнее, и круг замыкается.</p>
+          <p>А вот короткая уздечка — это не про обрезание. Там нужна френулопластика, другая операция и в полтора раза дешевле. Поэтому первым идёт осмотр: по описанию в мессенджере эти две вещи не различаются.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="how">
+      <div class="container">
+        <h2 class="section-title">Как это проходит</h2>
+        <div class="lp__text">
+          <p><strong>Осмотр у уролога.</strong> Врач смотрит, действительно ли дело в крайней плоти, насколько выражено сужение и нет ли воспаления прямо сейчас — на воспалённых тканях не оперируют, сначала снимают воспаление. Приём — 2 500 Kč.</p>
+          <p><strong>Операция — в больнице.</strong> В отличие от френулопластики, обрезание мы не делаем амбулаторно в клинике: нужен операционный зал. <strong>Стоимость — 25 000 Kč</strong>, в неё входит организация операции и ведение пациента до и после.</p>
+          <p><strong>Заживление — около месяца.</strong> Первые дни отёк, дальше — постепенно. Швы рассасывающиеся. Воздержание на месяц обязательно, и это не формальность: шов проходит по месту, которое при эрекции натягивается сильнее всего.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="truth">
+      <div class="container">
+        <h2 class="section-title">Что честно сказать заранее</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Вид изменится</h3>
+            <p>Головка остаётся открытой постоянно. Это необратимо, и об этом нужно думать до операции, а не после.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Ощущения меняются</h3>
+            <p>Постоянно открытая головка со временем становится менее чувствительной. Кому-то это мешает, кому-то наоборот помогает при преждевременной эякуляции.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Это не лечит всё</h3>
+            <p>Обрезание решает проблему крайней плоти. Эрекцию, преждевременную эякуляцию или инфекции оно само по себе не лечит.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Иногда можно иначе</h3>
+            <p>При мягком фимозе без рубцов иногда помогают мази и растяжение. Врач обязан сказать об этом, прежде чем предлагать операцию.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Сколько стоит обрезание в Праге?',
+         'Операция — 25 000 Kč. Она делается в больнице, в стоимость входит организация операции и ведение пациента до и после неё. Приём уролога, на котором ставят показания, оплачивается отдельно — 2 500 Kč.'),
+        ('Чем обрезание отличается от френулопластики?',
+         'Обрезание убирает крайнюю плоть и делается при фимозе — когда она сужена. Френулопластика удлиняет уздечку, крайняя плоть при этом остаётся на месте, и стоит она 17 000 Kč. Это разные проблемы: какая из них у вас, уролог определяет на осмотре.'),
+        ('Делают ли обрезание не по медицинским показаниям?',
+         'Решение в любом случае принимается на приёме. Врач обязан сначала сказать, есть ли медицинская необходимость и существуют ли менее радикальные варианты — при мягком фимозе без рубцов иногда достаточно мази и растяжения. Операция необратима, поэтому разговор начинается с показаний, а не с даты.'),
+        ('Сколько длится восстановление?',
+         'Отёк и дискомфорт — первые дни, полное заживление — около месяца. Швы рассасывающиеся, снимать их не нужно. Воздержание на месяц обязательно: шов проходит там, где при эрекции натяжение самое сильное.'),
+        ('Головку зажало и она не задвигается обратно — что делать?',
+         'Это парафимоз, и это неотложная ситуация: отёк нарастает со временем, и чем дольше ждать, тем хуже. Звоните сразу — +420 733 55 11 33, телефон работает круглосуточно, в том числе ночью.'),
+        ('Изменится ли чувствительность?',
+         'Да, со временем. Постоянно открытая головка грубеет и становится менее чувствительной. Это стоит учитывать заранее: для части мужчин это минус, а для тех, у кого есть преждевременная эякуляция, иногда плюс.'),
+    ]
+
+    return {
+        'slug': 'obrezanie-praha',
+        'crumb': 'Обрезание',
+        'title': 'Обрезание в Праге при фимозе — 25 000 Kč, на русском | MenCare',
+        'social': 'Обрезание в Праге — 25 000 Kč, при фимозе',
+        'desc': ('Обрезание (циркумцизия) в Праге при фимозе — 25 000 Kč, операция в больнице, '
+                 'ведение до и после. Приём уролога на русском 2 500 Kč. При парафимозе '
+                 'звоните сразу: +420 733 55 11 33, круглосуточно.'),
+        'keywords': ('обрезание Прага, циркумцизия Прага, фимоз операция Прага, парафимоз, '
+                     'обрезание цена Прага, уролог Прага на русском, крайняя плоть операция, '
+                     'обрезание по медицинским показаниям, MenCare clinic'),
+        'h1': 'Обрезание в Праге — когда дело в фимозе',
+        'lead': 'Операция 25 000 Kč · В больнице, ведение до и после · Приём уролога на русском 2 500 Kč · При парафимозе звоните немедленно',
+        'facts': [
+            ('🏥', 'Операция в больнице, не амбулаторно'),
+            ('🚨', 'Парафимоз — звоните сразу, не ждите утра'),
+            ('🗣', 'Приём и ведение на русском'),
+            ('📞', 'Телефон круглосуточно'),
+        ],
+        'body': body,
+        'faq_title': 'Что спрашивают про обрезание',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _cs_obrizka():
+    body = '''
+    <section class="lp" id="when">
+      <div class="container">
+        <h2 class="section-title">Kdy je obřízka skutečně na místě</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/obrizka-plate.webp" alt="Chirurgické nástroje a anatomická skica se zrcadlovými poznámkami — kresba ve stylu kodexů da Vinciho" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Nástroj, měřítko a vosková pečeť — rytina ve stylu kodexů da Vinciho</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Lékařská indikace je jedna a srozumitelná: <strong>fimóza</strong> — předkožka je zúžená natolik, že se žalud neobnaží vůbec, nebo jen s bolestí a drobnými trhlinkami. Nejde o vkus ani o kosmetiku: zúžená předkožka brání hygieně, drží se pod ní zánět a sex začne bolet.</p>
+          <p>Samostatná situace je <strong>parafimóza</strong>: žalud se obnažil a úzký prstenec předkožky ho sevřel a nepustí zpět. Otok narůstá a je to akutní stav. Nečekejte do rána — volejte hned, telefon bereme i v noci.</p>
+          <p>K obřízce vedou také opakované záněty žaludu a předkožky a jizevnaté změny po nich: každý zánět zanechá jizvu, jizva prstenec ještě zúží a kruh se uzavírá.</p>
+          <p>Krátká uzdička ale obřízka není. Na tu je frenuloplastika — jiný zákrok a o třetinu levnější. Proto je první vyšetření: podle popisu ve zprávě se tyhle dvě věci rozlišit nedají.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="how">
+      <div class="container">
+        <h2 class="section-title">Jak to probíhá</h2>
+        <div class="lp__text">
+          <p><strong>Vyšetření urologem.</strong> Lékař posoudí, zda je problém opravdu v předkožce, jak výrazné je zúžení a zda právě neprobíhá zánět — na zanícené tkáni se neoperuje, nejdřív se zánět zklidní. Vyšetření stojí 2 500 Kč.</p>
+          <p><strong>Zákrok se provádí v nemocnici.</strong> Na rozdíl od frenuloplastiky obřízku neděláme ambulantně v ordinaci: je potřeba operační sál. <strong>Cena je 25 000 Kč</strong> a zahrnuje zprostředkování zákroku a péči o pacienta před ním i po něm.</p>
+          <p><strong>Hojení trvá asi měsíc.</strong> První dny otok, dál postupně. Stehy jsou vstřebatelné. Měsíc pohlavního klidu je povinný a není to formalita: steh vede místem, které se při erekci napíná nejvíc.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="truth">
+      <div class="container">
+        <h2 class="section-title">Co je férové říct předem</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Vzhled se změní</h3>
+            <p>Žalud zůstane trvale obnažený. Je to nevratné a přemýšlet o tom je potřeba před zákrokem, ne po něm.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Vjemy se změní</h3>
+            <p>Trvale obnažený žalud časem zhrubne a je méně citlivý. Někomu to vadí, jinému naopak pomáhá při předčasné ejakulaci.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Neléčí všechno</h3>
+            <p>Obřízka řeší problém předkožky. Erekci, předčasnou ejakulaci ani infekce sama o sobě neléčí.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Někdy to jde jinak</h3>
+            <p>U mírné fimózy bez jizev občas pomohou masti a rozvolňování. Lékař to má říct dřív, než navrhne operaci.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Kolik stojí obřízka v Praze?',
+         'Zákrok stojí 25 000 Kč. Provádí se v nemocnici a cena zahrnuje zprostředkování zákroku a péči o pacienta před ním i po něm. Vyšetření urologem, při kterém se stanoví indikace, se hradí zvlášť — 2 500 Kč.'),
+        ('Jaký je rozdíl mezi obřízkou a frenuloplastikou?',
+         'Obřízka odstraňuje předkožku a dělá se při fimóze — když je zúžená. Frenuloplastika prodlužuje uzdičku, předkožka přitom zůstává, a stojí 17 000 Kč. Jsou to dva různé problémy: který z nich máte, určí urolog při vyšetření.'),
+        ('Provádíte obřízku i bez lékařské indikace?',
+         'O zákroku se tak jako tak rozhoduje při vyšetření. Lékař má nejdřív říct, zda je lékařský důvod a zda neexistuje méně radikální cesta — u mírné fimózy bez jizev někdy stačí mast a rozvolňování. Zákrok je nevratný, proto rozhovor začíná indikací, ne termínem.'),
+        ('Jak dlouho trvá rekonvalescence?',
+         'Otok a diskomfort první dny, úplné zhojení asi měsíc. Stehy jsou vstřebatelné, nevytahují se. Měsíc pohlavního klidu je povinný: steh vede tam, kde je při erekci napětí největší.'),
+        ('Žalud se sevřel a nejde vrátit zpět — co dělat?',
+         'To je parafimóza a je to akutní stav: otok s časem narůstá a čím déle se čeká, tím hůř. Volejte hned — +420 733 55 11 33, telefon funguje nepřetržitě, i v noci.'),
+        ('Změní se citlivost?',
+         'Ano, postupně. Trvale obnažený žalud zhrubne a je méně citlivý. Počítejte s tím dopředu: pro část mužů je to mínus, pro ty s předčasnou ejakulací občas plus.'),
+    ]
+
+    return {
+        'slug': 'obrizka-fimoza-praha',
+        'crumb': 'Obřízka',
+        'title': 'Obřízka Praha při fimóze — 25 000 Kč | MenCare clinic',
+        'social': 'Obřízka v Praze — 25 000 Kč, při fimóze',
+        'desc': ('Obřízka (cirkumcize) v Praze při fimóze — 25 000 Kč, zákrok v nemocnici, '
+                 'péče před i po. Vyšetření urologem 2 500 Kč. Při parafimóze volejte ihned: '
+                 '+420 733 55 11 33, nepřetržitě.'),
+        'keywords': ('obřízka Praha, cirkumcize Praha, fimóza operace, parafimóza, '
+                     'obřízka cena Praha, urolog Praha, zúžená předkožka, '
+                     'obřízka dospělých Praha, MenCare clinic'),
+        'h1': 'Obřízka v Praze — když je problém ve fimóze',
+        'lead': 'Zákrok 25 000 Kč · V nemocnici, péče před i po · Vyšetření urologem 2 500 Kč · Při parafimóze volejte ihned',
+        'facts': [
+            ('🏥', 'Zákrok na sále, ne ambulantně'),
+            ('🚨', 'Parafimóza — volejte hned, nečekejte do rána'),
+            ('🩺', 'Péče před zákrokem i po něm'),
+            ('📞', 'Telefon nepřetržitě'),
+        ],
+        'body': body,
+        'faq_title': 'Na co se pacienti ptají',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+
+def _ru_varikokela():
+    body = '''
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Что такое варикоцеле и почему это не косметика</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/varikokela-plate.webp" alt="Схема ветвящихся сосудов и клапанов с мерной шкалой — рисунок в стиле кодексов да Винчи" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Ветвление сосудов и устройство клапана — гравюра в стиле кодексов да Винчи</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Варикоцеле — расширение вен внутри мошонки, по сути варикоз, только в другом месте. Клапаны в вене перестают держать, кровь застаивается, вены раздуваются. Почти всегда слева: там вена впадает под прямым углом и давление в ней выше.</p>
+          <p>Главное, что стоит понимать: дело не во внешнем виде и не в «тяжести к вечеру». Застоявшаяся кровь греет яичко, а сперматогенезу нужна температура чуть ниже температуры тела. <strong>Варикоцеле — самая частая устранимая причина мужского бесплодия.</strong> Именно поэтому его ищут у мужчин, которые долго не могут зачать ребёнка, даже когда ничего не болит.</p>
+          <p>Находят его либо на осмотре — вены прощупываются, особенно стоя и при натуживании, — либо на УЗИ с допплером, которое показывает обратный ток крови. И то и другое делается на обычном приёме, отдельно никуда ехать не нужно.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="when">
+      <div class="container">
+        <h2 class="section-title">Когда оперировать, а когда наблюдать</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Не получается зачать</h3>
+            <p>Главное показание. Если в спермограмме есть отклонения и найдено варикоцеле, операция часто улучшает показатели — но не мгновенно, а за несколько месяцев.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Болит и тянет</h3>
+            <p>Тупая боль, тяжесть к вечеру, хуже после нагрузки и в жару. Если это мешает жить, одного этого достаточно для операции.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Яичко уменьшается</h3>
+            <p>Разница в размере между яичками — тревожный признак, особенно у подростков и молодых мужчин. Тут тянуть не стоит.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Нашли случайно</h3>
+            <p>Небольшое варикоцеле без боли, с нормальной спермограммой и без планов на детей — повод наблюдать, а не оперировать. Врач обязан это сказать.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="how">
+      <div class="container">
+        <h2 class="section-title">Как проходит операция</h2>
+        <div class="lp__text">
+          <p><strong>Сначала — приём и обследование.</strong> Осмотр, УЗИ с допплером, и, если вопрос в зачатии, спермограмма. Приём уролога — 2 500 Kč. Решение об операции принимают, когда картина ясна, а не по одной жалобе.</p>
+          <p><strong>Операция — с госпитализацией.</strong> Расширенные вены перевязывают, и кровь уходит по здоровым путям. Оперирует <a href="../kocarek/">MUDr. Jiří Kočárek Ph.D.</a>, заведующий урологическим отделением Областной больницы в Кладно. <strong>Стоимость — 27 000 Kč.</strong></p>
+          <p><strong>Организацию берём на себя.</strong> Искать больницу, договариваться и объясняться по-чешски вам не придётся: запись, подготовка, госпитализация и наблюдение после — всё ведём мы, на вашем языке.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="after">
+      <div class="container">
+        <h2 class="section-title">Чего ждать после</h2>
+        <div class="lp__text">
+          <p>К обычной жизни возвращаются за несколько дней, к спорту и тяжёлому — через несколько недель, точный срок скажет оперировавший врач. Отёк и синяк в первые дни — нормально.</p>
+          <p><strong>Про спермограмму честно: улучшение приходит не сразу.</strong> Сперматозоиду нужно около трёх месяцев, чтобы созреть, поэтому контрольную спермограмму имеет смысл сдавать через три–шесть месяцев после операции, а не через две недели. И улучшение бывает не у всех — операция убирает одну причину, а их может быть несколько.</p>
+          <p>Боль, если она была, обычно уходит. Вены могут остаться слегка заметными — это не значит, что операция не удалась: убирают не вид, а застой.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Сколько стоит операция при варикоцеле в Праге?',
+         'Операция — 27 000 Kč, с госпитализацией. Оперирует заведующий урологическим отделением MUDr. Jiří Kočárek Ph.D. Приём уролога с осмотром и УЗИ, на котором ставят показания, оплачивается отдельно — 2 500 Kč.'),
+        ('Варикоцеле обязательно оперировать?',
+         'Нет. Небольшое варикоцеле без боли, с нормальной спермограммой и без планов на детей обычно просто наблюдают. Оперировать имеет смысл, когда есть боль, когда уменьшается яичко или когда не получается зачать ребёнка и спермограмма плохая. Решение принимают после осмотра и УЗИ.'),
+        ('Правда ли, что варикоцеле мешает зачатию?',
+         'Да, это самая частая устранимая причина мужского бесплодия. Застоявшаяся кровь нагревает яичко, а созреванию сперматозоидов нужна температура ниже температуры тела. Поэтому при длительных неудачах с зачатием уролог проверяет вены даже тогда, когда мужчину ничего не беспокоит.'),
+        ('Когда после операции улучшится спермограмма?',
+         'Не раньше чем через три месяца: столько зреет сперматозоид. Контрольную спермограмму обычно сдают через три–шесть месяцев. Улучшение наступает не у всех — операция убирает одну причину, а причин может быть несколько.'),
+        ('Нужно ли ложиться в больницу?',
+         'Да, операция при варикоцеле делается с госпитализацией, в отличие от, например, френулопластики. Всю организацию — запись, подготовку, саму госпитализацию и наблюдение после — берём на себя, искать больницу самостоятельно не придётся.'),
+        ('На каком языке будет проходить лечение?',
+         'Приём, подготовку и наблюдение ведём на русском. В больнице, если нужно, помогаем с переводом. Телефон +420 733 55 11 33 работает круглосуточно, позвонить можно и до записи.'),
+    ]
+
+    return {
+        'slug': 'varikotsele-praha',
+        'crumb': 'Варикоцеле',
+        'title': 'Операция при варикоцеле в Праге — 27 000 Kč, на русском | MenCare',
+        'social': 'Варикоцеле в Праге — операция 27 000 Kč',
+        'desc': ('Операция при варикоцеле в Праге — 27 000 Kč с госпитализацией, оперирует '
+                 'заведующий отделением MUDr. Jiří Kočárek. Приём с УЗИ на русском 2 500 Kč. '
+                 'Частая устранимая причина мужского бесплодия. +420 733 55 11 33.'),
+        'keywords': ('варикоцеле Прага, операция варикоцеле Прага, варикоцеле цена, '
+                     'варикоцеле и бесплодие, расширение вен мошонки, уролог Прага на русском, '
+                     'мужское бесплодие Прага, УЗИ мошонки Прага, MenCare clinic'),
+        'h1': 'Операция при варикоцеле в Праге',
+        'lead': 'Операция 27 000 Kč · С госпитализацией · Оперирует заведующий отделением MUDr. Jiří Kočárek · Приём с УЗИ на русском 2 500 Kč',
+        'facts': [
+            ('🩺', 'Оперирует заведующий отделением'),
+            ('👶', 'Устранимая причина мужского бесплодия'),
+            ('📋', 'Организацию и больницу берём на себя'),
+            ('🗣', 'Ведение на русском, с переводом в больнице'),
+        ],
+        'body': body,
+        'faq_title': 'Что спрашивают про варикоцеле',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _cs_varikokela():
+    body = '''
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Co je varikokéla a proč nejde o kosmetiku</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/varikokela-plate.webp" alt="Schéma větvících se cév a chlopní s měřítkem — kresba ve stylu kodexů da Vinciho" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Větvení cév a stavba chlopně — rytina ve stylu kodexů da Vinciho</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Varikokéla je rozšíření žil uvnitř šourku — v podstatě křečové žíly, jen na jiném místě. Chlopně v žíle přestanou držet, krev se městná a žíly se rozšíří. Téměř vždy vlevo: tam žíla ústí v pravém úhlu a tlak v ní je vyšší.</p>
+          <p>Podstatné je tohle: nejde o vzhled ani o „tíhu k večeru“. Městnající krev varle ohřívá, a tvorba spermií potřebuje teplotu o něco nižší, než je teplota těla. <strong>Varikokéla je nejčastější odstranitelná příčina mužské neplodnosti.</strong> Proto se po ní pátrá u mužů, kterým se dlouho nedaří počít dítě, i když je nic nebolí.</p>
+          <p>Zjistí se buď při vyšetření — žíly jsou hmatné, zvlášť vestoje a při zatlačení — nebo na ultrazvuku s dopplerem, který ukáže zpětný tok krve. Obojí se dělá při běžném vyšetření, nikam se kvůli tomu jezdit nemusí.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="when">
+      <div class="container">
+        <h2 class="section-title">Kdy operovat a kdy jen sledovat</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Nedaří se počít</h3>
+            <p>Hlavní indikace. Pokud má spermiogram odchylky a nález svědčí pro varikokélu, zákrok často parametry zlepší — ne hned, ale během několika měsíců.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Bolest a tíha</h3>
+            <p>Tupá bolest, tíha k večeru, horší po zátěži a v horku. Pokud to omezuje běžný život, stačí to samo o sobě jako důvod k operaci.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Varle se zmenšuje</h3>
+            <p>Rozdíl ve velikosti varlat je varovný nález, zvlášť u dospívajících a mladých mužů. Tady se s rozhodnutím nečeká.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Náhodný nález</h3>
+            <p>Malá varikokéla bez bolesti, s normálním spermiogramem a bez plánu na děti je důvod sledovat, ne operovat. To má lékař říct.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="how">
+      <div class="container">
+        <h2 class="section-title">Jak zákrok probíhá</h2>
+        <div class="lp__text">
+          <p><strong>Nejdřív vyšetření.</strong> Pohmat, ultrazvuk s dopplerem a — jde-li o plodnost — spermiogram. Vyšetření urologem stojí 2 500 Kč. O operaci se rozhoduje, až je obraz jasný, ne podle jedné stížnosti.</p>
+          <p><strong>Operace je s hospitalizací.</strong> Rozšířené žíly se podvážou a krev odtéká zdravými cestami. Operuje <a href="../kocarek/">MUDr. Jiří Kočárek Ph.D.</a>, primář urologického oddělení Oblastní nemocnice Kladno. <strong>Cena je 27 000 Kč.</strong></p>
+          <p><strong>Organizaci bereme na sebe.</strong> Shánět nemocnici a domlouvat termíny nebudete: objednání, příprava, hospitalizace i sledování po zákroku vedeme my.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="after">
+      <div class="container">
+        <h2 class="section-title">Co čekat potom</h2>
+        <div class="lp__text">
+          <p>K běžnému životu se vrací během několika dní, ke sportu a těžké práci po několika týdnech — přesnou dobu určí operatér. Otok a modřina v prvních dnech jsou normální.</p>
+          <p><strong>Ke spermiogramu férově: zlepšení nepřijde hned.</strong> Spermie zraje asi tři měsíce, kontrolní spermiogram má proto smysl za tři až šest měsíců po operaci, ne za dva týdny. A nezlepší se to u každého — zákrok odstraní jednu příčinu a příčin může být víc.</p>
+          <p>Bolest, pokud byla, obvykle ustoupí. Žíly mohou zůstat mírně patrné — to neznamená, že zákrok nevyšel: neodstraňuje se vzhled, ale městnání.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Kolik stojí operace varikokély v Praze?',
+         'Zákrok stojí 27 000 Kč a je s hospitalizací. Operuje primář urologického oddělení MUDr. Jiří Kočárek Ph.D. Vyšetření urologem s ultrazvukem, při kterém se stanoví indikace, se hradí zvlášť — 2 500 Kč.'),
+        ('Musí se varikokéla vždycky operovat?',
+         'Ne. Malá varikokéla bez bolesti, s normálním spermiogramem a bez plánu na děti se obvykle jen sleduje. Operovat má smysl při bolesti, při zmenšování varlete nebo když se nedaří počít dítě a spermiogram je zhoršený. Rozhoduje se po vyšetření a ultrazvuku.'),
+        ('Je pravda, že varikokéla brání početí?',
+         'Ano, je to nejčastější odstranitelná příčina mužské neplodnosti. Městnající krev ohřívá varle, a zrání spermií potřebuje teplotu nižší, než je tělesná. Proto urolog žíly kontroluje i u mužů, kteří žádné potíže nemají, když se dlouho nedaří počít.'),
+        ('Kdy se po operaci zlepší spermiogram?',
+         'Ne dřív než za tři měsíce — tak dlouho zraje spermie. Kontrolní spermiogram se obvykle dělá za tři až šest měsíců. Zlepšení nenastane u každého: zákrok odstraní jednu příčinu, příčin ale může být víc.'),
+        ('Musím do nemocnice?',
+         'Ano, operace varikokély se provádí s hospitalizací, na rozdíl třeba od frenuloplastiky. Celou organizaci — objednání, přípravu, hospitalizaci i sledování po zákroku — zajišťujeme my, nemocnici si shánět nemusíte.'),
+        ('Kdo bude operovat?',
+         'MUDr. Jiří Kočárek Ph.D., primář urologického oddělení Oblastní nemocnice Kladno, který u nás zároveň ordinuje. Objednat se lze na +420 733 55 11 33, telefon bereme nepřetržitě.'),
+    ]
+
+    return {
+        'slug': 'operace-varikokely-praha',
+        'crumb': 'Varikokéla',
+        'title': 'Operace varikokély Praha — 27 000 Kč, operuje primář | MenCare',
+        'social': 'Varikokéla v Praze — operace 27 000 Kč',
+        'desc': ('Operace varikokély v Praze — 27 000 Kč s hospitalizací, operuje primář '
+                 'MUDr. Jiří Kočárek. Vyšetření s ultrazvukem 2 500 Kč. Nejčastější '
+                 'odstranitelná příčina mužské neplodnosti. +420 733 55 11 33.'),
+        'keywords': ('varikokéla Praha, operace varikokély, varikokéla cena, '
+                     'varikokéla a neplodnost, rozšířené žíly v šourku, urolog Praha, '
+                     'mužská neplodnost Praha, ultrazvuk šourku, MenCare clinic'),
+        'h1': 'Operace varikokély v Praze',
+        'lead': 'Zákrok 27 000 Kč · S hospitalizací · Operuje primář MUDr. Jiří Kočárek · Vyšetření s ultrazvukem 2 500 Kč',
+        'facts': [
+            ('🩺', 'Operuje primář oddělení'),
+            ('👶', 'Odstranitelná příčina mužské neplodnosti'),
+            ('📋', 'Organizaci i nemocnici zajistíme'),
+            ('📞', 'Telefon nepřetržitě'),
+        ],
+        'body': body,
+        'faq_title': 'Na co se pacienti ptají',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _ru_robot():
+    body = '''
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Что такое роботическая операция на самом деле</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/versius-plate.webp" alt="Механические сочленения манипулятора в разрезе — рисунок в стиле кодексов да Винчи" width="1200" height="900" loading="lazy" decoding="async">
+          <figcaption>Устройство манипулятора — гравюра в стиле кодексов да Винчи</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Робот не оперирует сам. Оперирует хирург — он сидит за консолью в нескольких метрах от стола и управляет манипуляторами, которые повторяют движения его рук. Робот убирает дрожь, уменьшает движение в несколько раз и поворачивает инструмент так, как человеческое запястье внутри живота повернуться не может. Камера даёт объёмную картинку с большим увеличением.</p>
+          <p>Что это даёт пациенту: инструменты входят через несколько проколов вместо разреза. Меньше кровопотеря, меньше боль, короче госпитализация, быстрее возвращение к обычной жизни и маленькие шрамы вместо одного большого.</p>
+          <p>В урологии это особенно важно там, где работать приходится в тесноте и рядом с нервами — прежде всего при операциях на простате, а также на почке и мочевом пузыре. Именно от точности в этих миллиметрах зависит, сохранится ли удержание мочи и эрекция.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="who">
+      <div class="container">
+        <h2 class="section-title">Кто оперирует и где</h2>
+        <div class="lp__text">
+          <p><a href="../kocarek/">MUDr. Jiří Kočárek Ph.D., MBA</a> — один из пионеров роботической хирургии в Чехии, заведующий урологическим отделением Областной больницы в Кладно. Он оперирует на системе <strong>Versius</strong> и обучает хирургов работе на ней.</p>
+          <p>Операции проходят в Кладно, где он заведует отделением, а также в партнёрских урологиях по Чехии — в зависимости от того, что именно нужно. Приём и подготовка — у нас в Праге на Smíchově.</p>
+          <p>Скажем прямо: робот стоит не у нас в амбулатории, и мы этого не скрываем. Наша часть — довести вас до нужного хирурга и нужной операционной и остаться рядом до и после.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="how">
+      <div class="container">
+        <h2 class="section-title">Что входит в 38 000 Kč</h2>
+        <div class="lp__text">
+          <p><strong>Организация операции и ведение заведующим отделением — 38 000 Kč.</strong> Это не цена самой операции в больнице, а цена того, что всё организовано и что вас ведёт конкретный врач, а не очередь.</p>
+          <p>Сюда входит: разбор вашего случая и решение, нужна ли вообще роботическая операция; подготовка и дообследование; запись и согласование с больницей; передача под ведение заведующего отделением; <strong>наблюдение после операции</strong> — то, где обычно и теряются пациенты, попавшие в систему самостоятельно.</p>
+          <p>Приём уролога, на котором всё начинается, — 2 500 Kč. Если нужен именно приём заведующего, к нему добавляется 1 000 Kč, включая переводчика.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="honest">
+      <div class="container">
+        <h2 class="section-title">Чего робот не делает</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Не нужен всем</h3>
+            <p>Множество урологических операций прекрасно делаются обычным способом. Если роботическая не нужна, врач так и скажет.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Не заменяет хирурга</h3>
+            <p>Результат зависит от того, кто сидит за консолью. Робот — инструмент, а не гарантия.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Не отменяет рисков</h3>
+            <p>Операция остаётся операцией. Роботическая техника уменьшает травму доступа, но не делает вмешательство безрисковым.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Не решается по телефону</h3>
+            <p>Нужна ли она вам — видно по обследованию. Поэтому начинается всё с приёма, а не с записи на операцию.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Что входит в стоимость 38 000 Kč?',
+         'Организация операции и ведение заведующим урологическим отделением, включая наблюдение после операции: разбор случая, подготовка и дообследование, согласование с больницей, передача под его ведение и сопровождение после вмешательства. Приём уролога оплачивается отдельно — 2 500 Kč, приём заведующего — плюс 1 000 Kč, включая переводчика.'),
+        ('Робот оперирует сам?',
+         'Нет. Оперирует хирург: он сидит за консолью и управляет манипуляторами, которые в уменьшенном масштабе повторяют движения его рук. Робот убирает дрожь и позволяет повернуть инструмент так, как запястье внутри живота повернуться не может. Результат по-прежнему зависит от хирурга.'),
+        ('Чем роботическая операция лучше обычной?',
+         'Инструменты входят через несколько проколов вместо разреза: меньше кровопотеря, меньше боль, короче госпитализация и быстрее возвращение к обычной жизни. В урологии это особенно важно при операциях на простате, где от точности зависит удержание мочи и сохранение эрекции.'),
+        ('Где проходит операция?',
+         'В Областной больнице в Кладно, где MUDr. Jiří Kočárek Ph.D. заведует урологическим отделением и оперирует на системе Versius, либо в партнёрских урологиях по Чехии — в зависимости от того, что именно требуется. Приём и подготовка проходят у нас в Праге на Smíchově.'),
+        ('Мне точно нужна роботическая операция?',
+         'Возможно, нет. Многие урологические вмешательства прекрасно выполняются обычным способом, и врач скажет об этом прямо. Нужна ли роботическая операция, видно по обследованию, а не по описанию жалоб — поэтому всё начинается с приёма.'),
+        ('Нужно ли самому искать больницу и договариваться по-чешски?',
+         'Нет, в этом и смысл услуги. Запись, согласование, госпитализацию и наблюдение после операции ведём мы, на вашем языке. Телефон +420 733 55 11 33 работает круглосуточно.'),
+    ]
+
+    return {
+        'slug': 'robot-hirurgiya-praha',
+        'crumb': 'Роботические операции',
+        'title': 'Роботические операции в Праге — Versius, MUDr. Kočárek | MenCare',
+        'social': 'Роботическая урология в Праге — система Versius',
+        'desc': ('Роботические урологические операции на системе Versius: оперирует '
+                 'MUDr. Jiří Kočárek Ph.D., пионер роботической хирургии в Чехии. '
+                 'Организация и ведение — 38 000 Kč. Приём на русском 2 500 Kč. '
+                 '+420 733 55 11 33.'),
+        'keywords': ('роботическая операция Прага, робот Versius Чехия, роботическая '
+                     'простатэктомия Прага, Kočárek уролог, малоинвазивная урология Прага, '
+                     'операция простаты Прага, уролог Прага на русском, MenCare clinic'),
+        'h1': 'Роботические операции в урологии — система Versius',
+        'lead': 'Организация и ведение заведующим отделением 38 000 Kč · Оперирует MUDr. Jiří Kočárek Ph.D. · Приём на русском 2 500 Kč',
+        'facts': [
+            ('🤖', 'Система Versius, операции в Кладно'),
+            ('🏅', 'Пионер роботической хирургии в Чехии'),
+            ('🩹', 'Проколы вместо разреза, быстрее восстановление'),
+            ('📋', 'Наблюдение после операции входит'),
+        ],
+        'body': body,
+        'faq_title': 'Что спрашивают про робота',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _cs_robot():
+    body = '''
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Co robotická operace ve skutečnosti je</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/versius-plate.webp" alt="Mechanické klouby manipulátoru v řezu — kresba ve stylu kodexů da Vinciho" width="1200" height="900" loading="lazy" decoding="async">
+          <figcaption>Stavba manipulátoru — rytina ve stylu kodexů da Vinciho</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Robot neoperuje sám. Operuje chirurg — sedí u konzole pár metrů od stolu a ovládá manipulátory, které opakují pohyby jeho rukou. Robot odstraní třes, pohyb zmenší v daném poměru a otočí nástrojem tak, jak se lidské zápěstí uvnitř břicha otočit nedokáže. Kamera dává prostorový obraz ve velkém zvětšení.</p>
+          <p>Co z toho má pacient: nástroje vstupují několika vpichy místo řezu. Menší krevní ztráta, menší bolest, kratší hospitalizace, rychlejší návrat k běžnému životu a drobné jizvy místo jedné velké.</p>
+          <p>V urologii to platí hlavně tam, kde se pracuje v těsném prostoru a blízko nervů — především při operacích prostaty, dále na ledvině a močovém měchýři. Právě na přesnosti v těchto milimetrech závisí, zda zůstane zachováno udržení moči a erekce.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="who">
+      <div class="container">
+        <h2 class="section-title">Kdo operuje a kde</h2>
+        <div class="lp__text">
+          <p><a href="../kocarek/">MUDr. Jiří Kočárek Ph.D., MBA</a> patří k průkopníkům robotické chirurgie v Česku a je primářem urologického oddělení Oblastní nemocnice Kladno. Operuje na systému <strong>Versius</strong> a práci na něm učí další chirurgy.</p>
+          <p>Zákroky probíhají v Kladně, kde vede oddělení, případně na partnerských urologických pracovištích v Česku — podle toho, co je potřeba. Vyšetření a příprava jsou u nás v Praze na Smíchově.</p>
+          <p>Řekněme to rovnou: robot nestojí v naší ambulanci a netajíme to. Naše část je dovést vás ke správnému chirurgovi a na správný sál a zůstat u toho před zákrokem i po něm.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="how">
+      <div class="container">
+        <h2 class="section-title">Co je v ceně 38 000 Kč</h2>
+        <div class="lp__text">
+          <p><strong>Zprostředkování zdravotních služeb a převzetí do péče pana primáře — 38 000 Kč.</strong> Není to cena samotné operace v nemocnici, ale cena za to, že je všechno zařízené a že vás vede konkrétní lékař, ne pořadník.</p>
+          <p>Patří sem: posouzení vašeho případu a rozhodnutí, zda je robotický zákrok vůbec na místě; příprava a došetření; objednání a domluva s nemocnicí; převzetí do péče primáře; <strong>následná péče po operačním výkonu</strong> — tedy ta část, kde se pacienti, kteří si to zařizovali sami, obvykle ztrácejí.</p>
+          <p>Vyšetření urologem, kterým vše začíná, stojí 2 500 Kč. Je-li potřeba vyšetření přímo primářem, připočítává se 1 000 Kč.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="honest">
+      <div class="container">
+        <h2 class="section-title">Co robot nedělá</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Není pro každého</h3>
+            <p>Řada urologických operací se bez problémů dělá klasicky. Pokud robotický zákrok potřeba není, lékař to řekne.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Nenahradí chirurga</h3>
+            <p>Výsledek stojí na tom, kdo sedí u konzole. Robot je nástroj, ne záruka.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Neruší rizika</h3>
+            <p>Operace zůstává operací. Robotická technika zmenší poranění přístupem, bezrizikový zákrok z ní nedělá.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Nerozhodne se po telefonu</h3>
+            <p>Zda ji potřebujete, ukáže vyšetření. Proto se začíná vyšetřením, ne objednáním na sál.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Co je v ceně 38 000 Kč?',
+         'Zprostředkování zdravotních služeb a převzetí do péče primáře urologického oddělení včetně následné péče po operačním výkonu: posouzení případu, příprava a došetření, domluva s nemocnicí, převzetí do péče a sledování po zákroku. Vyšetření urologem se hradí zvlášť — 2 500 Kč, vyšetření primářem je o 1 000 Kč víc.'),
+        ('Operuje robot sám?',
+         'Ne. Operuje chirurg: sedí u konzole a ovládá manipulátory, které ve zmenšeném měřítku opakují pohyby jeho rukou. Robot odstraní třes a umožní otočit nástrojem tak, jak se zápěstí uvnitř břicha otočit nedokáže. Výsledek pořád závisí na chirurgovi.'),
+        ('Čím je robotická operace lepší než klasická?',
+         'Nástroje vstupují několika vpichy místo řezu: menší krevní ztráta, menší bolest, kratší hospitalizace a rychlejší návrat k běžnému životu. V urologii to platí hlavně u operací prostaty, kde na přesnosti závisí udržení moči i zachování erekce.'),
+        ('Kde zákrok probíhá?',
+         'V Oblastní nemocnici Kladno, kde MUDr. Jiří Kočárek Ph.D. vede urologické oddělení a operuje na systému Versius, případně na partnerských urologických pracovištích v Česku — podle toho, co je potřeba. Vyšetření a příprava probíhají u nás v Praze na Smíchově.'),
+        ('Potřebuji opravdu robotickou operaci?',
+         'Možná ne. Řada urologických zákroků se dobře provádí klasicky a lékař to řekne na rovinu. Zda je robotický výkon na místě, ukáže vyšetření, ne popis potíží — proto se začíná vyšetřením.'),
+        ('Musím si nemocnici shánět sám?',
+         'Ne, v tom ta služba spočívá. Objednání, domluvu, hospitalizaci i následnou péči vedeme my. Telefon +420 733 55 11 33 funguje nepřetržitě.'),
+    ]
+
+    return {
+        'slug': 'roboticke-operace-praha',
+        'crumb': 'Robotické operace',
+        'title': 'Robotické operace Praha — Versius, MUDr. Kočárek | MenCare',
+        'social': 'Robotická urologie v Praze — systém Versius',
+        'desc': ('Robotické urologické operace na systému Versius: operuje MUDr. Jiří '
+                 'Kočárek Ph.D., průkopník robotické chirurgie v Česku. Zprostředkování '
+                 'a převzetí do péče 38 000 Kč. Vyšetření urologem 2 500 Kč. '
+                 '+420 733 55 11 33.'),
+        'keywords': ('robotická operace Praha, robot Versius Česko, robotická prostatektomie, '
+                     'Kočárek urolog, miniinvazivní urologie Praha, operace prostaty Praha, '
+                     'urolog Praha, MenCare clinic'),
+        'h1': 'Robotické operace v urologii — systém Versius',
+        'lead': 'Zprostředkování a převzetí do péče primáře 38 000 Kč · Operuje MUDr. Jiří Kočárek Ph.D. · Vyšetření urologem 2 500 Kč',
+        'facts': [
+            ('🤖', 'Systém Versius, zákroky v Kladně'),
+            ('🏅', 'Průkopník robotické chirurgie v Česku'),
+            ('🩹', 'Vpichy místo řezu, rychlejší zotavení'),
+            ('📋', 'Následná péče po výkonu je součástí'),
+        ],
+        'body': body,
+        'faq_title': 'Na co se pacienti ptají',
+        'faq': faq,
+        'schema': None,
+    }
+
+
 PAGES = {
     'urolog-praha': {
         'ru': _ru_urolog_praha(),
@@ -1320,5 +2144,21 @@ PAGES = {
     'kocarek': {
         'ru': _ru_kocarek(),
         'cs': _cs_kocarek(),
+    },
+    'frenulo': {
+        'ru': _ru_frenulo(),
+        'cs': _cs_frenulo(),
+    },
+    'obrizka': {
+        'ru': _ru_obrizka(),
+        'cs': _cs_obrizka(),
+    },
+    'varikokela': {
+        'ru': _ru_varikokela(),
+        'cs': _cs_varikokela(),
+    },
+    'robot': {
+        'ru': _ru_robot(),
+        'cs': _cs_robot(),
     },
 }
