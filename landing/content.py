@@ -845,10 +845,477 @@ def _cs_urolog_praha():
     }
 
 
+def _ru_zppp():
+    body = '''
+    <section class="lp" id="when">
+      <div class="container">
+        <h2 class="section-title">Когда идти, чтобы анализ что-то показал</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/zppp-plate.webp" alt="Песочные часы, лабораторная посуда, микроскоп и восковая печать — рисунок в стиле кодексов да Винчи" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Сроки, стекло и печать на записи — гравюра в стиле кодексов да Винчи</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Самая частая ошибка — побежать сдавать мазок на следующее утро. Слишком рано: инфекции нужно время, чтобы её стало видно, и отрицательный результат в первые дни не значит ничего.</p>
+          <p><strong>Через 3–7 дней</strong> после контакта имеет смысл мазок на бактерии: хламидии, гонорею, микоплазму, уреаплазму, трихомонаду. Если появились выделения, резь или боль — идите сразу, не дожидаясь срока: это уже не скрининг, а лечение.</p>
+          <p><strong>Через 4–6 недель</strong> — кровь на ВИЧ, сифилис, гепатиты B и C. Раньше анализ может быть отрицательным при том, что заражение произошло, поэтому врач на приёме обычно расписывает два захода: мазок сейчас, кровь позже.</p>
+          <p>И отдельно: если контакт был в последние 72 часа и риск ВИЧ реальный, счёт идёт на часы — существует постконтактная профилактика, и начинать её нужно немедленно. Позвоните, не ждите утра.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="about">
+      <div class="container">
+        <h2 class="section-title">Как это устроено у нас</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Никто не узнает</h3>
+            <p>Приём частный, страховая не участвует, в её системе ничего не появляется. Результат вы получаете лично. Никаких уведомлений ни работодателю, ни семейному врачу.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Телефон ночью отвечает</h3>
+            <p>Этот вопрос редко возникает в рабочее время. Звоните когда угодно: скажем, когда идти, нужно ли бежать прямо сейчас и что делать до приёма.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Без осуждения</h3>
+            <p>Врач расспрашивает, чтобы понять, что именно проверять, а не чтобы дать оценку. Мужчины приходят с этим постоянно — для нас это обычный приём.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Лечение тут же</h3>
+            <p>Если что-то нашли, лечение назначают здесь же, а не отправляют искать другого врача. Контрольный приём после курса — 1 500 Kč.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Что именно проверяют</h2>
+        <div class="lp__text">
+          <p><strong>Мазок из уретры — 3 500 Kč.</strong> Хламидии, гонорея, микоплазма, уреаплазма, трихомонада и другие бактерии. Это основной анализ после случайной связи, и обычно его достаточно, чтобы закрыть вопрос.</p>
+          <p><strong>Кровь по показаниям.</strong> ВИЧ, сифилис, гепатиты B и C — врач решает на приёме, нужны ли они в вашем случае и когда их сдавать. Лабораторные анализы оплачиваются отдельно.</p>
+          <p><strong>Приём уролога — 2 500 Kč</strong> и оплачивается отдельно от мазка: это консультация, врачебный осмотр и УЗИ мочеполовой системы, 45–60 минут. Без приёма мазок не берут — врач должен видеть, что происходит, иначе проверять можно не то.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="signs">
+      <div class="container">
+        <h2 class="section-title">Когда ждать уже нельзя</h2>
+        <div class="lp__text">
+          <p>Эти признаки означают, что инфекция уже есть и развивается. Тут вопрос не в сроках анализа, а в том, чтобы начать лечение:</p>
+          <p>• выделения из уретры, особенно по утрам;<br>
+             • резь или жжение при мочеиспускании;<br>
+             • покраснение, сыпь, язвочки или пузырьки на половом члене;<br>
+             • боль в яичке или в промежности;<br>
+             • увеличенные лимфоузлы в паху;<br>
+             • боль при сексе.</p>
+          <p>Нелеченая инфекция не проходит сама. Хламидиоз и гонорея у мужчин часто текут почти без симптомов и всплывают уже осложнениями: простатит, воспаление придатка яичка, проблемы с зачатием. Именно поэтому проверяются и те, у кого ничего не болит.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Через сколько дней после случайной связи идти сдавать анализы?',
+         'На бактериальные инфекции — хламидии, гонорею, микоплазму, уреаплазму, трихомонаду — мазок имеет смысл через 3–7 дней. Раньше анализ может не показать ничего, хотя заражение произошло. Кровь на ВИЧ, сифилис и гепатиты сдают через 4–6 недель. Если уже появились выделения, резь или боль — идите сразу, не дожидаясь срока. Запись: +420 733 55 11 33, круглосуточно.'),
+        ('Узнает ли кто-нибудь, что я проверялся?',
+         'Нет. Приём частный и оплачивается напрямую, страховая компания в нём не участвует, и в её системе ничего не появляется. Результат вы получаете лично. Ни работодателю, ни семейному врачу ничего не уходит.'),
+        ('Сколько стоит проверка на ЗППП в Праге?',
+         'Мазок на инфекции, передающиеся половым путём, — 3 500 Kč. Приём уролога с консультацией, осмотром и УЗИ оплачивается отдельно, 2 500 Kč. Без приёма мазок не берётся: врач должен видеть картину, иначе можно проверять не то. Анализы крови по показаниям оплачиваются отдельно.'),
+        ('Был незащищённый контакт вчера ночью — что делать прямо сейчас?',
+         'Позвоните: +420 733 55 11 33 работает круглосуточно. Если риск ВИЧ реальный и прошло меньше 72 часов, существует постконтактная профилактика, и начинать её нужно немедленно — тут счёт идёт на часы, а не на дни. Если такого риска нет, врач скажет, через сколько дней идти сдавать мазок, чтобы результат что-то значил.'),
+        ('У меня ничего не болит, но контакт был. Проверяться?',
+         'Да. У мужчин хламидиоз и гонорея часто протекают почти без симптомов и дают о себе знать уже осложнениями: простатитом, воспалением придатка яичка, проблемами с зачатием. Отсутствие жалоб не означает отсутствия инфекции.'),
+        ('Нужно ли приходить с партнёршей или партнёром?',
+         'На приём — нет. Но если инфекцию находят, лечиться нужно обоим одновременно, иначе вы передадите её друг другу снова. Врач объяснит, что именно сказать партнёру и какие анализы ему сдать.'),
+    ]
+
+    return {
+        'slug': 'analizy-zppp-praha',
+        'crumb': 'Анализы на ЗППП',
+        'title': 'Анализы на ЗППП в Праге на русском — мазок 3 500 Kč, анонимно | MenCare',
+        'social': 'Анализы на ЗППП в Праге — анонимно, на русском',
+        'desc': ('Проверка на инфекции после случайной связи в Праге: мазок на хламидии, '
+                 'гонорею, микоплазму, уреаплазму и трихомонаду — 3 500 Kč, приём уролога '
+                 '2 500 Kč. Без страховой, конфиденциально, приём на русском. Телефон '
+                 'круглосуточно: +420 733 55 11 33.'),
+        'keywords': ('анализы на ЗППП Прага, мазок на ЗППП Прага, проверка на инфекции Прага, '
+                     'ЗППП после случайной связи, анонимные анализы Прага, STD тест Прага, '
+                     'хламидии гонорея Прага, венеролог Прага на русском, уролог ЗППП Прага, '
+                     'анализ на ВИЧ Прага, MenCare clinic'),
+        'h1': 'Анализы на ЗППП в Праге — без страховой и без лишних вопросов',
+        'lead': 'Мазок на инфекции 3 500 Kč · Приём уролога на русском 2 500 Kč · Страховая не участвует · Телефон отвечает ночью',
+        'facts': [
+            ('🔒', 'Конфиденциально — страховая не участвует'),
+            ('🗣', 'Приём на русском, без переводчика'),
+            ('📞', 'Телефон круглосуточно — звоните ночью'),
+            ('💊', 'Нашли — лечим здесь же, не пересылаем'),
+        ],
+        'body': body,
+        'faq_title': 'Что спрашивают в первую очередь',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _cs_zppp():
+    body = '''
+    <section class="lp" id="when">
+      <div class="container">
+        <h2 class="section-title">Kdy jít, aby test vůbec něco ukázal</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/zppp-plate.webp" alt="Přesýpací hodiny, laboratorní sklo, mikroskop a vosková pečeť — kresba ve stylu da Vinciho kodexů" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Lhůty, sklo a pečeť na záznamu — kresba ve stylu da Vinciho kodexů</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Nejčastější chyba je běžet na stěr hned druhé ráno. Je to příliš brzy: infekce potřebuje čas, než je vidět, a negativní výsledek v prvních dnech neznamená nic.</p>
+          <p><strong>Za 3–7 dní</strong> po styku má smysl stěr na bakterie: chlamydie, kapavku, mykoplazmu, ureaplazmu, trichomonádu. Pokud už se objevil výtok, řezání nebo bolest, jděte hned a na lhůtu nečekejte — to už není screening, ale léčba.</p>
+          <p><strong>Za 4–6 týdnů</strong> krev na HIV, syfilis a hepatitidy B a C. Dřív může vyjít negativní, i když k nákaze došlo, a proto lékař obvykle rozepíše dvě kola: stěr teď, krev později.</p>
+          <p>A zvlášť: pokud ke styku došlo v posledních 72 hodinách a riziko HIV je reálné, jde o hodiny — existuje postexpoziční profylaxe a začít se musí okamžitě. Volejte, nečekejte do rána.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="about">
+      <div class="container">
+        <h2 class="section-title">Jak to u nás funguje</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Nikdo se to nedozví</h3>
+            <p>Vyšetření je soukromé a hradí se přímo, pojišťovna v něm nefiguruje a v jejím systému se nic neobjeví. Výsledek dostanete osobně — zaměstnavateli ani praktickému lékaři nejde nic.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Telefon zvedáme i v noci</h3>
+            <p>Tahle otázka málokdy vznikne v pracovní době. Volejte kdykoli: řekneme, kdy přijít, jestli je potřeba jet hned, a co dělat do té doby.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Bez hodnocení</h3>
+            <p>Lékař se ptá proto, aby věděl, co přesně testovat, ne aby cokoli komentoval. Muži s tím chodí běžně — pro nás je to obyčejné vyšetření.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Léčba rovnou tady</h3>
+            <p>Když se něco najde, léčbu nasadíme na místě a neposíláme vás shánět jiného lékaře. Kontrolní vyšetření po léčbě stojí 1 500 Kč.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Co se přesně vyšetřuje</h2>
+        <div class="lp__text">
+          <p><strong>Stěr z močové trubice — 3 500 Kč.</strong> Chlamydie, kapavka, mykoplazma, ureaplazma, trichomonáda a další bakterie. To je základní vyšetření po náhodném styku a obvykle stačí, aby byla věc uzavřená.</p>
+          <p><strong>Krev podle potřeby.</strong> HIV, syfilis, hepatitidy B a C — lékař na vyšetření rozhodne, zda jsou ve vašem případě na místě a kdy je odebrat. Laboratorní testy se hradí zvlášť.</p>
+          <p><strong>Vyšetření u urologa — 2 500 Kč</strong>, hradí se zvlášť od stěru: konzultace, vyšetření a ultrazvuk močových cest, 45–60 minut. Bez vyšetření se stěr nedělá — lékař musí vidět, co se děje, jinak se může testovat něco jiného, než je potřeba.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="signs">
+      <div class="container">
+        <h2 class="section-title">Kdy už čekat nelze</h2>
+        <div class="lp__text">
+          <p>Tyhle příznaky znamenají, že infekce už je a rozvíjí se. Tady nejde o lhůtu testu, ale o to začít léčit:</p>
+          <p>• výtok z močové trubice, hlavně ráno;<br>
+             • řezání nebo pálení při močení;<br>
+             • zarudnutí, vyrážka, vřídky nebo puchýřky na penisu;<br>
+             • bolest ve varleti nebo v hrázi;<br>
+             • zvětšené uzliny v tříslech;<br>
+             • bolest při sexu.</p>
+          <p>Neléčená infekce sama neodejde. Chlamydie a kapavka probíhají u mužů často skoro bez příznaků a ozvou se až komplikacemi: zánětem prostaty, zánětem nadvarlete, potížemi s početím. Právě proto se testují i ti, koho nic nebolí.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Za jak dlouho po náhodném styku jít na testy?',
+         'Na bakteriální infekce — chlamydie, kapavku, mykoplazmu, ureaplazmu, trichomonádu — má stěr smysl za 3–7 dní. Dřív nemusí ukázat nic, i když k nákaze došlo. Krev na HIV, syfilis a hepatitidy se odebírá za 4–6 týdnů. Pokud už je výtok, řezání nebo bolest, jděte hned. Objednání: +420 733 55 11 33, nonstop.'),
+        ('Dozví se někdo, že jsem byl na testech?',
+         'Ne. Vyšetření je soukromé a hradí se přímo, pojišťovna v něm nefiguruje a v jejím systému se nic neobjeví. Výsledek dostanete osobně. Zaměstnavateli ani praktickému lékaři nejde nic.'),
+        ('Kolik stojí vyšetření na pohlavní nemoci v Praze?',
+         'Stěr na pohlavně přenosné nemoci stojí 3 500 Kč. Vyšetření u urologa s konzultací, vyšetřením a ultrazvukem se hradí zvlášť, 2 500 Kč. Bez vyšetření se stěr nedělá: lékař musí vidět, co se děje. Krevní testy podle potřeby se hradí zvlášť.'),
+        ('Měl jsem nechráněný styk včera v noci — co teď hned?',
+         'Zavolejte: +420 733 55 11 33 je nonstop. Pokud je riziko HIV reálné a neuplynulo víc než 72 hodin, existuje postexpoziční profylaxe a začít se musí okamžitě — tam jde o hodiny, ne o dny. Pokud takové riziko není, lékař řekne, za kolik dní přijít na stěr, aby výsledek něco znamenal.'),
+        ('Nic mě nebolí, ale styk byl. Mám jít?',
+         'Ano. Chlamydie a kapavka u mužů často probíhají téměř bez příznaků a projeví se až komplikacemi: zánětem prostaty, zánětem nadvarlete, potížemi s početím. Chybějící potíže neznamenají, že infekce není.'),
+        ('Musí přijít i partnerka nebo partner?',
+         'Na vyšetření ne. Pokud se ale infekce najde, léčit se musí oba současně, jinak si ji předáte znovu. Lékař vysvětlí, co přesně partnerovi říct a jaké testy má podstoupit.'),
+    ]
+
+    return {
+        'slug': 'vysetreni-pohlavni-nemoci-praha',
+        'crumb': 'Vyšetření na pohlavní nemoci',
+        'title': 'Vyšetření na pohlavní nemoci Praha — stěr 3 500 Kč, diskrétně | MenCare',
+        'social': 'Vyšetření na pohlavní nemoci v Praze — diskrétně',
+        'desc': ('Testy po náhodném styku v Praze 5: stěr na chlamydie, kapavku, mykoplazmu, '
+                 'ureaplazmu a trichomonádu za 3 500 Kč, vyšetření u urologa 2 500 Kč. '
+                 'Bez pojišťovny a bez doporučení, diskrétně. Telefon nonstop: '
+                 '+420 733 55 11 33.'),
+        'keywords': ('vyšetření na pohlavní nemoci Praha, test na pohlavní choroby Praha, '
+                     'stěr na STD Praha, chlamydie test Praha, kapavka vyšetření, '
+                     'anonymní testy pohlavní nemoci, STD testy bez pojišťovny, '
+                     'venerolog Praha, urolog pohlavní nemoci Praha, MenCare clinic'),
+        'h1': 'Vyšetření na pohlavní nemoci v Praze — diskrétně a bez pojišťovny',
+        'lead': 'Stěr na infekce 3 500 Kč · Vyšetření u urologa 2 500 Kč · Pojišťovna v tom nefiguruje · Telefon zvedáme i v noci',
+        'facts': [
+            ('🔒', 'Diskrétně — pojišťovna v tom nefiguruje'),
+            ('⏱', 'Stěr za 3–7 dní, krev za 4–6 týdnů'),
+            ('📞', 'Telefon nonstop — volejte i v noci'),
+            ('💊', 'Když se něco najde, léčíme hned tady'),
+        ],
+        'body': body,
+        'faq_title': 'Na co se ptáte nejdřív',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _ru_erekce():
+    body = '''
+    <section class="lp" id="why">
+      <div class="container">
+        <h2 class="section-title">Почему это вопрос не только к постели</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/erekce-plate.webp" alt="Трубопровод, поршневой насос, манометр и аптекарские весы — рисунок в стиле кодексов да Винчи" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Давление, ток и равновесие — гравюра в стиле кодексов да Винчи</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Эрекция — это кровоток. Сосуды полового члена узкие, и когда в сосудах тела начинаются проблемы, страдают они первыми: раньше, чем сердечные, раньше, чем сосуды ног.</p>
+          <p>Поэтому ухудшение эрекции у мужчины за сорок — это нередко <strong>первый видимый признак, который появляется за несколько лет до сердечно-сосудистых проблем</strong>. Не единственная причина, но достаточно частая, чтобы врач всегда проверял давление, сахар и холестерин.</p>
+          <p>Так что приходят не «из-за неловкости». Приходят, потому что организм подал сигнал, и это редкий случай, когда его видно заранее и есть время что-то сделать.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="reasons">
+      <div class="container">
+        <h2 class="section-title">Из-за чего это бывает</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Сосуды и обмен веществ</h3>
+            <p>Высокое давление, диабет, повышенный холестерин, лишний вес, курение. Самая частая группа причин после сорока — и самая поддающаяся лечению.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Гормоны</h3>
+            <p>Низкий тестостерон, щитовидная железа, пролактин. Проверяется анализом крови, и если дело в этом, лечение совсем другое, чем при сосудистой причине.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Голова</h3>
+            <p>Стресс, усталость, тревога, конфликт в паре. Чаще у молодых. Характерный признак — утренние эрекции сохранены, а в ситуации близости ничего не выходит.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Лекарства</h3>
+            <p>Некоторые препараты от давления, антидепрессанты, лекарства для простаты. Иногда достаточно сменить препарат — об этом стоит спросить до того, как начинать лечиться.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Простата</h3>
+            <p>Хронический простатит и аденома часто идут вместе с ухудшением эрекции. УЗИ на приёме сразу показывает, есть ли тут связь.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Болезнь Пейрони и местные причины</h3>
+            <p>Искривление, рубцовая ткань, короткая уздечка, фимоз. Это видно на осмотре, и решается отдельно от всего остального.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="visit">
+      <div class="container">
+        <h2 class="section-title">Что делают на приёме</h2>
+        <ol class="lp__steps">
+          <li><strong>Разговор.</strong> Когда началось, постепенно или резко, бывают ли утренние эрекции, что с давлением и сахаром, какие лекарства принимаете. На русском, 45–60 минут, без спешки. Ответы на эти вопросы сужают круг причин сильнее, чем любой анализ.</li>
+          <li><strong>Осмотр.</strong> Врачебный осмотр полового члена и яичек — искривление, рубцы, состояние уздечки и крайней плоти, размер и плотность яичек.</li>
+          <li><strong>УЗИ.</strong> Ультразвук мочеполовой системы: простата, мочевой пузырь, почки, по показаниям мошонка. Входит в стоимость приёма.</li>
+          <li><strong>Анализы по показаниям.</strong> Тестостерон и другие гормоны, сахар, холестерин. Оплачиваются отдельно. Врач назначает то, что нужно в вашем случае, а не «полный мужской пакет».</li>
+          <li><strong>План.</strong> Что это, почему и что с этим делать. Иногда это таблетки, иногда смена лекарства от давления, иногда гормональная терапия, иногда работа с весом и сахаром. Нередко несколько вещей сразу.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lp lp--tint">
+      <div class="container">
+        <h2 class="section-title">Чего мы не делаем</h2>
+        <div class="lp__text">
+          <p>Не выписываем рецепт по телефону человеку, которого ни разу не видели. Таблетки этой группы влияют на давление и несовместимы с нитратами — назначать их вслепую опасно, а не «быстро».</p>
+          <p>Не продаём «курсы» и не назначаем процедуры пачками. Если причина в давлении и сахаре, честный ответ — заняться давлением и сахаром, а не купить десять сеансов.</p>
+          <p>И не делаем вид, что всё решает одна таблетка. Она хорошо помогает многим — и при этом не лечит причину. Разбираться с причиной выгоднее: она же отвечает за то, что будет с сердцем через десять лет.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Сколько стоит приём по поводу эрекции в Праге?',
+         'Приём уролога MUDr. Kiryl Kuzmitski — 2 500 Kč: консультация, врачебный осмотр и УЗИ мочеполовой системы, 45–60 минут, на русском языке. Контрольный приём — 1 500 Kč. Анализы крови на гормоны оплачиваются отдельно и назначаются по показаниям. Хотите, чтобы принял заведующий амбулатории MUDr. Jiří Kočárek Ph.D., — доплата 1 000 Kč.'),
+        ('Мне 30, а проблемы уже есть. Это нормально?',
+         'Это бывает чаще, чем принято думать, и в молодом возрасте причина обычно другая, чем после сорока: стресс, усталость, тревога, конфликт в паре, иногда гормоны. Характерный признак психогенной причины — утренние эрекции сохранены. Разбираться всё равно стоит, потому что лечение в этих случаях совершенно разное.'),
+        ('Можно просто выписать рецепт без приёма?',
+         'Нет. Препараты этой группы влияют на давление и несовместимы с нитратами, которые принимают при болезнях сердца, поэтому назначать их человеку, которого врач ни разу не видел, опасно. После очного осмотра телефонная консультация с назначением и рецептом возможна — 1 000 Kč.'),
+        ('Правда ли, что это связано с сердцем?',
+         'Эрекция зависит от кровотока, а сосуды полового члена уже сердечных. Поэтому ухудшение эрекции у мужчины за сорок нередко оказывается первым заметным признаком сосудистых проблем — за несколько лет до того, как они проявятся иначе. Это не обязательная связь, но достаточно частая, чтобы врач проверил давление, сахар и холестерин.'),
+        ('Что взять с собой на приём?',
+         'Список лекарств, которые принимаете постоянно, — часть из них сама по себе влияет на эрекцию, и иногда достаточно сменить препарат. Если есть свежие анализы, возьмите. И приходите с полным мочевым пузырём: без этого УЗИ придётся переносить.'),
+        ('Нужно ли приходить с партнёршей?',
+         'Не обязательно, но если причина психогенная, разговор вдвоём часто продвигает дело быстрее. Решаете вы — на приёме никто не настаивает.'),
+    ]
+
+    return {
+        'slug': 'erekciya-praha',
+        'crumb': 'Проблемы с эрекцией',
+        'title': 'Лечение эректильной дисфункции в Праге — уролог на русском, 2 500 Kč | MenCare',
+        'social': 'Проблемы с эрекцией — уролог в Праге на русском',
+        'desc': ('Проблемы с эрекцией и потенцией в Праге: приём уролога на русском 2 500 Kč — '
+                 'консультация, осмотр и УЗИ, 45–60 минут. Ищем причину, а не выписываем '
+                 'таблетку: сосуды, гормоны, лекарства, простата. 📞 +420 733 55 11 33 '
+                 'круглосуточно.'),
+        'keywords': ('эректильная дисфункция Прага, лечение эрекции Прага, проблемы с потенцией Прага, '
+                     'уролог эрекция Прага на русском, андролог Прага, тестостерон Прага, '
+                     'слабая эрекция что делать, мужское здоровье Прага, MenCare clinic'),
+        'h1': 'Проблемы с эрекцией — разбираемся с причиной',
+        'lead': 'Приём на русском 2 500 Kč · Консультация, осмотр и УЗИ за 45–60 минут · Ищем причину, а не выписываем таблетку',
+        'facts': [
+            ('🫀', 'Эрекция — это сосуды, а значит и сердце'),
+            ('🔬', 'Осмотр и УЗИ входят в приём'),
+            ('⚕️', 'Гормоны проверяем по показаниям'),
+            ('🗣', 'Разговор на русском, без переводчика'),
+        ],
+        'body': body,
+        'faq_title': 'Вопросы, которые задают на приёме',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _cs_erekce():
+    body = '''
+    <section class="lp" id="why">
+      <div class="container">
+        <h2 class="section-title">Proč to není jen otázka ložnice</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/erekce-plate.webp" alt="Potrubí, pístové čerpadlo, manometr a lékárnické váhy — kresba ve stylu da Vinciho kodexů" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Tlak, proudění a rovnováha — kresba ve stylu da Vinciho kodexů</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Erekce je průtok krve. Cévy penisu jsou úzké, a když se v cévách těla začne něco kazit, odnesou to jako první — dřív než cévy srdeční, dřív než cévy na nohou.</p>
+          <p>Zhoršení erekce u muže po čtyřicítce proto bývá <strong>prvním viditelným signálem, který se objeví roky před srdečně-cévními potížemi</strong>. Není to jediná možná příčina, ale je dost častá na to, aby lékař vždy prověřil tlak, cukr a cholesterol.</p>
+          <p>Nechodí se tedy „kvůli ostychu". Chodí se proto, že tělo dalo signál — a tohle je vzácný případ, kdy je vidět včas a je čas s tím něco udělat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="reasons">
+      <div class="container">
+        <h2 class="section-title">Čím to bývá</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Cévy a metabolismus</h3>
+            <p>Vysoký tlak, cukrovka, zvýšený cholesterol, nadváha, kouření. Po čtyřicítce nejčastější skupina příčin — a zároveň ta nejlépe ovlivnitelná.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Hormony</h3>
+            <p>Nízký testosteron, štítná žláza, prolaktin. Zjistí se z krve, a pokud je příčina tady, léčba vypadá úplně jinak než u cévní příčiny.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Hlava</h3>
+            <p>Stres, únava, úzkost, napětí ve vztahu. Častější u mladších. Typické znamení: ranní erekce jsou zachované, ale v situaci intimity to nejde.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Léky</h3>
+            <p>Některé léky na tlak, antidepresiva, léky na prostatu. Někdy stačí preparát vyměnit — má smysl se na to zeptat dřív, než se začne cokoli léčit.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Prostata</h3>
+            <p>Chronický zánět prostaty a adenom jdou často ruku v ruce se zhoršenou erekcí. Ultrazvuk při vyšetření hned ukáže, jestli tu souvislost je.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Peyronieova nemoc a místní příčiny</h3>
+            <p>Zakřivení, jizevnatá tkáň, krátká uzdička, fimóza. To je vidět při vyšetření a řeší se zvlášť od všeho ostatního.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="visit">
+      <div class="container">
+        <h2 class="section-title">Co se na vyšetření děje</h2>
+        <ol class="lp__steps">
+          <li><strong>Rozhovor.</strong> Kdy to začalo, postupně nebo náhle, jsou ranní erekce, jak jste na tom s tlakem a cukrem, jaké berete léky. V klidu, 45–60 minut. Odpovědi na tyhle otázky zúží okruh příčin spolehlivěji než jakýkoli odběr.</li>
+          <li><strong>Vyšetření.</strong> Fyzikální vyšetření penisu a varlat — zakřivení, jizvy, stav uzdičky a předkožky, velikost a konzistence varlat.</li>
+          <li><strong>Ultrazvuk.</strong> Ultrazvuk močových cest: prostata, měchýř, ledviny, podle potřeby šourek. Je součástí ceny vyšetření.</li>
+          <li><strong>Odběry podle potřeby.</strong> Testosteron a další hormony, cukr, cholesterol. Hradí se zvlášť. Lékař indikuje to, co dává smysl ve vašem případě, ne „kompletní mužský balíček".</li>
+          <li><strong>Plán.</strong> Co to je, proč a co s tím. Někdy léky, někdy výměna preparátu na tlak, někdy hormonální léčba, někdy práce s váhou a cukrem. Nezřídka několik věcí najednou.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="lp lp--tint">
+      <div class="container">
+        <h2 class="section-title">Co neděláme</h2>
+        <div class="lp__text">
+          <p>Nepředepisujeme recept po telefonu někomu, koho jsme nikdy neviděli. Léky této skupiny ovlivňují tlak a nesnášejí se s nitráty — předepsat je naslepo je nebezpečné, ne „rychlé".</p>
+          <p>Neprodáváme „kúry" a neindikujeme zákroky po balíčcích. Je-li příčina v tlaku a cukru, poctivá odpověď je zabývat se tlakem a cukrem, ne koupit si deset sezení.</p>
+          <p>A netváříme se, že všechno vyřeší jedna tableta. Mnoha mužům dobře pomáhá — ale příčinu neléčí. Zabývat se příčinou se vyplatí víc: je to totiž tatáž příčina, která rozhodne, co bude se srdcem za deset let.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Kolik stojí vyšetření kvůli erekci v Praze?',
+         'Vyšetření u urologa stojí 2 500 Kč: konzultace, vyšetření a ultrazvuk močových cest, 45–60 minut. Kontrolní vyšetření 1 500 Kč. Odběry na hormony se hradí zvlášť a indikují se podle potřeby. Pokud vás má vyšetřit primář ambulance MUDr. Jiří Kočárek Ph.D., připočítává se příplatek 1 000 Kč.'),
+        ('Je mi třicet a problém už mám. Je to normální?',
+         'Je to častější, než se myslí, a v mladším věku bývá příčina jiná než po čtyřicítce: stres, únava, úzkost, napětí ve vztahu, občas hormony. Typickým znamením psychogenní příčiny jsou zachované ranní erekce. Prověřit to stojí za to, protože léčba se v těchto případech zásadně liší.'),
+        ('Můžete jen předepsat recept bez vyšetření?',
+         'Ne. Léky této skupiny ovlivňují krevní tlak a nesnášejí se s nitráty, které se užívají při srdečních onemocněních, takže předepsat je někomu, koho lékař nikdy neviděl, je nebezpečné. Po osobním vyšetření je telefonická konzultace s nasazením léčby a receptem možná — 1 000 Kč.'),
+        ('Je pravda, že to souvisí se srdcem?',
+         'Erekce závisí na průtoku krve a cévy penisu jsou užší než srdeční. Zhoršení erekce u muže po čtyřicítce se proto nezřídka ukáže jako první patrný signál cévních potíží — roky předtím, než se projeví jinak. Není to nutná souvislost, ale je dost častá na to, aby lékař prověřil tlak, cukr a cholesterol.'),
+        ('Co si vzít s sebou?',
+         'Seznam léků, které berete trvale — část z nich sama o sobě erekci ovlivňuje a někdy stačí preparát vyměnit. Máte-li čerstvé odběry, vezměte je. A přijďte s plným močovým měchýřem, jinak se ultrazvuk musí přeložit.'),
+        ('Má přijít i partnerka?',
+         'Není to nutné, ale pokud je příčina psychogenní, rozhovor ve dvou věc často posune rychleji. Rozhodnutí je na vás — nikdo na tom při vyšetření netrvá.'),
+    ]
+
+    return {
+        'slug': 'poruchy-erekce-praha',
+        'crumb': 'Poruchy erekce',
+        'title': 'Poruchy erekce Praha — urolog, vyšetření 2 500 Kč včetně ultrazvuku | MenCare',
+        'social': 'Poruchy erekce — urolog v Praze',
+        'desc': ('Erektilní dysfunkce v Praze 5: vyšetření u urologa 2 500 Kč — konzultace, '
+                 'vyšetření a ultrazvuk, 45–60 minut. Hledáme příčinu, nepředepisujeme jen '
+                 'tabletu: cévy, hormony, léky, prostata. Bez doporučení. '
+                 '📞 +420 733 55 11 33 nonstop.'),
+        'keywords': ('poruchy erekce Praha, erektilní dysfunkce Praha, léčba erekce, '
+                     'urolog erekce Praha, androlog Praha, testosteron vyšetření Praha, '
+                     'slabá erekce příčiny, mužské zdraví Praha, soukromý urolog Praha, '
+                     'MenCare clinic'),
+        'h1': 'Poruchy erekce — hledáme příčinu, ne jen recept',
+        'lead': 'Vyšetření 2 500 Kč včetně ultrazvuku · 45–60 minut · Cévy, hormony, léky, prostata — všechno se prověří',
+        'facts': [
+            ('🫀', 'Erekce je o cévách, a tedy i o srdci'),
+            ('🔬', 'Vyšetření i ultrazvuk jsou v ceně'),
+            ('⚕️', 'Hormony prověříme podle potřeby'),
+            ('🚫', 'Bez doporučení a bez čekací listiny'),
+        ],
+        'body': body,
+        'faq_title': 'Na co se ptáte při vyšetření',
+        'faq': faq,
+        'schema': None,
+    }
+
+
 PAGES = {
     'urolog-praha': {
         'ru': _ru_urolog_praha(),
         'cs': _cs_urolog_praha(),
+    },
+    'erekce': {
+        'ru': _ru_erekce(),
+        'cs': _cs_erekce(),
+    },
+    'zppp': {
+        'ru': _ru_zppp(),
+        'cs': _cs_zppp(),
     },
     'kocarek': {
         'ru': _ru_kocarek(),
