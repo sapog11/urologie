@@ -909,6 +909,7 @@ def _ru_zppp():
              • боль в яичке или в промежности;<br>
              • увеличенные лимфоузлы в паху;<br>
              • боль при сексе.</p>
+          <p>Если покраснение есть, а инфекции не нашли, причина бывает другой — разбор всех видов воспаления мы собрали отдельно: <a href="../balanit-praha/">почему краснеет головка</a>.</p>
           <p>Нелеченая инфекция не проходит сама. Хламидиоз и гонорея у мужчин часто текут почти без симптомов и всплывают уже осложнениями: простатит, воспаление придатка яичка, проблемы с зачатием. Именно поэтому проверяются и те, у кого ничего не болит.</p>
         </div>
       </div>
@@ -1022,6 +1023,7 @@ def _cs_zppp():
              • bolest ve varleti nebo v hrázi;<br>
              • zvětšené uzliny v tříslech;<br>
              • bolest při sexu.</p>
+          <p>Pokud zarudnutí je, ale infekce se nenajde, bývá příčina jiná — rozbor všech druhů zánětu máme zvlášť: <a href="../balanitida-praha/">proč žalud červená</a>.</p>
           <p>Neléčená infekce sama neodejde. Chlamydie a kapavka probíhají u mužů často skoro bez příznaků a ozvou se až komplikacemi: zánětem prostaty, zánětem nadvarlete, potížemi s početím. Právě proto se testují i ti, koho nic nebolí.</p>
         </div>
       </div>
@@ -1527,7 +1529,7 @@ def _ru_obrizka():
         <div class="lp__text">
           <p>Медицинское показание одно и понятное: <strong>фимоз</strong> — крайняя плоть сужена настолько, что головка не открывается или открывается с болью и надрывами. Это не вопрос вкуса и не косметика: суженная крайняя плоть мешает гигиене, под ней держится воспаление, секс становится болезненным.</p>
           <p>Отдельная ситуация — <strong>парафимоз</strong>: головка открылась, а узкое кольцо крайней плоти зажало её и обратно не пускает. Отёк нарастает, и это уже неотложное состояние. Не ждите утра — звоните сразу, телефон отвечает ночью.</p>
-          <p>К обрезанию приводят и повторяющиеся воспаления головки и крайней плоти, и рубцовые изменения после них: каждое воспаление оставляет рубец, рубец сужает кольцо ещё сильнее, и круг замыкается.</p>
+          <p>К обрезанию приводят и <a href="../balanit-praha/">повторяющиеся воспаления головки и крайней плоти</a>, и рубцовые изменения после них: каждое воспаление оставляет рубец, рубец сужает кольцо ещё сильнее, и круг замыкается.</p>
           <p>А вот короткая уздечка — это не про обрезание. Там нужна френулопластика, другая операция и в полтора раза дешевле. Поэтому первым идёт осмотр: по описанию в мессенджере эти две вещи не различаются.</p>
         </div>
       </div>
@@ -1622,7 +1624,7 @@ def _cs_obrizka():
         <div class="lp__text">
           <p>Lékařská indikace je jedna a srozumitelná: <strong>fimóza</strong> — předkožka je zúžená natolik, že se žalud neobnaží vůbec, nebo jen s bolestí a drobnými trhlinkami. Nejde o vkus ani o kosmetiku: zúžená předkožka brání hygieně, drží se pod ní zánět a sex začne bolet.</p>
           <p>Samostatná situace je <strong>parafimóza</strong>: žalud se obnažil a úzký prstenec předkožky ho sevřel a nepustí zpět. Otok narůstá a je to akutní stav. Nečekejte do rána — volejte hned, telefon bereme i v noci.</p>
-          <p>K obřízce vedou také opakované záněty žaludu a předkožky a jizevnaté změny po nich: každý zánět zanechá jizvu, jizva prstenec ještě zúží a kruh se uzavírá.</p>
+          <p>K obřízce vedou také <a href="../balanitida-praha/">opakované záněty žaludu a předkožky</a> a jizevnaté změny po nich: každý zánět zanechá jizvu, jizva prstenec ještě zúží a kruh se uzavírá.</p>
           <p>Krátká uzdička ale obřízka není. Na tu je frenuloplastika — jiný zákrok a o třetinu levnější. Proto je první vyšetření: podle popisu ve zprávě se tyhle dvě věci rozlišit nedají.</p>
         </div>
       </div>
@@ -2128,6 +2130,309 @@ def _cs_robot():
     }
 
 
+
+def _ru_balanit():
+    body = '''
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Почему краснеет именно там</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/balanit-plate.webp" alt="Микроскоп, предметное стекло и четыре поля зрения с разными возбудителями — рисунок в стиле кодексов да Винчи" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Под микроскопом видно, кто именно виноват — гравюра в стиле кодексов да Винчи</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Воспаление головки называют <strong>баланитом</strong>, воспаление крайней плоти — <strong>поститом</strong>. На практике они почти всегда идут вместе, потому что соприкасаются, и врач пишет <strong>баланопостит</strong>.</p>
+          <p>Место выбрано не случайно. Под крайней плотью тепло, влажно и темно — лучшей среды для бактерий и грибка не придумаешь. Туда же попадают остатки мочи, смегма, мыло, стиральный порошок с белья, смазка и латекс. Если крайняя плоть к тому же узкая и головка открывается плохо, всё это не вымывается, а копится.</p>
+          <p>Поэтому покраснение почти никогда не бывает «просто раздражением, которое пройдёт». Оно бывает шести–семи разных природ, и лечатся они по-разному: то, что помогает при грибке, бесполезно при бактериях и прямо вредно при некоторых хронических формах. Отсюда и главное правило: сначала выяснить, кто виноват, потом мазать.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="types">
+      <div class="container">
+        <h2 class="section-title">Какие баланиты бывают</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Ирритационный</h3>
+            <p>Самый частый и самый безобидный. Реакция на мыло, гель, порошок, латекс, смазку, трение или на застой под крайней плотью. Ровное покраснение, зуд, жжение — без налёта, гноя и запаха. Проходит, когда убирают причину.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Кандидозный (грибковый)</h3>
+            <p>Candida. Ярко-красные пятна, белый творожистый налёт, мелкие точечные высыпания, зуд. Часто — после курса антибиотиков, при диабете или от партнёрши с молочницей. Важный сигнал: повторяющийся кандидозный баланит нередко оказывается первым проявлением сахарного диабета.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Бактериальный</h3>
+            <p>Стрептококки, стафилококк, анаэробы. Отёк, боль, гнойное отделяемое, резкий запах, иногда температура. Анаэробная форма почти всегда у мужчин с узкой крайней плотью. Нужен посев: антибиотик наугад тут подводит.</p>
+          </div>
+          <div class="lp__card">
+            <h3>На фоне ЗППП</h3>
+            <p>Хламидии, гонорея, трихомонада, микоплазма, герпес, сифилис, ВПЧ — каждая даёт свою картину. Лечить при этом нужно не головку, а инфекцию, и обязательно вместе с партнёром. Отсюда мазок на ЗППП при любом нетипичном покраснении.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Циркинарный</h3>
+            <p>Кольцевидные белесоватые очаги с чёткой границей. Часто часть реактивного артрита после кишечной или хламидийной инфекции — то есть к урологу приходит кожа, а болезнь системная. Лечат первопричину.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Баланит Зоона</h3>
+            <p>Хронический, у немолодых необрезанных мужчин. Блестящие рыжевато-красные пятна, которые упорно не отвечают на обычное лечение, месяцами и годами. Обрезание убирает его радикально — это как раз тот случай.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Склерозирующий лихен</h3>
+            <p>Самый серьёзный. Белые плотные рубцовые участки, крайняя плоть и отверстие уретры сужаются, появляются трещины. Сам не проходит, прогрессирует и относится к предраковым состояниям. Требует лечения и наблюдения, а при рубцевании — обрезания.</p>
+          </div>
+          <div class="lp__card">
+            <h3>То, что только выглядит баланитом</h3>
+            <p>Стойкое бархатистое красное пятно, которое не меняется больше месяца-полутора, может оказаться предраковым изменением. Именно поэтому «ещё помажу, вдруг пройдёт» — плохая стратегия: тут нужна биопсия, а не крем.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="tests">
+      <div class="container">
+        <h2 class="section-title">Что сдают, чтобы понять причину</h2>
+        <div class="lp__text">
+          <p><strong>Осмотр уролога — 2 500 Kč.</strong> Половину вопросов закрывает он: врач смотрит характер покраснения, налёт, границы очага и отдельно — открывается ли головка свободно. Многое видно сразу, и часть пациентов уходит с ответом уже после осмотра.</p>
+          <p><strong>Мазок с головки и из препуциального мешка.</strong> Микроскопия плюс посев на бактерии и грибы с определением чувствительности — чтобы антибиотик или противогрибковое подбирали не наугад, а по результату.</p>
+          <p><strong><a href="../analizy-zppp-praha/">Мазок на ЗППП</a> — 3 500 Kč.</strong> Хламидии, гонорея, микоплазма, уреаплазма, трихомонада. Делается при любом покраснении с нетипичной картиной, после нового партнёра и при повторах.</p>
+          <p><strong>Сахар крови и гликированный гемоглобин.</strong> Обязательно при рецидивирующем грибковом баланите: это один из тех случаев, когда уролог первым находит диабет.</p>
+          <p><strong>Биопсия.</strong> Если очаг держится дольше месяца-полутора, не отвечает на лечение или выглядит как лихен, Зоон или предраковое изменение. Небольшая процедура, которая закрывает самый неприятный вопрос однозначно.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="risk">
+      <div class="container">
+        <h2 class="section-title">Чем это кончается, если тянуть</h2>
+        <div class="lp__text">
+          <p>Каждое воспаление заживает рубцом, а рубец короче и жёстче здоровой ткани. Кольцо крайней плоти сужается, головка открывается хуже, под ней копится больше — и следующее воспаление приходит быстрее предыдущего. Это и есть тот круг, в котором мужчины живут годами.</p>
+          <p>Что из этого вырастает:</p>
+          <p>• <strong>рубцовый фимоз</strong> — крайняя плоть перестаёт открываться совсем;<br>
+             • <strong>парафимоз</strong> — головка открылась, а узкое кольцо зажало её и не пускает обратно. Это неотложное состояние: отёк нарастает, звонить нужно сразу, не дожидаясь утра;<br>
+             • <strong>сужение наружного отверстия уретры</strong> — струя слабеет, мочеиспускание затягивается;<br>
+             • <strong>восходящая инфекция</strong> — уретрит, цистит, простатит;<br>
+             • <strong>трещины и боль при сексе</strong>, кровь после него, и, как следствие, избегание;<br>
+             • при склерозирующем лихене — <strong>повышенный риск рака полового члена</strong>, поэтому он требует наблюдения, а не только мази.</p>
+          <p>Отдельно про самолечение: гормональные мази из аптеки снимают красноту быстро и этим маскируют картину. Грибок под ними разрастается, а врач через месяц видит уже не ту болезнь, которая была. Если мазь всё-таки использовалась, скажите об этом на приёме — это меняет трактовку.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="obrizka">
+      <div class="container">
+        <h2 class="section-title">Когда обрезание действительно решает вопрос</h2>
+        <div class="lp__text">
+          <p>У повторяющихся воспалений часто одна общая причина — не конкретный микроб, а <strong>сам карман под узкой крайней плотью</strong>. Пока он есть, влага, смегма и бактерии копятся снова, и любое лечение даёт передышку, а не результат. <a href="../obrezanie-praha/">Обрезание</a> убирает этот карман вместе с тканью: головка остаётся открытой и сухой, промывается сама, и рецидивы прекращаются.</p>
+          <p>Это разумное решение, когда:</p>
+          <p>• воспаления возвращаются по нескольку раз в год, сколько ни лечи;<br>
+             • крайняя плоть уже сужена рубцами после прежних воспалений;<br>
+             • есть склерозирующий лихен с рубцеванием;<br>
+             • это баланит Зоона — его обрезание излечивает радикально.</p>
+          <p>И честно о том, когда не нужно: при <strong>первом</strong> эпизоде, при свободно открывающейся головке и при явной внешней причине — мыло, новый гель, партнёр с молочницей — сначала лечат причину. Обрезание необратимо, и предлагать его вместо разбора было бы нечестно. Какой из этих случаев ваш, видно на осмотре.</p>
+          <p>Операция при фимозе — <strong>25 000 Kč</strong>, делается в больнице, ведение до и после берём на себя. Решение принимают после осмотра, а не по телефону.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Покраснела головка — это опасно?',
+         'Чаще всего нет: самая частая причина — раздражение от мыла, геля, стирального порошка, латекса или от застоя под крайней плотью, и оно проходит, когда убирают причину. Но под тем же покраснением скрываются грибок, бактерии, инфекции, передающиеся половым путём, и хронические кожные формы, которые лечатся совсем иначе. Если покраснение держится больше нескольких дней, повторяется или появилось после нового партнёра — нужен осмотр.'),
+        ('Какие бывают виды баланита?',
+         'Ирритационный — реакция на мыло, порошок, латекс, трение или застой. Кандидозный (грибковый) — белый творожистый налёт и зуд, часто после антибиотиков или при диабете. Бактериальный — отёк, боль, гной, резкий запах. Баланит на фоне ЗППП — хламидии, гонорея, трихомонада, герпес, сифилис. Циркинарный — кольцевидные очаги при реактивном артрите. Баланит Зоона — хронические блестящие рыжевато-красные пятна у немолодых необрезанных мужчин. Склерозирующий лихен — белые рубцовые участки с сужением крайней плоти, предраковое состояние. Какой именно у вас — определяют по осмотру и мазку.'),
+        ('Какие анализы сдают при баланите?',
+         'Мазок с головки и из препуциального мешка: микроскопия и посев на бактерии и грибы с чувствительностью, чтобы лечение подбирали по результату, а не наугад. Мазок на ЗППП — 3 500 Kč. При повторяющемся грибковом баланите обязательно сахар крови и гликированный гемоглобин: рецидивирующая кандида часто оказывается первым проявлением диабета. Если очаг держится дольше месяца-полутора или не отвечает на лечение — биопсия.'),
+        ('Правда ли, что обрезание решает проблему навсегда?',
+         'При повторяющихся воспалениях у мужчины с узкой крайней плотью — да, и это главный аргумент в его пользу: обрезание убирает сам карман, где копятся влага, смегма и бактерии, и рецидивы прекращаются. Но при первом эпизоде, при свободно открывающейся головке и при явной внешней причине сначала лечат причину. Операция необратима, поэтому решение принимают после осмотра. Обрезание при фимозе — 25 000 Kč.'),
+        ('Можно ли помазать чем-нибудь из аптеки и подождать?',
+         'Лучше не гормональной мазью. Она быстро снимает красноту и этим маскирует картину, а грибок под ней разрастается — через месяц врач видит уже не ту болезнь, которая была. Пока не выяснена причина, разумнее мягкая гигиена без мыла и отказ от возможного раздражителя. Если мазь всё-таки использовалась, скажите об этом на приёме.'),
+        ('Нужно ли лечиться партнёру?',
+         'Если нашли грибок или инфекцию, передающуюся половым путём, — да, и одновременно, иначе вы передадите её друг другу снова. При ирритационном баланите партнёр ни при чём. Что именно у вас, показывает мазок.'),
+        ('Головку зажало, и она не задвигается обратно — что делать?',
+         'Это парафимоз, и это неотложная ситуация: отёк нарастает со временем, и чем дольше ждать, тем хуже. Звоните сразу — +420 733 55 11 33, телефон работает круглосуточно, в том числе ночью.'),
+        ('Сколько стоит приём и на каком языке он идёт?',
+         'Приём уролога с осмотром — 2 500 Kč, на русском, без переводчика. Мазок на ЗППП — 3 500 Kč, оплачивается отдельно. Запись: +420 733 55 11 33 круглосуточно или info@mencare.cz.'),
+    ]
+
+    return {
+        'slug': 'balanit-praha',
+        'crumb': 'Баланит',
+        'title': 'Баланит: покраснение головки — виды, анализы, лечение в Праге | MenCare',
+        'social': 'Покраснение головки: какие бывают баланиты и что с этим делать',
+        'desc': ('Покраснение и воспаление головки в Праге: ирритационный, кандидозный, '
+                 'бактериальный баланит, ЗППП, лихен и баланит Зоона — чем различаются, '
+                 'какие анализы нужны, чем опасны и когда помогает обрезание. '
+                 'Приём на русском 2 500 Kč, +420 733 55 11 33.'),
+        'keywords': ('баланит Прага, баланопостит, покраснение головки, воспаление головки '
+                     'полового члена, кандидозный баланит, грибок на головке, бактериальный '
+                     'баланит, баланит Зоона, склерозирующий лихен, зуд на головке, '
+                     'уролог Прага на русском, обрезание при баланите, MenCare clinic'),
+        'h1': 'Покраснение и воспаление головки: какие бывают баланиты',
+        'lead': 'Семь разных причин под одним симптомом · Мазок и посев вместо лечения наугад · Приём уролога на русском 2 500 Kč · Телефон круглосуточно',
+        'facts': [
+            ('🔬', 'Посев с чувствительностью — лечение по результату'),
+            ('🩺', 'Повторная кандида — проверяем сахар крови'),
+            ('🚨', 'Парафимоз — звоните сразу, не ждите утра'),
+            ('🗣', 'Приём на русском, без переводчика'),
+        ],
+        'body': body,
+        'faq_title': 'Что спрашивают при покраснении',
+        'faq': faq,
+        'schema': None,
+    }
+
+
+def _cs_balanit():
+    body = '''
+    <section class="lp" id="what">
+      <div class="container">
+        <h2 class="section-title">Proč to zčervená právě tam</h2>
+        <figure class="lp__plate">
+          <img src="../../assets/img/balanit-plate.webp" alt="Mikroskop, podložní sklíčko a čtyři zorná pole s různými původci — kresba ve stylu kodexů da Vinciho" width="1200" height="675" loading="lazy" decoding="async">
+          <figcaption>Pod mikroskopem je vidět, kdo za to může — rytina ve stylu kodexů da Vinciho</figcaption>
+        </figure>
+        <div class="lp__text">
+          <p>Zánětu žaludu se říká <strong>balanitida</strong>, zánětu předkožky <strong>postitida</strong>. V praxi jdou skoro vždy spolu, protože na sebe naléhají, a lékař napíše <strong>balanopostitida</strong>.</p>
+          <p>To místo není náhodné. Pod předkožkou je teplo, vlhko a tma — lepší prostředí pro bakterie a kvasinky si vymyslet nelze. Dostane se tam i zbytek moči, smegma, mýdlo, prací prášek z prádla, lubrikant a latex. A když je předkožka navíc úzká a žalud se obnažuje špatně, nic z toho se nevyplaví, ale hromadí.</p>
+          <p>Proto zarudnutí skoro nikdy není „jen podráždění, co samo přejde“. Má šest až sedm různých příčin a každá se léčí jinak: co pomůže na kvasinky, je k ničemu na bakterie a u některých chronických forem přímo škodí. Z toho plyne hlavní pravidlo — nejdřív zjistit, kdo za to může, pak mazat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="types">
+      <div class="container">
+        <h2 class="section-title">Jaké balanitidy existují</h2>
+        <div class="lp__grid">
+          <div class="lp__card">
+            <h3>Iritační</h3>
+            <p>Nejčastější a nejméně zlá. Reakce na mýdlo, sprchový gel, prací prášek, latex, lubrikant, tření nebo na městnání pod předkožkou. Rovnoměrné zarudnutí, svědění, pálení — bez povlaku, hnisu a zápachu. Odezní, jakmile se odstraní příčina.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Kvasinková</h3>
+            <p>Candida. Sytě červené skvrny, bílý tvarohovitý povlak, drobné pupínky, svědění. Často po antibiotikách, u diabetiků nebo od partnerky s kvasinkami. Důležitý signál: opakovaná kvasinková balanitida bývá prvním projevem cukrovky.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Bakteriální</h3>
+            <p>Streptokoky, stafylokok, anaeroby. Otok, bolest, hnisavá sekrece, pronikavý zápach, někdy teplota. Anaerobní forma je téměř vždy u mužů s úzkou předkožkou. Je potřeba kultivace: antibiotikum naslepo tu selhává.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Při pohlavní nemoci</h3>
+            <p>Chlamydie, kapavka, trichomonáda, mykoplazma, herpes, syfilis, HPV — každá má svůj obraz. Léčit se přitom nemá žalud, ale infekce, a vždy spolu s partnerem. Proto stěr na pohlavní nemoci při každém netypickém zarudnutí.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Circinátní</h3>
+            <p>Prstenčitá bělavá ložiska s ostrým okrajem. Často součást reaktivní artritidy po střevní nebo chlamydiové infekci — k urologovi přijde kůže, ale nemoc je systémová. Léčí se vyvolávající příčina.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Zoonova balanitida</h3>
+            <p>Chronická, u starších neobřezaných mužů. Lesklé oranžovočervené skvrny, které měsíce i roky nereagují na běžnou léčbu. Obřízka ji odstraní definitivně — tady je to přesně ten případ.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Lichen sclerosus</h3>
+            <p>Nejzávažnější. Bílá tuhá jizevnatá ložiska, předkožka i ústí močové trubice se zužují, objevují se trhlinky. Sama neodezní, progreduje a patří mezi prekancerózy. Vyžaduje léčbu a sledování, a při jizvení obřízku.</p>
+          </div>
+          <div class="lp__card">
+            <h3>Co jen vypadá jako balanitida</h3>
+            <p>Trvalá sametově červená skvrna, která se přes měsíc a půl nemění, může být přednádorová změna. Právě proto je „ještě to pomažu, třeba to přejde“ špatná strategie: tady je na místě biopsie, ne krém.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="tests">
+      <div class="container">
+        <h2 class="section-title">Co se vyšetřuje, aby se zjistila příčina</h2>
+        <div class="lp__text">
+          <p><strong>Vyšetření urologem — 2 500 Kč.</strong> Polovinu otázek uzavře ono: lékař posoudí charakter zarudnutí, povlak, ohraničení ložiska a zvlášť to, zda se žalud volně obnaží. Hodně je vidět hned a část pacientů odchází s odpovědí už po vyšetření.</p>
+          <p><strong>Stěr ze žaludu a z předkožkového vaku.</strong> Mikroskopie a kultivace na bakterie i kvasinky s citlivostí — aby se antibiotikum nebo antimykotikum vybíralo podle výsledku, ne naslepo.</p>
+          <p><strong><a href="../vysetreni-pohlavni-nemoci-praha/">Stěr na pohlavní nemoci</a> — 3 500 Kč.</strong> Chlamydie, kapavka, mykoplazma, ureaplazma, trichomonáda. Dělá se při každém netypickém zarudnutí, po novém partnerovi a při opakování.</p>
+          <p><strong>Glykémie a glykovaný hemoglobin.</strong> Povinně při opakované kvasinkové balanitidě: je to jeden z případů, kdy cukrovku najde jako první urolog.</p>
+          <p><strong>Biopsie.</strong> Pokud ložisko trvá déle než měsíc a půl, nereaguje na léčbu nebo vypadá jako lichen, Zoon či přednádorová změna. Drobný zákrok, který tu nejnepříjemnější otázku uzavře jednoznačně.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp lp--tint" id="risk">
+      <div class="container">
+        <h2 class="section-title">Jak to dopadne, když se to odkládá</h2>
+        <div class="lp__text">
+          <p>Každý zánět se hojí jizvou a jizva je kratší a tužší než zdravá tkáň. Prstenec předkožky se zúží, žalud se obnažuje hůř, hromadí se pod ním víc — a další zánět přijde rychleji než ten předchozí. Právě v tomhle kruhu žijí muži celé roky.</p>
+          <p>Co z toho vyroste:</p>
+          <p>• <strong>jizevnatá fimóza</strong> — předkožka přestane jít přetáhnout vůbec;<br>
+             • <strong>parafimóza</strong> — žalud se obnažil a úzký prstenec ho sevřel a nepustí zpět. Akutní stav: otok narůstá, volat je potřeba hned, ne až ráno;<br>
+             • <strong>zúžení ústí močové trubice</strong> — proud slábne, močení se protahuje;<br>
+             • <strong>vzestupná infekce</strong> — uretritida, cystitida, prostatitida;<br>
+             • <strong>trhlinky a bolest při sexu</strong>, krvácení po něm a následně vyhýbání;<br>
+             • u lichen sclerosus <strong>zvýšené riziko nádoru penisu</strong>, proto vyžaduje sledování, ne jen mast.</p>
+          <p>A zvlášť k samoléčbě: kortikoidní masti z lékárny zarudnutí rychle potlačí a tím zastřou obraz. Kvasinky se pod nimi rozbují a lékař za měsíc vidí už jinou nemoc, než jaká byla na začátku. Pokud jste mast přesto použili, řekněte to při vyšetření — mění to výklad nálezu.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp" id="obrizka">
+      <div class="container">
+        <h2 class="section-title">Kdy obřízka opravdu věc vyřeší</h2>
+        <div class="lp__text">
+          <p>Opakované záněty mívají jednu společnou příčinu — ne konkrétní mikrob, ale <strong>samotný prostor pod úzkou předkožkou</strong>. Dokud existuje, vlhkost, smegma a bakterie se tam hromadí znovu a každá léčba přinese úlevu, ne výsledek. <a href="../obrizka-fimoza-praha/">Obřízka</a> tento prostor odstraní i s tkání: žalud zůstane obnažený a suchý, omývá se sám a recidivy skončí.</p>
+          <p>Má to smysl, když:</p>
+          <p>• se záněty vracejí několikrát do roka, ať se léčí jakkoli;<br>
+             • je předkožka už zúžená jizvami po předchozích zánětech;<br>
+             • jde o lichen sclerosus s jizvením;<br>
+             • jde o Zoonovu balanitidu — tu obřízka odstraní definitivně.</p>
+          <p>A férově i o tom, kdy na místě není: při <strong>prvním</strong> zánětu, při volně přetažitelné předkožce a při zjevné vnější příčině — mýdlo, nový gel, partnerka s kvasinkami — se nejdřív léčí příčina. Zákrok je nevratný a nabízet ho místo rozboru by bylo nepoctivé. Který z těch případů je ten váš, ukáže vyšetření.</p>
+          <p>Zákrok při fimóze stojí <strong>25 000 Kč</strong>, provádí se v nemocnici, péči před ním i po něm zajišťujeme. Rozhoduje se po vyšetření, ne po telefonu.</p>
+        </div>
+      </div>
+    </section>
+'''
+
+    faq = [
+        ('Zčervenal mi žalud — je to nebezpečné?',
+         'Většinou ne: nejčastější příčinou je podráždění od mýdla, gelu, pracího prášku, latexu nebo městnání pod předkožkou a odezní, jakmile se příčina odstraní. Pod stejným zarudnutím se ale skrývají kvasinky, bakterie, pohlavně přenosné infekce i chronické kožní formy, které se léčí úplně jinak. Pokud zarudnutí trvá déle než pár dní, opakuje se nebo přišlo po novém partnerovi, je na místě vyšetření.'),
+        ('Jaké druhy balanitidy existují?',
+         'Iritační — reakce na mýdlo, prášek, latex, tření nebo městnání. Kvasinková — bílý tvarohovitý povlak a svědění, často po antibiotikách nebo při cukrovce. Bakteriální — otok, bolest, hnis, pronikavý zápach. Balanitida při pohlavní nemoci — chlamydie, kapavka, trichomonáda, herpes, syfilis. Circinátní — prstenčitá ložiska při reaktivní artritidě. Zoonova — chronické lesklé oranžovočervené skvrny u starších neobřezaných mužů. Lichen sclerosus — bílá jizevnatá ložiska se zúžením předkožky, prekanceróza. Která z nich to je, určí vyšetření a stěr.'),
+        ('Jaká vyšetření se při balanitidě dělají?',
+         'Stěr ze žaludu a z předkožkového vaku: mikroskopie a kultivace na bakterie i kvasinky s citlivostí, aby se léčba vybírala podle výsledku, ne naslepo. Stěr na pohlavní nemoci — 3 500 Kč. Při opakované kvasinkové balanitidě povinně glykémie a glykovaný hemoglobin: opakovaná kandida bývá prvním projevem cukrovky. Pokud ložisko trvá déle než měsíc a půl nebo nereaguje na léčbu — biopsie.'),
+        ('Je pravda, že obřízka problém vyřeší nadobro?',
+         'Při opakovaných zánětech u muže s úzkou předkožkou ano, a je to hlavní argument v její prospěch: obřízka odstraní samotný prostor, kde se hromadí vlhkost, smegma a bakterie, a recidivy skončí. Při prvním zánětu, při volně přetažitelné předkožce a při zjevné vnější příčině se ale nejdřív léčí příčina. Zákrok je nevratný, proto se rozhoduje po vyšetření. Obřízka při fimóze stojí 25 000 Kč.'),
+        ('Můžu si něco koupit v lékárně a počkat?',
+         'Jen ne kortikoidní mast. Zarudnutí rychle potlačí a tím zastře obraz, kvasinky se pod ní rozbují — a lékař za měsíc vidí už jinou nemoc. Dokud není příčina jasná, je rozumnější šetrná hygiena bez mýdla a vysazení možného dráždidla. Pokud jste mast přesto použili, řekněte to při vyšetření.'),
+        ('Má se léčit i partner?',
+         'Pokud se najdou kvasinky nebo pohlavně přenosná infekce, ano — a současně, jinak si ji předáte znovu. U iritační balanitidy s tím partner nemá co do činění. Co z toho máte, ukáže stěr.'),
+        ('Žalud se sevřel a nejde vrátit zpět — co dělat?',
+         'To je parafimóza a je to akutní stav: otok s časem narůstá a čím déle se čeká, tím hůř. Volejte hned — +420 733 55 11 33, telefon funguje nepřetržitě, i v noci.'),
+        ('Kolik stojí vyšetření?',
+         'Vyšetření urologem stojí 2 500 Kč. Stěr na pohlavní nemoci 3 500 Kč se hradí zvlášť. Objednat se lze na +420 733 55 11 33 nepřetržitě nebo na info@mencare.cz.'),
+    ]
+
+    return {
+        'slug': 'balanitida-praha',
+        'crumb': 'Balanitida',
+        'title': 'Balanitida: zarudlý žalud — druhy, vyšetření a léčba v Praze | MenCare',
+        'social': 'Zarudlý žalud: jaké balanitidy existují a co s tím',
+        'desc': ('Zánět a zarudnutí žaludu v Praze: iritační, kvasinková, bakteriální '
+                 'balanitida, pohlavní nemoci, lichen sclerosus a Zoonova balanitida — '
+                 'čím se liší, jaká vyšetření jsou potřeba, čím hrozí a kdy pomůže obřízka. '
+                 'Vyšetření urologem 2 500 Kč, +420 733 55 11 33.'),
+        'keywords': ('balanitida Praha, balanopostitida, zarudlý žalud, zánět žaludu, '
+                     'kvasinková balanitida, kvasinky na penisu, bakteriální balanitida, '
+                     'Zoonova balanitida, lichen sclerosus penis, svědění žaludu, '
+                     'urolog Praha, obřízka při zánětech, MenCare clinic'),
+        'h1': 'Zarudnutí a zánět žaludu: jaké balanitidy existují',
+        'lead': 'Sedm různých příčin pod jedním příznakem · Stěr a kultivace místo léčby naslepo · Vyšetření urologem 2 500 Kč · Telefon nepřetržitě',
+        'facts': [
+            ('🔬', 'Kultivace s citlivostí — léčba podle výsledku'),
+            ('🩺', 'Opakovaná kandida — kontrolujeme glykémii'),
+            ('🚨', 'Parafimóza — volejte hned, nečekejte do rána'),
+            ('🏥', 'Při recidivách řešíme i obřízku'),
+        ],
+        'body': body,
+        'faq_title': 'Na co se pacienti ptají',
+        'faq': faq,
+        'schema': None,
+    }
+
+
 PAGES = {
     'urolog-praha': {
         'ru': _ru_urolog_praha(),
@@ -2160,5 +2465,9 @@ PAGES = {
     'robot': {
         'ru': _ru_robot(),
         'cs': _cs_robot(),
+    },
+    'balanit': {
+        'ru': _ru_balanit(),
+        'cs': _cs_balanit(),
     },
 }
